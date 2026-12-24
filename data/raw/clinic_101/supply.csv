@@ -1,0 +1,738 @@
+RecordSeq,SupplyCode,FacilityCode,ItemName,MonthStart,UnitsUsed,UnitsOnHand,DaysOutOfStock
+1,SU00001,F04,Benzathine penicillin doses,2024-01-01,35,58,0
+2,SU00002,F04,Benzathine penicillin doses,2024-02-01,56,54,1
+3,SU00003,F04,Benzathine penicillin doses,2024-03-01,42,75,0
+4,SU00004,F04,Benzathine penicillin doses,2024-04-01,42,30,0
+5,SU00005,F04,Benzathine penicillin doses,2024-05-01,35,62,0
+6,SU00006,F04,Benzathine penicillin doses,2024-06-01,47,81,0
+7,SU00007,F04,Benzathine penicillin doses,2024-07-01,45,48,0
+8,SU00008,F04,Benzathine penicillin doses,2024-08-01,45,47,0
+9,SU00009,F04,Benzathine penicillin doses,2024-09-01,47,60,0
+10,SU00010,F04,Benzathine penicillin doses,2024-10-01,24,26,0
+11,SU00011,F04,Benzathine penicillin doses,2024-11-01,34,56,0
+12,SU00012,F04,Benzathine penicillin doses,2024-12-01,32,55,0
+13,SU00013,F04,Benzathine penicillin doses,2025-01-01,42,42,0
+14,SU00014,F04,Benzathine penicillin doses,2025-02-01,52,43,0
+15,SU00015,F04,Benzathine penicillin doses,2025-03-01,35,28,0
+16,SU00016,F04,Benzathine penicillin doses,2025-04-01,49,36,0
+17,SU00017,F04,Benzathine penicillin doses,2025-05-01,36,34,0
+18,SU00018,F04,Benzathine penicillin doses,2025-06-01,41,30,0
+19,SU00019,F04,Benzathine penicillin doses,2025-07-01,48,87,0
+20,SU00020,F04,Benzathine penicillin doses,2025-08-01,45,45,0
+21,SU00021,F04,Benzathine penicillin doses,2025-09-01,38,38,0
+22,SU00022,F04,Benzathine penicillin doses,2025-10-01,48,50,0
+23,SU00023,F04,Benzathine penicillin doses,2025-11-01,42,59,0
+24,SU00024,F04,Benzathine penicillin doses,2025-12-01,43,78,0
+25,SU00025,F04,Benzathine penicillin doses,2026-01-01,38,37,0
+26,SU00026,F04,Benzathine penicillin doses,2026-02-01,40,73,0
+27,SU00027,F04,Benzathine penicillin doses,2026-03-01,33,32,0
+28,SU00028,F04,Benzathine penicillin doses,2026-04-01,45,33,0
+29,SU00029,F04,Benzathine penicillin doses,2026-05-01,38,66,0
+30,SU00030,F04,Benzathine penicillin doses,2026-06-01,34,24,0
+31,SU00031,F04,Benzathine penicillin doses,2026-07-01,46,48,0
+32,SU00032,F04,Benzathine penicillin doses,2026-08-01,41,36,0
+33,SU00033,F04,Benzathine penicillin doses,2026-09-01,35,54,0
+34,SU00034,F04,Benzathine penicillin doses,2026-10-01,42,39,0
+35,SU00035,F04,Benzathine penicillin doses,2026-11-01,44,62,0
+36,SU00036,F04,Rapid HIV tests,2024-01-01,259,486,0
+37,SU00037,F04,Rapid HIV tests,2024-02-01,235,442,0
+38,SU00038,F04,Rapid HIV tests,2024-03-01,243,207,0
+39,SU00039,F04,Rapid HIV tests,2024-04-01,256,157,0
+40,SU00040,F04,Rapid HIV tests,2024-05-01,271,180,0
+41,SU00041,F04,Rapid HIV tests,2024-06-01,267,168,0
+42,SU00042,F04,Rapid HIV tests,2024-07-01,263,462,0
+43,SU00043,F04,Rapid HIV tests,2024-08-01,248,151,0
+44,SU00044,F04,Rapid HIV tests,2024-09-01,263,446,0
+45,SU00045,F04,Rapid HIV tests,2024-10-01,238,339,0
+46,SU00046,F04,Rapid HIV tests,2024-11-01,250,391,0
+47,SU00047,F04,Rapid HIV tests,2024-12-01,244,330,0
+48,SU00048,F04,Rapid HIV tests,2025-01-01,273,230,0
+49,SU00049,F04,Rapid HIV tests,2025-02-01,266,330,0
+50,SU00050,F04,Rapid HIV tests,2025-03-01,266,283,0
+51,SU00051,F04,Rapid HIV tests,2025-04-01,300,441,0
+52,SU00052,F04,Rapid HIV tests,2025-05-01,242,161,0
+53,SU00053,F04,Rapid HIV tests,2025-06-01,274,197,0
+54,SU00054,F04,Rapid HIV tests,2025-07-01,240,307,0
+55,SU00055,F04,Rapid HIV tests,2025-08-01,264,305,0
+56,SU00056,F04,Rapid HIV tests,2025-09-01,263,320,0
+57,SU00057,F04,Rapid HIV tests,2025-10-01,253,435,0
+58,SU00058,F04,Rapid HIV tests,2025-11-01,288,331,0
+59,SU00059,F04,Rapid HIV tests,2025-12-01,231,286,0
+60,SU00060,F04,Rapid HIV tests,2026-01-01,252,179,0
+61,SU00061,F04,Rapid HIV tests,2026-02-01,303,291,0
+62,SU00062,F04,Rapid HIV tests,2026-03-01,267,494,0
+63,SU00063,F04,Rapid HIV tests,2026-04-01,261,457,0
+64,SU00064,F04,Rapid HIV tests,2026-05-01,275,187,0
+65,SU00065,F04,Rapid HIV tests,2026-06-01,244,276,0
+66,SU00066,F04,Rapid HIV tests,2026-07-01,269,173,0
+67,SU00067,F04,Rapid HIV tests,2026-08-01,253,472,0
+68,SU00068,F04,Rapid HIV tests,2026-09-01,274,236,0
+69,SU00069,F04,Rapid HIV tests,2026-10-01,235,195,0
+70,SU00070,F04,Rapid HIV tests,2026-11-01,265,438,0
+71,SU00071,F04,"Condoms, cases",2024-01-01,25,38,0
+72,SU00072,F04,"Condoms, cases",2024-02-01,29,52,0
+73,SU00073,F04,"Condoms, cases",2024-03-01,32,49,0
+74,SU00074,F04,"Condoms, cases",2024-04-01,32,19,0
+75,SU00075,F04,"Condoms, cases",2024-05-01,28,26,0
+76,SU00076,F04,"Condoms, cases",2024-06-01,27,39,0
+77,SU00077,F04,"Condoms, cases",2024-07-01,30,49,0
+78,SU00078,F04,"Condoms, cases",2024-08-01,41,35,0
+79,SU00079,F04,"Condoms, cases",2024-09-01,27,46,0
+80,SU00080,F04,"Condoms, cases",2024-10-01,31,19,0
+81,SU00081,F04,"Condoms, cases",2024-11-01,28,35,0
+82,SU00082,F04,"Condoms, cases",2024-12-01,29,42,0
+83,SU00083,F04,"Condoms, cases",2025-01-01,26,48,0
+84,SU00084,F04,"Condoms, cases",2025-02-01,29,48,0
+85,SU00085,F04,"Condoms, cases",2025-03-01,35,24,0
+86,SU00086,F04,"Condoms, cases",2025-04-01,27,26,0
+87,SU00087,F04,"Condoms, cases",2025-05-01,37,37,0
+88,SU00088,F04,"Condoms, cases",2025-06-01,32,28,0
+89,SU00089,F04,"Condoms, cases",2025-07-01,31,21,0
+90,SU00090,F04,"Condoms, cases",2025-08-01,30,39,0
+91,SU00091,F04,"Condoms, cases",2025-09-01,28,46,0
+92,SU00092,F04,"Condoms, cases",2025-10-01,25,29,0
+93,SU00093,F04,"Condoms, cases",2025-11-01,29,52,0
+94,SU00094,F04,"Condoms, cases",2025-12-01,37,34,0
+95,SU00095,F04,"Condoms, cases",2026-01-01,23,43,0
+96,SU00096,F04,"Condoms, cases",2026-02-01,31,26,0
+97,SU00097,F04,"Condoms, cases",2026-03-01,32,35,0
+98,SU00098,F04,"Condoms, cases",2026-04-01,39,68,0
+99,SU00099,F04,"Condoms, cases",2026-05-01,25,44,0
+100,SU00100,F04,"Condoms, cases",2026-06-01,36,63,0
+101,SU00101,F04,"Condoms, cases",2026-07-01,32,41,0
+102,SU00102,F04,"Condoms, cases",2026-08-01,36,49,0
+103,SU00103,F04,"Condoms, cases",2026-09-01,33,26,0
+104,SU00104,F04,"Condoms, cases",2026-10-01,26,30,0
+105,SU00105,F04,"Condoms, cases",2026-11-01,30,19,0
+106,SU00106,F04,Naloxone kits,2024-01-01,63,43,0
+107,SU00107,F04,Naloxone kits,2024-02-01,75,119,0
+108,SU00108,F04,Naloxone kits,2024-03-01,64,88,0
+109,SU00109,F04,Naloxone kits,2024-04-01,67,109,0
+110,SU00110,F04,Naloxone kits,2024-05-01,65,122,0
+111,SU00111,F04,Naloxone kits,2024-06-01,75,94,0
+112,SU00112,F04,Naloxone kits,2024-07-01,68,53,0
+113,SU00113,F04,Naloxone kits,2024-08-01,63,58,0
+114,SU00114,F04,Naloxone kits,2024-09-01,63,112,0
+115,SU00115,F04,Naloxone kits,2024-10-01,76,69,0
+116,SU00116,F04,Naloxone kits,2024-11-01,79,57,0
+117,SU00117,F04,Naloxone kits,2024-12-01,62,107,0
+118,SU00118,F04,Naloxone kits,2025-01-01,69,129,0
+119,SU00119,F04,Naloxone kits,2025-02-01,66,69,0
+120,SU00120,F04,Naloxone kits,2025-03-01,57,71,0
+121,SU00121,F04,Naloxone kits,2025-04-01,68,101,0
+122,SU00122,F04,Naloxone kits,2025-05-01,60,56,0
+123,SU00123,F04,Naloxone kits,2025-06-01,65,116,0
+124,SU00124,F04,Naloxone kits,2025-07-01,76,119,0
+125,SU00125,F04,Naloxone kits,2025-08-01,72,135,0
+126,SU00126,F04,Naloxone kits,2025-09-01,70,113,0
+127,SU00127,F04,Naloxone kits,2025-10-01,71,54,0
+128,SU00128,F04,Naloxone kits,2025-11-01,72,92,0
+129,SU00129,F04,Naloxone kits,2025-12-01,65,85,0
+130,SU00130,F04,Naloxone kits,2026-01-01,81,136,0
+131,SU00131,F04,Naloxone kits,2026-02-01,67,119,0
+132,SU00132,F04,Naloxone kits,2026-03-01,81,135,0
+133,SU00133,F04,Naloxone kits,2026-04-01,85,120,0
+134,SU00134,F04,Naloxone kits,2026-05-01,100,92,0
+135,SU00135,F04,Naloxone kits,2026-06-01,85,67,0
+136,SU00136,F04,Naloxone kits,2026-07-01,87,93,0
+137,SU00137,F04,Naloxone kits,2026-08-01,65,110,0
+138,SU00138,F04,Naloxone kits,2026-09-01,64,111,0
+139,SU00139,F04,Naloxone kits,2026-10-01,56,78,0
+140,SU00140,F04,Naloxone kits,2026-11-01,66,104,0
+141,SU00141,F04,Hepatitis B vaccine doses,2024-01-01,49,65,0
+142,SU00142,F04,Hepatitis B vaccine doses,2024-02-01,41,70,0
+143,SU00143,F04,Hepatitis B vaccine doses,2024-03-01,42,57,0
+144,SU00144,F04,Hepatitis B vaccine doses,2024-04-01,66,46,0
+145,SU00145,F04,Hepatitis B vaccine doses,2024-05-01,48,31,0
+146,SU00146,F04,Hepatitis B vaccine doses,2024-06-01,38,72,0
+147,SU00147,F04,Hepatitis B vaccine doses,2024-07-01,47,70,0
+148,SU00148,F04,Hepatitis B vaccine doses,2024-08-01,48,42,0
+149,SU00149,F04,Hepatitis B vaccine doses,2024-09-01,42,35,0
+150,SU00150,F04,Hepatitis B vaccine doses,2024-10-01,49,56,0
+151,SU00151,F04,Hepatitis B vaccine doses,2024-11-01,43,29,0
+152,SU00152,F04,Hepatitis B vaccine doses,2024-12-01,43,59,0
+153,SU00153,F04,Hepatitis B vaccine doses,2025-01-01,45,59,0
+154,SU00154,F04,Hepatitis B vaccine doses,2025-02-01,49,37,0
+155,SU00155,F04,Hepatitis B vaccine doses,2025-03-01,52,49,0
+156,SU00156,F04,Hepatitis B vaccine doses,2025-04-01,43,34,0
+157,SU00157,F04,Hepatitis B vaccine doses,2025-05-01,56,54,0
+158,SU00158,F04,Hepatitis B vaccine doses,2025-06-01,38,27,0
+159,SU00159,F04,Hepatitis B vaccine doses,2025-07-01,45,58,0
+160,SU00160,F04,Hepatitis B vaccine doses,2025-08-01,39,50,0
+161,SU00161,F04,Hepatitis B vaccine doses,2025-09-01,39,41,0
+162,SU00162,F04,Hepatitis B vaccine doses,2025-10-01,39,34,0
+163,SU00163,F04,Hepatitis B vaccine doses,2025-11-01,51,86,0
+164,SU00164,F04,Hepatitis B vaccine doses,2025-12-01,45,80,0
+165,SU00165,F04,Hepatitis B vaccine doses,2026-01-01,34,29,0
+166,SU00166,F04,Hepatitis B vaccine doses,2026-02-01,31,45,0
+167,SU00167,F04,Hepatitis B vaccine doses,2026-03-01,55,94,0
+168,SU00168,F04,Hepatitis B vaccine doses,2026-04-01,40,26,0
+169,SU00169,F04,Hepatitis B vaccine doses,2026-05-01,34,63,0
+170,SU00170,F04,Hepatitis B vaccine doses,2026-06-01,45,56,0
+171,SU00171,F04,Hepatitis B vaccine doses,2026-07-01,52,89,0
+172,SU00172,F04,Hepatitis B vaccine doses,2026-08-01,50,50,0
+173,SU00173,F04,Hepatitis B vaccine doses,2026-09-01,39,65,0
+174,SU00174,F04,Hepatitis B vaccine doses,2026-10-01,39,38,0
+175,SU00175,F04,Hepatitis B vaccine doses,2026-11-01,43,64,0
+176,SU00176,F04,Mpox vaccine doses,2024-01-01,31,53,0
+177,SU00177,F04,Mpox vaccine doses,2024-02-01,37,28,0
+178,SU00178,F04,Mpox vaccine doses,2024-03-01,28,16,0
+179,SU00179,F04,Mpox vaccine doses,2024-04-01,41,69,0
+180,SU00180,F04,Mpox vaccine doses,2024-05-01,34,22,2
+181,SU00181,F04,Mpox vaccine doses,2024-06-01,39,44,0
+182,SU00182,F04,Mpox vaccine doses,2024-07-01,37,59,0
+183,SU00183,F04,Mpox vaccine doses,2024-08-01,30,44,0
+184,SU00184,F04,Mpox vaccine doses,2024-09-01,38,62,0
+185,SU00185,F04,Mpox vaccine doses,2024-10-01,32,31,0
+186,SU00186,F04,Mpox vaccine doses,2024-11-01,20,31,0
+187,SU00187,F04,Mpox vaccine doses,2024-12-01,28,45,0
+188,SU00188,F04,Mpox vaccine doses,2025-01-01,30,52,0
+189,SU00189,F04,Mpox vaccine doses,2025-02-01,41,25,3
+190,SU00190,F04,Mpox vaccine doses,2025-03-01,36,62,0
+191,SU00191,F04,Mpox vaccine doses,2025-04-01,46,85,0
+192,SU00192,F04,Mpox vaccine doses,2025-05-01,39,49,0
+193,SU00193,F04,Mpox vaccine doses,2025-06-01,38,23,0
+194,SU00194,F04,Mpox vaccine doses,2025-07-01,31,30,0
+195,SU00195,F04,Mpox vaccine doses,2025-08-01,34,37,0
+196,SU00196,F04,Mpox vaccine doses,2025-09-01,38,46,0
+197,SU00197,F04,Mpox vaccine doses,2025-10-01,45,45,0
+198,SU00198,F04,Mpox vaccine doses,2025-11-01,39,71,0
+199,SU00199,F04,Mpox vaccine doses,2025-12-01,41,42,0
+200,SU00200,F04,Mpox vaccine doses,2026-01-01,37,28,0
+201,SU00201,F04,Mpox vaccine doses,2026-02-01,30,43,0
+202,SU00202,F04,Mpox vaccine doses,2026-03-01,42,27,0
+203,SU00203,F04,Mpox vaccine doses,2026-04-01,35,47,0
+204,SU00204,F04,Mpox vaccine doses,2026-05-01,28,29,0
+205,SU00205,F04,Mpox vaccine doses,2026-06-01,35,56,0
+206,SU00206,F04,Mpox vaccine doses,2026-07-01,37,67,0
+207,SU00207,F04,Mpox vaccine doses,2026-08-01,27,46,0
+208,SU00208,F04,Mpox vaccine doses,2026-09-01,41,32,0
+209,SU00209,F04,Mpox vaccine doses,2026-10-01,26,40,0
+210,SU00210,F04,Mpox vaccine doses,2026-11-01,20,28,0
+211,SU00211,F04,Dental sealant kits,2024-01-01,28,32,0
+212,SU00212,F04,Dental sealant kits,2024-02-01,30,22,0
+213,SU00213,F04,Dental sealant kits,2024-03-01,25,45,0
+214,SU00214,F04,Dental sealant kits,2024-04-01,29,18,0
+215,SU00215,F04,Dental sealant kits,2024-05-01,20,23,0
+216,SU00216,F04,Dental sealant kits,2024-06-01,28,50,0
+217,SU00217,F04,Dental sealant kits,2024-07-01,31,49,0
+218,SU00218,F04,Dental sealant kits,2024-08-01,18,12,0
+219,SU00219,F04,Dental sealant kits,2024-09-01,16,28,0
+220,SU00220,F04,Dental sealant kits,2024-10-01,35,65,0
+221,SU00221,F04,Dental sealant kits,2024-11-01,21,19,0
+222,SU00222,F04,Dental sealant kits,2024-12-01,27,46,0
+223,SU00223,F04,Dental sealant kits,2025-01-01,30,31,2
+224,SU00224,F04,Dental sealant kits,2025-02-01,23,15,0
+225,SU00225,F04,Dental sealant kits,2025-03-01,25,30,0
+226,SU00226,F04,Dental sealant kits,2025-04-01,23,17,0
+227,SU00227,F04,Dental sealant kits,2025-05-01,24,26,0
+228,SU00228,F04,Dental sealant kits,2025-06-01,23,33,0
+229,SU00229,F04,Dental sealant kits,2025-07-01,22,18,0
+230,SU00230,F04,Dental sealant kits,2025-08-01,32,42,0
+231,SU00231,F04,Dental sealant kits,2025-09-01,21,27,0
+232,SU00232,F04,Dental sealant kits,2025-10-01,19,24,0
+233,SU00233,F04,Dental sealant kits,2025-11-01,17,14,0
+234,SU00234,F04,Dental sealant kits,2025-12-01,22,38,0
+235,SU00235,F04,Dental sealant kits,2026-01-01,24,34,0
+236,SU00236,F04,Dental sealant kits,2026-02-01,32,26,0
+237,SU00237,F04,Dental sealant kits,2026-03-01,26,36,0
+238,SU00238,F04,Dental sealant kits,2026-04-01,29,50,0
+239,SU00239,F04,Dental sealant kits,2026-05-01,22,23,0
+240,SU00240,F04,Dental sealant kits,2026-06-01,21,35,0
+241,SU00241,F04,Dental sealant kits,2026-07-01,26,31,0
+242,SU00242,F04,Dental sealant kits,2026-08-01,37,39,0
+243,SU00243,F04,Dental sealant kits,2026-09-01,22,37,0
+244,SU00244,F04,Dental sealant kits,2026-10-01,22,16,0
+245,SU00245,F04,Dental sealant kits,2026-11-01,31,46,0
+246,SU00246,F08,Benzathine penicillin doses,2024-01-01,38,60,1
+247,SU00247,F08,Benzathine penicillin doses,2024-02-01,34,21,0
+248,SU00248,F08,Benzathine penicillin doses,2024-03-01,37,22,0
+249,SU00249,F08,Benzathine penicillin doses,2024-04-01,27,41,0
+250,SU00250,F08,Benzathine penicillin doses,2024-05-01,41,28,0
+251,SU00251,F08,Benzathine penicillin doses,2024-06-01,32,40,0
+252,SU00252,F08,Benzathine penicillin doses,2024-07-01,34,52,0
+253,SU00253,F08,Benzathine penicillin doses,2024-08-01,29,30,0
+254,SU00254,F08,Benzathine penicillin doses,2024-09-01,31,28,0
+255,SU00255,F08,Benzathine penicillin doses,2024-10-01,40,44,0
+256,SU00256,F08,Benzathine penicillin doses,2024-11-01,43,36,0
+257,SU00257,F08,Benzathine penicillin doses,2024-12-01,37,23,0
+258,SU00258,F08,Benzathine penicillin doses,2025-01-01,38,48,0
+259,SU00259,F08,Benzathine penicillin doses,2025-02-01,31,35,0
+260,SU00260,F08,Benzathine penicillin doses,2025-03-01,45,0,11
+261,SU00261,F08,Benzathine penicillin doses,2025-04-01,39,60,0
+262,SU00262,F08,Benzathine penicillin doses,2025-05-01,42,48,0
+263,SU00263,F08,Benzathine penicillin doses,2025-06-01,34,38,0
+264,SU00264,F08,Benzathine penicillin doses,2025-07-01,43,52,0
+265,SU00265,F08,Benzathine penicillin doses,2025-08-01,32,37,0
+266,SU00266,F08,Benzathine penicillin doses,2025-09-01,27,41,0
+267,SU00267,F08,Benzathine penicillin doses,2025-10-01,32,40,0
+268,SU00268,F08,Benzathine penicillin doses,2025-11-01,28,51,0
+269,SU00269,F08,Benzathine penicillin doses,2025-12-01,32,28,0
+270,SU00270,F08,Benzathine penicillin doses,2026-01-01,36,34,0
+271,SU00271,F08,Benzathine penicillin doses,2026-02-01,40,70,0
+272,SU00272,F08,Benzathine penicillin doses,2026-03-01,32,59,0
+273,SU00273,F08,Benzathine penicillin doses,2026-04-01,22,26,0
+274,SU00274,F08,Benzathine penicillin doses,2026-05-01,37,47,0
+275,SU00275,F08,Benzathine penicillin doses,2026-06-01,36,67,0
+276,SU00276,F08,Benzathine penicillin doses,2026-07-01,26,47,0
+277,SU00277,F08,Benzathine penicillin doses,2026-08-01,41,72,0
+278,SU00278,F08,Benzathine penicillin doses,2026-09-01,33,50,0
+279,SU00279,F08,Benzathine penicillin doses,2026-10-01,25,32,0
+280,SU00280,F08,Benzathine penicillin doses,2026-11-01,29,32,0
+281,SU00281,F08,Rapid HIV tests,2024-01-01,223,208,0
+282,SU00282,F08,Rapid HIV tests,2024-02-01,193,354,1
+283,SU00283,F08,Rapid HIV tests,2024-03-01,222,186,0
+284,SU00284,F08,Rapid HIV tests,2024-04-01,207,134,0
+285,SU00285,F08,Rapid HIV tests,2024-05-01,239,268,0
+286,SU00286,F08,Rapid HIV tests,2024-06-01,244,381,0
+287,SU00287,F08,Rapid HIV tests,2024-07-01,219,217,0
+288,SU00288,F08,Rapid HIV tests,2024-08-01,224,359,0
+289,SU00289,F08,Rapid HIV tests,2024-09-01,198,343,0
+290,SU00290,F08,Rapid HIV tests,2024-10-01,207,220,0
+291,SU00291,F08,Rapid HIV tests,2024-11-01,241,195,0
+292,SU00292,F08,Rapid HIV tests,2024-12-01,242,450,0
+293,SU00293,F08,Rapid HIV tests,2025-01-01,217,407,0
+294,SU00294,F08,Rapid HIV tests,2025-02-01,220,326,0
+295,SU00295,F08,Rapid HIV tests,2025-03-01,224,297,0
+296,SU00296,F08,Rapid HIV tests,2025-04-01,222,338,0
+297,SU00297,F08,Rapid HIV tests,2025-05-01,220,269,0
+298,SU00298,F08,Rapid HIV tests,2025-06-01,210,291,0
+299,SU00299,F08,Rapid HIV tests,2025-07-01,238,394,0
+300,SU00300,F08,Rapid HIV tests,2025-08-01,226,356,0
+301,SU00301,F08,Rapid HIV tests,2025-09-01,203,369,0
+302,SU00302,F08,Rapid HIV tests,2025-10-01,216,132,0
+303,SU00303,F08,Rapid HIV tests,2025-11-01,221,244,0
+304,SU00304,F08,Rapid HIV tests,2025-12-01,182,344,0
+305,SU00305,F08,Rapid HIV tests,2026-01-01,222,396,0
+306,SU00306,F08,Rapid HIV tests,2026-02-01,210,198,0
+307,SU00307,F08,Rapid HIV tests,2026-03-01,199,270,0
+308,SU00308,F08,Rapid HIV tests,2026-04-01,225,366,0
+309,SU00309,F08,Rapid HIV tests,2026-05-01,248,346,0
+310,SU00310,F08,Rapid HIV tests,2026-06-01,230,405,0
+311,SU00311,F08,Rapid HIV tests,2026-07-01,213,223,0
+312,SU00312,F08,Rapid HIV tests,2026-08-01,226,226,0
+313,SU00313,F08,Rapid HIV tests,2026-09-01,220,410,0
+314,SU00314,F08,Rapid HIV tests,2026-10-01,238,302,0
+315,SU00315,F08,Rapid HIV tests,2026-11-01,197,226,0
+316,SU00316,F08,"Condoms, cases",2024-01-01,22,40,0
+317,SU00317,F08,"Condoms, cases",2024-02-01,25,31,0
+318,SU00318,F08,"Condoms, cases",2024-03-01,21,15,0
+319,SU00319,F08,"Condoms, cases",2024-04-01,28,19,0
+320,SU00320,F08,"Condoms, cases",2024-05-01,28,51,0
+321,SU00321,F08,"Condoms, cases",2024-06-01,30,35,0
+322,SU00322,F08,"Condoms, cases",2024-07-01,21,16,0
+323,SU00323,F08,"Condoms, cases",2024-08-01,32,26,0
+324,SU00324,F08,"Condoms, cases",2024-09-01,14,24,0
+325,SU00325,F08,"Condoms, cases",2024-10-01,20,16,0
+326,SU00326,F08,"Condoms, cases",2024-11-01,25,40,0
+327,SU00327,F08,"Condoms, cases",2024-12-01,33,28,0
+328,SU00328,F08,"Condoms, cases",2025-01-01,23,25,0
+329,SU00329,F08,"Condoms, cases",2025-02-01,18,27,0
+330,SU00330,F08,"Condoms, cases",2025-03-01,28,52,0
+331,SU00331,F08,"Condoms, cases",2025-04-01,20,34,2
+332,SU00332,F08,"Condoms, cases",2025-05-01,26,26,0
+333,SU00333,F08,"Condoms, cases",2025-06-01,30,27,0
+334,SU00334,F08,"Condoms, cases",2025-07-01,24,43,0
+335,SU00335,F08,"Condoms, cases",2025-08-01,22,28,0
+336,SU00336,F08,"Condoms, cases",2025-09-01,28,49,0
+337,SU00337,F08,"Condoms, cases",2025-10-01,31,33,0
+338,SU00338,F08,"Condoms, cases",2025-11-01,28,51,0
+339,SU00339,F08,"Condoms, cases",2025-12-01,20,35,0
+340,SU00340,F08,"Condoms, cases",2026-01-01,26,36,0
+341,SU00341,F08,"Condoms, cases",2026-02-01,21,35,0
+342,SU00342,F08,"Condoms, cases",2026-03-01,33,35,0
+343,SU00343,F08,"Condoms, cases",2026-04-01,19,18,0
+344,SU00344,F08,"Condoms, cases",2026-05-01,25,29,0
+345,SU00345,F08,"Condoms, cases",2026-06-01,16,20,0
+346,SU00346,F08,"Condoms, cases",2026-07-01,24,20,0
+347,SU00347,F08,"Condoms, cases",2026-08-01,22,38,0
+348,SU00348,F08,"Condoms, cases",2026-09-01,21,24,0
+349,SU00349,F08,"Condoms, cases",2026-10-01,28,20,0
+350,SU00350,F08,"Condoms, cases",2026-11-01,26,45,0
+351,SU00351,F08,Naloxone kits,2024-01-01,72,83,0
+352,SU00352,F08,Naloxone kits,2024-02-01,54,83,0
+353,SU00353,F08,Naloxone kits,2024-03-01,59,90,0
+354,SU00354,F08,Naloxone kits,2024-04-01,60,37,0
+355,SU00355,F08,Naloxone kits,2024-05-01,58,92,0
+356,SU00356,F08,Naloxone kits,2024-06-01,59,99,0
+357,SU00357,F08,Naloxone kits,2024-07-01,60,66,0
+358,SU00358,F08,Naloxone kits,2024-08-01,63,112,0
+359,SU00359,F08,Naloxone kits,2024-09-01,65,99,0
+360,SU00360,F08,Naloxone kits,2024-10-01,67,95,0
+361,SU00361,F08,Naloxone kits,2024-11-01,68,80,0
+362,SU00362,F08,Naloxone kits,2024-12-01,51,84,0
+363,SU00363,F08,Naloxone kits,2025-01-01,62,101,0
+364,SU00364,F08,Naloxone kits,2025-02-01,62,45,0
+365,SU00365,F08,Naloxone kits,2025-03-01,60,104,0
+366,SU00366,F08,Naloxone kits,2025-04-01,66,115,2
+367,SU00367,F08,Naloxone kits,2025-05-01,65,50,0
+368,SU00368,F08,Naloxone kits,2025-06-01,58,109,0
+369,SU00369,F08,Naloxone kits,2025-07-01,65,45,0
+370,SU00370,F08,Naloxone kits,2025-08-01,61,72,0
+371,SU00371,F08,Naloxone kits,2025-09-01,58,64,0
+372,SU00372,F08,Naloxone kits,2025-10-01,59,93,0
+373,SU00373,F08,Naloxone kits,2025-11-01,62,53,0
+374,SU00374,F08,Naloxone kits,2025-12-01,47,31,0
+375,SU00375,F08,Naloxone kits,2026-01-01,70,99,0
+376,SU00376,F08,Naloxone kits,2026-02-01,51,70,0
+377,SU00377,F08,Naloxone kits,2026-03-01,65,52,0
+378,SU00378,F08,Naloxone kits,2026-04-01,78,88,0
+379,SU00379,F08,Naloxone kits,2026-05-01,52,54,0
+380,SU00380,F08,Naloxone kits,2026-06-01,58,56,0
+381,SU00381,F08,Naloxone kits,2026-07-01,71,83,0
+382,SU00382,F08,Naloxone kits,2026-08-01,58,49,0
+383,SU00383,F08,Naloxone kits,2026-09-01,65,69,0
+384,SU00384,F08,Naloxone kits,2026-10-01,61,87,0
+385,SU00385,F08,Naloxone kits,2026-11-01,53,95,0
+386,SU00386,F08,Hepatitis B vaccine doses,2024-01-01,42,63,0
+387,SU00387,F08,Hepatitis B vaccine doses,2024-02-01,48,87,0
+388,SU00388,F08,Hepatitis B vaccine doses,2024-03-01,32,37,0
+389,SU00389,F08,Hepatitis B vaccine doses,2024-04-01,38,24,0
+390,SU00390,F08,Hepatitis B vaccine doses,2024-05-01,36,39,0
+391,SU00391,F08,Hepatitis B vaccine doses,2024-06-01,50,61,0
+392,SU00392,F08,Hepatitis B vaccine doses,2024-07-01,36,59,0
+393,SU00393,F08,Hepatitis B vaccine doses,2024-08-01,48,49,0
+394,SU00394,F08,Hepatitis B vaccine doses,2024-09-01,41,55,0
+395,SU00395,F08,Hepatitis B vaccine doses,2024-10-01,37,57,0
+396,SU00396,F08,Hepatitis B vaccine doses,2024-11-01,45,65,0
+397,SU00397,F08,Hepatitis B vaccine doses,2024-12-01,31,20,0
+398,SU00398,F08,Hepatitis B vaccine doses,2025-01-01,39,52,0
+399,SU00399,F08,Hepatitis B vaccine doses,2025-02-01,36,46,0
+400,SU00400,F08,Hepatitis B vaccine doses,2025-03-01,38,35,0
+401,SU00401,F08,Hepatitis B vaccine doses,2025-04-01,44,57,0
+402,SU00402,F08,Hepatitis B vaccine doses,2025-05-01,32,21,0
+403,SU00403,F08,Hepatitis B vaccine doses,2025-06-01,46,29,0
+404,SU00404,F08,Hepatitis B vaccine doses,2025-07-01,45,60,0
+405,SU00405,F08,Hepatitis B vaccine doses,2025-08-01,38,30,0
+406,SU00406,F08,Hepatitis B vaccine doses,2025-09-01,32,33,0
+407,SU00407,F08,Hepatitis B vaccine doses,2025-10-01,32,33,0
+408,SU00408,F08,Hepatitis B vaccine doses,2025-11-01,35,53,0
+409,SU00409,F08,Hepatitis B vaccine doses,2025-12-01,30,46,0
+410,SU00410,F08,Hepatitis B vaccine doses,2026-01-01,32,28,0
+411,SU00411,F08,Hepatitis B vaccine doses,2026-02-01,37,67,0
+412,SU00412,F08,Hepatitis B vaccine doses,2026-03-01,35,33,0
+413,SU00413,F08,Hepatitis B vaccine doses,2026-04-01,36,52,0
+414,SU00414,F08,Hepatitis B vaccine doses,2026-05-01,33,22,0
+415,SU00415,F08,Hepatitis B vaccine doses,2026-06-01,49,46,0
+416,SU00416,F08,Hepatitis B vaccine doses,2026-07-01,37,23,0
+417,SU00417,F08,Hepatitis B vaccine doses,2026-08-01,41,62,0
+418,SU00418,F08,Hepatitis B vaccine doses,2026-09-01,41,49,0
+419,SU00419,F08,Hepatitis B vaccine doses,2026-10-01,47,51,0
+420,SU00420,F08,Hepatitis B vaccine doses,2026-11-01,38,25,0
+421,SU00421,F08,Mpox vaccine doses,2024-01-01,26,27,0
+422,SU00422,F08,Mpox vaccine doses,2024-02-01,28,50,0
+423,SU00423,F08,Mpox vaccine doses,2024-03-01,23,43,0
+424,SU00424,F08,Mpox vaccine doses,2024-04-01,22,38,0
+425,SU00425,F08,Mpox vaccine doses,2024-05-01,26,32,0
+426,SU00426,F08,Mpox vaccine doses,2024-06-01,31,23,0
+427,SU00427,F08,Mpox vaccine doses,2024-07-01,23,26,0
+428,SU00428,F08,Mpox vaccine doses,2024-08-01,34,59,0
+429,SU00429,F08,Mpox vaccine doses,2024-09-01,30,54,0
+430,SU00430,F08,Mpox vaccine doses,2024-10-01,31,51,0
+431,SU00431,F08,Mpox vaccine doses,2024-11-01,23,35,0
+432,SU00432,F08,Mpox vaccine doses,2024-12-01,32,46,0
+433,SU00433,F08,Mpox vaccine doses,2025-01-01,30,52,0
+434,SU00434,F08,Mpox vaccine doses,2025-02-01,37,36,0
+435,SU00435,F08,Mpox vaccine doses,2025-03-01,27,30,0
+436,SU00436,F08,Mpox vaccine doses,2025-04-01,34,38,0
+437,SU00437,F08,Mpox vaccine doses,2025-05-01,27,46,0
+438,SU00438,F08,Mpox vaccine doses,2025-06-01,41,68,0
+439,SU00439,F08,Mpox vaccine doses,2025-07-01,34,28,0
+440,SU00440,F08,Mpox vaccine doses,2025-08-01,26,32,0
+441,SU00441,F08,Mpox vaccine doses,2025-09-01,32,38,0
+442,SU00442,F08,Mpox vaccine doses,2025-10-01,30,28,0
+443,SU00443,F08,Mpox vaccine doses,2025-11-01,23,39,0
+444,SU00444,F08,Mpox vaccine doses,2025-12-01,31,34,0
+445,SU00445,F08,Mpox vaccine doses,2026-01-01,22,27,0
+446,SU00446,F08,Mpox vaccine doses,2026-02-01,30,20,0
+447,SU00447,F08,Mpox vaccine doses,2026-03-01,42,45,0
+448,SU00448,F08,Mpox vaccine doses,2026-04-01,24,40,0
+449,SU00449,F08,Mpox vaccine doses,2026-05-01,32,27,0
+450,SU00450,F08,Mpox vaccine doses,2026-06-01,33,37,0
+451,SU00451,F08,Mpox vaccine doses,2026-07-01,29,18,0
+452,SU00452,F08,Mpox vaccine doses,2026-08-01,26,45,0
+453,SU00453,F08,Mpox vaccine doses,2026-09-01,32,30,0
+454,SU00454,F08,Mpox vaccine doses,2026-10-01,24,17,0
+455,SU00455,F08,Mpox vaccine doses,2026-11-01,27,43,0
+456,SU00456,F08,Dental sealant kits,2024-01-01,17,15,0
+457,SU00457,F08,Dental sealant kits,2024-02-01,19,36,0
+458,SU00458,F08,Dental sealant kits,2024-03-01,25,17,0
+459,SU00459,F08,Dental sealant kits,2024-04-01,31,24,0
+460,SU00460,F08,Dental sealant kits,2024-05-01,21,37,0
+461,SU00461,F08,Dental sealant kits,2024-06-01,19,29,0
+462,SU00462,F08,Dental sealant kits,2024-07-01,17,16,0
+463,SU00463,F08,Dental sealant kits,2024-08-01,23,31,0
+464,SU00464,F08,Dental sealant kits,2024-09-01,29,44,0
+465,SU00465,F08,Dental sealant kits,2024-10-01,25,45,0
+466,SU00466,F08,Dental sealant kits,2024-11-01,24,29,0
+467,SU00467,F08,Dental sealant kits,2024-12-01,22,19,0
+468,SU00468,F08,Dental sealant kits,2025-01-01,22,34,0
+469,SU00469,F08,Dental sealant kits,2025-02-01,17,10,0
+470,SU00470,F08,Dental sealant kits,2025-03-01,25,45,0
+471,SU00471,F08,Dental sealant kits,2025-04-01,15,10,0
+472,SU00472,F08,Dental sealant kits,2025-05-01,19,15,0
+473,SU00473,F08,Dental sealant kits,2025-06-01,19,23,0
+474,SU00474,F08,Dental sealant kits,2025-07-01,17,23,0
+475,SU00475,F08,Dental sealant kits,2025-08-01,18,12,0
+476,SU00476,F08,Dental sealant kits,2025-09-01,20,29,0
+477,SU00477,F08,Dental sealant kits,2025-10-01,23,21,0
+478,SU00478,F08,Dental sealant kits,2025-11-01,22,20,0
+479,SU00479,F08,Dental sealant kits,2025-12-01,32,54,0
+480,SU00480,F08,Dental sealant kits,2026-01-01,22,38,0
+481,SU00481,F08,Dental sealant kits,2026-02-01,21,36,0
+482,SU00482,F08,Dental sealant kits,2026-03-01,13,20,0
+483,SU00483,F08,Dental sealant kits,2026-04-01,16,19,0
+484,SU00484,F08,Dental sealant kits,2026-05-01,18,21,0
+485,SU00485,F08,Dental sealant kits,2026-06-01,28,43,0
+486,SU00486,F08,Dental sealant kits,2026-07-01,28,24,0
+487,SU00487,F08,Dental sealant kits,2026-08-01,12,7,0
+488,SU00488,F08,Dental sealant kits,2026-09-01,21,31,0
+489,SU00489,F08,Dental sealant kits,2026-10-01,18,17,0
+490,SU00490,F08,Dental sealant kits,2026-11-01,23,23,0
+491,SU00491,F06,Benzathine penicillin doses,2024-01-01,14,14,0
+492,SU00492,F06,Benzathine penicillin doses,2024-02-01,13,22,0
+493,SU00493,F06,Benzathine penicillin doses,2024-03-01,15,13,0
+494,SU00494,F06,Benzathine penicillin doses,2024-04-01,10,6,0
+495,SU00495,F06,Benzathine penicillin doses,2024-05-01,10,16,0
+496,SU00496,F06,Benzathine penicillin doses,2024-06-01,17,25,0
+497,SU00497,F06,Benzathine penicillin doses,2024-07-01,18,16,0
+498,SU00498,F06,Benzathine penicillin doses,2024-08-01,10,11,0
+499,SU00499,F06,Benzathine penicillin doses,2024-09-01,10,17,0
+500,SU00500,F06,Benzathine penicillin doses,2024-10-01,18,29,0
+501,SU00501,F06,Benzathine penicillin doses,2024-11-01,11,12,0
+502,SU00502,F06,Benzathine penicillin doses,2024-12-01,10,12,0
+503,SU00503,F06,Benzathine penicillin doses,2025-01-01,8,5,0
+504,SU00504,F06,Benzathine penicillin doses,2025-02-01,9,7,0
+505,SU00505,F06,Benzathine penicillin doses,2025-03-01,10,14,0
+506,SU00506,F06,Benzathine penicillin doses,2025-04-01,16,18,0
+507,SU00507,F06,Benzathine penicillin doses,2025-05-01,13,19,0
+508,SU00508,F06,Benzathine penicillin doses,2025-06-01,10,10,0
+509,SU00509,F06,Benzathine penicillin doses,2025-07-01,14,15,0
+510,SU00510,F06,Benzathine penicillin doses,2025-08-01,17,20,0
+511,SU00511,F06,Benzathine penicillin doses,2025-09-01,18,12,0
+512,SU00512,F06,Benzathine penicillin doses,2025-10-01,9,12,0
+513,SU00513,F06,Benzathine penicillin doses,2025-11-01,13,8,0
+514,SU00514,F06,Benzathine penicillin doses,2025-12-01,11,16,0
+515,SU00515,F06,Benzathine penicillin doses,2026-01-01,3,2,0
+516,SU00516,F06,Benzathine penicillin doses,2026-02-01,12,8,0
+517,SU00517,F06,Benzathine penicillin doses,2026-03-01,11,13,0
+518,SU00518,F06,Benzathine penicillin doses,2026-04-01,9,6,0
+519,SU00519,F06,Benzathine penicillin doses,2026-05-01,13,8,0
+520,SU00520,F06,Benzathine penicillin doses,2026-06-01,10,12,0
+521,SU00521,F06,Benzathine penicillin doses,2026-07-01,11,16,0
+522,SU00522,F06,Benzathine penicillin doses,2026-08-01,15,17,0
+523,SU00523,F06,Benzathine penicillin doses,2026-09-01,15,9,0
+524,SU00524,F06,Benzathine penicillin doses,2026-10-01,13,17,0
+525,SU00525,F06,Benzathine penicillin doses,2026-11-01,14,20,0
+526,SU00526,F06,Rapid HIV tests,2024-01-01,69,111,0
+527,SU00527,F06,Rapid HIV tests,2024-02-01,100,85,0
+528,SU00528,F06,Rapid HIV tests,2024-03-01,73,107,0
+529,SU00529,F06,Rapid HIV tests,2024-04-01,85,143,0
+530,SU00530,F06,Rapid HIV tests,2024-05-01,99,63,0
+531,SU00531,F06,Rapid HIV tests,2024-06-01,79,65,0
+532,SU00532,F06,Rapid HIV tests,2024-07-01,88,69,0
+533,SU00533,F06,Rapid HIV tests,2024-08-01,76,135,0
+534,SU00534,F06,Rapid HIV tests,2024-09-01,77,56,0
+535,SU00535,F06,Rapid HIV tests,2024-10-01,76,116,0
+536,SU00536,F06,Rapid HIV tests,2024-11-01,98,103,0
+537,SU00537,F06,Rapid HIV tests,2024-12-01,86,87,0
+538,SU00538,F06,Rapid HIV tests,2025-01-01,70,81,0
+539,SU00539,F06,Rapid HIV tests,2025-02-01,80,136,0
+540,SU00540,F06,Rapid HIV tests,2025-03-01,80,127,0
+541,SU00541,F06,Rapid HIV tests,2025-04-01,89,68,2
+542,SU00542,F06,Rapid HIV tests,2025-05-01,82,107,0
+543,SU00543,F06,Rapid HIV tests,2025-06-01,75,121,0
+544,SU00544,F06,Rapid HIV tests,2025-07-01,69,108,0
+545,SU00545,F06,Rapid HIV tests,2025-08-01,80,66,0
+546,SU00546,F06,Rapid HIV tests,2025-09-01,91,126,0
+547,SU00547,F06,Rapid HIV tests,2025-10-01,64,82,0
+548,SU00548,F06,Rapid HIV tests,2025-11-01,88,109,0
+549,SU00549,F06,Rapid HIV tests,2025-12-01,91,163,0
+550,SU00550,F06,Rapid HIV tests,2026-01-01,80,94,0
+551,SU00551,F06,Rapid HIV tests,2026-02-01,76,81,0
+552,SU00552,F06,Rapid HIV tests,2026-03-01,92,59,0
+553,SU00553,F06,Rapid HIV tests,2026-04-01,63,86,0
+554,SU00554,F06,Rapid HIV tests,2026-05-01,62,46,0
+555,SU00555,F06,Rapid HIV tests,2026-06-01,82,99,0
+556,SU00556,F06,Rapid HIV tests,2026-07-01,75,57,0
+557,SU00557,F06,Rapid HIV tests,2026-08-01,68,97,0
+558,SU00558,F06,Rapid HIV tests,2026-09-01,81,87,0
+559,SU00559,F06,Rapid HIV tests,2026-10-01,65,49,0
+560,SU00560,F06,Rapid HIV tests,2026-11-01,87,91,0
+561,SU00561,F06,"Condoms, cases",2024-01-01,14,23,0
+562,SU00562,F06,"Condoms, cases",2024-02-01,8,14,0
+563,SU00563,F06,"Condoms, cases",2024-03-01,4,6,0
+564,SU00564,F06,"Condoms, cases",2024-04-01,8,10,0
+565,SU00565,F06,"Condoms, cases",2024-05-01,5,8,0
+566,SU00566,F06,"Condoms, cases",2024-06-01,11,7,0
+567,SU00567,F06,"Condoms, cases",2024-07-01,8,12,0
+568,SU00568,F06,"Condoms, cases",2024-08-01,13,11,0
+569,SU00569,F06,"Condoms, cases",2024-09-01,9,14,0
+570,SU00570,F06,"Condoms, cases",2024-10-01,12,20,0
+571,SU00571,F06,"Condoms, cases",2024-11-01,9,12,0
+572,SU00572,F06,"Condoms, cases",2024-12-01,8,9,0
+573,SU00573,F06,"Condoms, cases",2025-01-01,4,4,0
+574,SU00574,F06,"Condoms, cases",2025-02-01,6,11,0
+575,SU00575,F06,"Condoms, cases",2025-03-01,8,15,2
+576,SU00576,F06,"Condoms, cases",2025-04-01,16,21,0
+577,SU00577,F06,"Condoms, cases",2025-05-01,8,6,0
+578,SU00578,F06,"Condoms, cases",2025-06-01,7,9,0
+579,SU00579,F06,"Condoms, cases",2025-07-01,10,8,0
+580,SU00580,F06,"Condoms, cases",2025-08-01,10,8,0
+581,SU00581,F06,"Condoms, cases",2025-09-01,12,8,0
+582,SU00582,F06,"Condoms, cases",2025-10-01,5,7,0
+583,SU00583,F06,"Condoms, cases",2025-11-01,9,9,0
+584,SU00584,F06,"Condoms, cases",2025-12-01,11,19,0
+585,SU00585,F06,"Condoms, cases",2026-01-01,11,7,0
+586,SU00586,F06,"Condoms, cases",2026-02-01,8,10,0
+587,SU00587,F06,"Condoms, cases",2026-03-01,9,10,0
+588,SU00588,F06,"Condoms, cases",2026-04-01,9,10,0
+589,SU00589,F06,"Condoms, cases",2026-05-01,14,9,0
+590,SU00590,F06,"Condoms, cases",2026-06-01,12,19,0
+591,SU00591,F06,"Condoms, cases",2026-07-01,8,13,0
+592,SU00592,F06,"Condoms, cases",2026-08-01,16,30,0
+593,SU00593,F06,"Condoms, cases",2026-09-01,12,13,0
+594,SU00594,F06,"Condoms, cases",2026-10-01,7,6,0
+595,SU00595,F06,"Condoms, cases",2026-11-01,12,16,0
+596,SU00596,F06,Naloxone kits,2024-01-01,19,12,0
+597,SU00597,F06,Naloxone kits,2024-02-01,26,20,0
+598,SU00598,F06,Naloxone kits,2024-03-01,25,44,0
+599,SU00599,F06,Naloxone kits,2024-04-01,26,21,0
+600,SU00600,F06,Naloxone kits,2024-05-01,18,14,0
+601,SU00601,F06,Naloxone kits,2024-06-01,27,16,0
+602,SU00602,F06,Naloxone kits,2024-07-01,19,16,0
+603,SU00603,F06,Naloxone kits,2024-08-01,24,19,0
+604,SU00604,F06,Naloxone kits,2024-09-01,21,32,0
+605,SU00605,F06,Naloxone kits,2024-10-01,22,16,0
+606,SU00606,F06,Naloxone kits,2024-11-01,16,16,0
+607,SU00607,F06,Naloxone kits,2024-12-01,15,19,0
+608,SU00608,F06,Naloxone kits,2025-01-01,14,17,0
+609,SU00609,F06,Naloxone kits,2025-02-01,26,19,0
+610,SU00610,F06,Naloxone kits,2025-03-01,20,25,0
+611,SU00611,F06,Naloxone kits,2025-04-01,24,22,0
+612,SU00612,F06,Naloxone kits,2025-05-01,23,13,0
+613,SU00613,F06,Naloxone kits,2025-06-01,20,13,0
+614,SU00614,F06,Naloxone kits,2025-07-01,8,10,0
+615,SU00615,F06,Naloxone kits,2025-08-01,38,37,0
+616,SU00616,F06,Naloxone kits,2025-09-01,25,39,0
+617,SU00617,F06,Naloxone kits,2025-10-01,23,24,0
+618,SU00618,F06,Naloxone kits,2025-11-01,19,21,0
+619,SU00619,F06,Naloxone kits,2025-12-01,32,52,0
+620,SU00620,F06,Naloxone kits,2026-01-01,22,13,0
+621,SU00621,F06,Naloxone kits,2026-02-01,22,22,0
+622,SU00622,F06,Naloxone kits,2026-03-01,24,37,0
+623,SU00623,F06,Naloxone kits,2026-04-01,18,29,0
+624,SU00624,F06,Naloxone kits,2026-05-01,26,43,0
+625,SU00625,F06,Naloxone kits,2026-06-01,16,26,0
+626,SU00626,F06,Naloxone kits,2026-07-01,20,13,0
+627,SU00627,F06,Naloxone kits,2026-08-01,23,32,0
+628,SU00628,F06,Naloxone kits,2026-09-01,16,16,0
+629,SU00629,F06,Naloxone kits,2026-10-01,18,11,0
+630,SU00630,F06,Naloxone kits,2026-11-01,20,27,0
+631,SU00631,F06,Hepatitis B vaccine doses,2024-01-01,8,8,0
+632,SU00632,F06,Hepatitis B vaccine doses,2024-02-01,12,9,0
+633,SU00633,F06,Hepatitis B vaccine doses,2024-03-01,10,12,0
+634,SU00634,F06,Hepatitis B vaccine doses,2024-04-01,11,20,0
+635,SU00635,F06,Hepatitis B vaccine doses,2024-05-01,11,6,0
+636,SU00636,F06,Hepatitis B vaccine doses,2024-06-01,12,10,0
+637,SU00637,F06,Hepatitis B vaccine doses,2024-07-01,11,10,0
+638,SU00638,F06,Hepatitis B vaccine doses,2024-08-01,15,13,0
+639,SU00639,F06,Hepatitis B vaccine doses,2024-09-01,14,11,0
+640,SU00640,F06,Hepatitis B vaccine doses,2024-10-01,15,27,0
+641,SU00641,F06,Hepatitis B vaccine doses,2024-11-01,13,21,0
+642,SU00642,F06,Hepatitis B vaccine doses,2024-12-01,18,23,0
+643,SU00643,F06,Hepatitis B vaccine doses,2025-01-01,14,15,0
+644,SU00644,F06,Hepatitis B vaccine doses,2025-02-01,13,9,0
+645,SU00645,F06,Hepatitis B vaccine doses,2025-03-01,20,18,0
+646,SU00646,F06,Hepatitis B vaccine doses,2025-04-01,9,9,0
+647,SU00647,F06,Hepatitis B vaccine doses,2025-05-01,16,24,0
+648,SU00648,F06,Hepatitis B vaccine doses,2025-06-01,12,12,0
+649,SU00649,F06,Hepatitis B vaccine doses,2025-07-01,14,26,0
+650,SU00650,F06,Hepatitis B vaccine doses,2025-08-01,10,8,0
+651,SU00651,F06,Hepatitis B vaccine doses,2025-09-01,16,11,0
+652,SU00652,F06,Hepatitis B vaccine doses,2025-10-01,19,32,0
+653,SU00653,F06,Hepatitis B vaccine doses,2025-11-01,15,12,0
+654,SU00654,F06,Hepatitis B vaccine doses,2025-12-01,15,28,0
+655,SU00655,F06,Hepatitis B vaccine doses,2026-01-01,14,19,0
+656,SU00656,F06,Hepatitis B vaccine doses,2026-02-01,24,37,0
+657,SU00657,F06,Hepatitis B vaccine doses,2026-03-01,10,14,0
+658,SU00658,F06,Hepatitis B vaccine doses,2026-04-01,18,32,0
+659,SU00659,F06,Hepatitis B vaccine doses,2026-05-01,11,15,0
+660,SU00660,F06,Hepatitis B vaccine doses,2026-06-01,10,14,0
+661,SU00661,F06,Hepatitis B vaccine doses,2026-07-01,13,12,0
+662,SU00662,F06,Hepatitis B vaccine doses,2026-08-01,10,8,0
+663,SU00663,F06,Hepatitis B vaccine doses,2026-09-01,15,11,0
+664,SU00664,F06,Hepatitis B vaccine doses,2026-10-01,9,16,0
+665,SU00665,F06,Hepatitis B vaccine doses,2026-11-01,13,20,0
+666,SU00666,F06,Mpox vaccine doses,2024-01-01,12,17,0
+667,SU00667,F06,Mpox vaccine doses,2024-02-01,16,18,0
+668,SU00668,F06,Mpox vaccine doses,2024-03-01,13,7,0
+669,SU00669,F06,Mpox vaccine doses,2024-04-01,10,18,0
+670,SU00670,F06,Mpox vaccine doses,2024-05-01,8,11,0
+671,SU00671,F06,Mpox vaccine doses,2024-06-01,9,6,0
+672,SU00672,F06,Mpox vaccine doses,2024-07-01,4,6,0
+673,SU00673,F06,Mpox vaccine doses,2024-08-01,9,9,0
+674,SU00674,F06,Mpox vaccine doses,2024-09-01,8,13,0
+675,SU00675,F06,Mpox vaccine doses,2024-10-01,9,11,0
+676,SU00676,F06,Mpox vaccine doses,2024-11-01,9,10,0
+677,SU00677,F06,Mpox vaccine doses,2024-12-01,13,12,0
+678,SU00678,F06,Mpox vaccine doses,2025-01-01,4,4,0
+679,SU00679,F06,Mpox vaccine doses,2025-02-01,5,5,0
+680,SU00680,F06,Mpox vaccine doses,2025-03-01,9,10,0
+681,SU00681,F06,Mpox vaccine doses,2025-04-01,10,10,0
+682,SU00682,F06,Mpox vaccine doses,2025-05-01,9,11,0
+683,SU00683,F06,Mpox vaccine doses,2025-06-01,9,13,0
+684,SU00684,F06,Mpox vaccine doses,2025-07-01,9,8,0
+685,SU00685,F06,Mpox vaccine doses,2025-08-01,10,18,0
+686,SU00686,F06,Mpox vaccine doses,2025-09-01,10,16,0
+687,SU00687,F06,Mpox vaccine doses,2025-10-01,18,24,0
+688,SU00688,F06,Mpox vaccine doses,2025-11-01,13,23,0
+689,SU00689,F06,Mpox vaccine doses,2025-12-01,11,7,0
+690,SU00690,F06,Mpox vaccine doses,2026-01-01,4,7,0
+691,SU00691,F06,Mpox vaccine doses,2026-02-01,12,10,0
+692,SU00692,F06,Mpox vaccine doses,2026-03-01,17,20,0
+693,SU00693,F06,Mpox vaccine doses,2026-04-01,15,17,0
+694,SU00694,F06,Mpox vaccine doses,2026-05-01,4,5,0
+695,SU00695,F06,Mpox vaccine doses,2026-06-01,4,2,0
+696,SU00696,F06,Mpox vaccine doses,2026-07-01,14,21,0
+697,SU00697,F06,Mpox vaccine doses,2026-08-01,13,11,0
+698,SU00698,F06,Mpox vaccine doses,2026-09-01,13,20,0
+699,SU00699,F06,Mpox vaccine doses,2026-10-01,8,13,0
+700,SU00700,F06,Mpox vaccine doses,2026-11-01,14,9,0
+701,SU00701,F06,Dental sealant kits,2024-01-01,13,8,0
+702,SU00702,F06,Dental sealant kits,2024-02-01,9,6,0
+703,SU00703,F06,Dental sealant kits,2024-03-01,8,5,0
+704,SU00704,F06,Dental sealant kits,2024-04-01,10,13,0
+705,SU00705,F06,Dental sealant kits,2024-05-01,4,3,0
+706,SU00706,F06,Dental sealant kits,2024-06-01,6,7,0
+707,SU00707,F06,Dental sealant kits,2024-07-01,8,13,0
+708,SU00708,F06,Dental sealant kits,2024-08-01,10,17,0
+709,SU00709,F06,Dental sealant kits,2024-09-01,7,6,0
+710,SU00710,F06,Dental sealant kits,2024-10-01,5,4,0
+711,SU00711,F06,Dental sealant kits,2024-11-01,11,17,0
+712,SU00712,F06,Dental sealant kits,2024-12-01,4,5,0
+713,SU00713,F06,Dental sealant kits,2025-01-01,3,3,0
+714,SU00714,F06,Dental sealant kits,2025-02-01,8,12,0
+715,SU00715,F06,Dental sealant kits,2025-03-01,6,6,0
+716,SU00716,F06,Dental sealant kits,2025-04-01,10,18,0
+717,SU00717,F06,Dental sealant kits,2025-05-01,12,8,0
+718,SU00718,F06,Dental sealant kits,2025-06-01,11,18,0
+719,SU00719,F06,Dental sealant kits,2025-07-01,5,8,0
+720,SU00720,F06,Dental sealant kits,2025-08-01,5,4,0
+721,SU00721,F06,Dental sealant kits,2025-09-01,7,4,0
+722,SU00722,F06,Dental sealant kits,2025-10-01,6,5,0
+723,SU00723,F06,Dental sealant kits,2025-11-01,6,10,0
+724,SU00724,F06,Dental sealant kits,2025-12-01,4,6,0
+725,SU00725,F06,Dental sealant kits,2026-01-01,8,5,0
+726,SU00726,F06,Dental sealant kits,2026-02-01,11,15,0
+727,SU00727,F06,Dental sealant kits,2026-03-01,9,16,0
+728,SU00728,F06,Dental sealant kits,2026-04-01,11,19,0
+729,SU00729,F06,Dental sealant kits,2026-05-01,9,13,0
+730,SU00730,F06,Dental sealant kits,2026-06-01,9,7,0
+731,SU00731,F06,Dental sealant kits,2026-07-01,5,6,0
+732,SU00732,F06,Dental sealant kits,2026-08-01,11,7,0
+733,SU00733,F06,Dental sealant kits,2026-09-01,8,12,0
+734,SU00734,F06,Dental sealant kits,2026-10-01,8,7,0
+735,SU00735,F06,Dental sealant kits,2026-11-01,17,22,0
+736,SU00576,F06,"Condoms, cases",2025-04-01,16,21,0
+737,SU00009,F04,Benzathine penicillin doses,2024-09-01,47,60,0

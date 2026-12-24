@@ -1,0 +1,52 @@
+{
+  "seed": 36024,
+  "deprivation_log_odds_per_quintile": {
+    "FLU": 0.05,
+    "COV": 0.05,
+    "RSV": 0.05,
+    "HCV": 0.3,
+    "LTB": 0.22,
+    "PBB": 0.35,
+    "DM2": 0.18,
+    "CKD": 0.15
+  },
+  "age_log_odds_per_decade": {
+    "FLU": 0.0,
+    "COV": 0.05,
+    "RSV": 0.0,
+    "HCV": 0.05,
+    "LTB": 0.08,
+    "PBB": 0.0,
+    "DM2": 0.3,
+    "CKD": 0.4
+  },
+  "chronic_visit_diagnosis_log_rate_per_quintile": 0.16,
+  "race_ethnicity_effect": "none: assigned independently of all outcomes",
+  "navigation_program": {
+    "facilities": [
+      "F02",
+      "F05",
+      "F08"
+    ],
+    "start": "2025-01-01",
+    "linkage_hazard_ratio": 1.6
+  },
+  "outbreak": {
+    "region": "Northreach",
+    "condition": "FLU",
+    "start": "2025-05-04",
+    "end": "2025-05-31",
+    "logit": 2.6,
+    "testing_multiplier": 5.0
+  },
+  "slow_laboratory": {
+    "facility": "F04",
+    "start": "2024-07-01",
+    "end": "2024-09-30",
+    "extra_days": 4
+  },
+  "long_wait_facility": {
+    "facility": "F07",
+    "extra_minutes": 14
+  }
+}

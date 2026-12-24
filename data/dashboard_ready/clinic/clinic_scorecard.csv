@@ -1,0 +1,58 @@
+Site,PeriodStart,PeriodEnd,FrameworkArea,MeasureCode,MeasureName,CurrentPct,PriorYearPct,ChangePoints,TargetValue,TargetStatus,OwnerRole
+All sites,2025-12-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",97.1,97.7,-0.6,97,Met,Data engineer
+All sites,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",57.6,61.8,-4.2,65,Off target,Dental director
+All sites,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",,,,90,Too few to show,HIV services lead
+All sites,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",58.8,58.5,0.3,60,Close,HIV services lead
+All sites,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",64.7,63.1,1.6,70,Off target,Behavioral health lead
+All sites,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",84.3,72.8,11.5,85,Close,Sexual health lead
+All sites,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",73.8,70.3,3.5,90,Off target,Maternal and child health lead
+All sites,2025-12-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",30.1,31.4,-1.3,30,Met,Patient experience lead
+All sites,2025-12-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",86.7,85.8,0.9,85,Met,Patient experience lead
+All sites,2025-12-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",62.7,60.1,2.6,75,Off target,Clinic operations manager
+All sites,2025-12-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",16.6,16.3,0.3,12,Close,Clinic operations manager
+All sites,2025-12-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",12.5,12.3,0.2,10,Close,Workforce lead
+All sites,2025-12-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",92.6,92.2,0.4,85,Met,Clinic operations manager
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",55.1,60.5,-5.4,65,Off target,Dental director
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",,,,90,Too few to show,HIV services lead
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",56.9,56.8,0.1,60,Close,HIV services lead
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",66.0,65.8,0.2,70,Close,Behavioral health lead
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",81.9,71.7,10.2,85,Close,Sexual health lead
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",87.1,83.7,3.4,90,Close,Maternal and child health lead
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",31.8,30.8,1.0,30,Met,Patient experience lead
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",86.8,85.3,1.5,85,Met,Patient experience lead
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",64.1,61.4,2.7,75,Off target,Clinic operations manager
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",16.5,15.9,0.6,12,Close,Clinic operations manager
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",13.8,12.8,1.0,10,Close,Workforce lead
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",97.5,97.3,0.2,85,Met,Clinic operations manager
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",,,,90,Too few to show,HIV services lead
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",61.9,62.4,-0.5,60,Met,HIV services lead
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",60.9,61.4,-0.5,70,Off target,Behavioral health lead
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",90.0,73.2,16.8,85,Met,Sexual health lead
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",26.1,29.4,-3.3,30,Close,Patient experience lead
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",83.7,89.7,-6.0,85,Close,Patient experience lead
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",67.3,65.3,2.0,75,Off target,Clinic operations manager
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",15.5,14.4,1.1,12,Close,Clinic operations manager
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",7.2,10.5,-3.3,10,Met,Workforce lead
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",99.0,97.8,1.2,85,Met,Clinic operations manager
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",60.0,63.0,-3.0,65,Close,Dental director
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",,,,90,Too few to show,HIV services lead
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",60.3,59.3,1.0,60,Met,HIV services lead
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",64.9,60.5,4.4,70,Off target,Behavioral health lead
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",85.8,74.3,11.5,85,Met,Sexual health lead
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",62.0,60.9,1.1,90,Off target,Maternal and child health lead
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",28.9,31.7,-2.8,30,Close,Patient experience lead
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",86.4,85.8,0.6,85,Met,Patient experience lead
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",60.5,57.8,2.7,75,Off target,Clinic operations manager
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",17.0,17.2,-0.2,12,Close,Clinic operations manager
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",14.0,13.3,0.7,10,Close,Workforce lead
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",85.0,84.7,0.3,85,Met,Clinic operations manager
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",,,,90,Too few to show,HIV services lead
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",,62.5,,60,Too few to show,HIV services lead
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",56.0,60.8,-4.8,70,Off target,Behavioral health lead
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",,72.1,,85,Too few to show,Sexual health lead
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",31.9,44.3,-12.4,30,Met,Patient experience lead
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",,,,85,Too few to show,Patient experience lead
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",57.1,54.9,2.2,75,Off target,Clinic operations manager
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",17.3,15.1,2.2,12,Off target,Clinic operations manager
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",8.9,9.5,-0.6,10,Met,Workforce lead
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",96.7,96.2,0.5,85,Met,Clinic operations manager

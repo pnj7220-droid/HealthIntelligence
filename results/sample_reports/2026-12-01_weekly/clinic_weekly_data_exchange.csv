@@ -1,0 +1,8 @@
+﻿InterfaceName,MessagesExpected,MessagesReceived,MessagesAccepted,ReceivedPct,AcceptedPct,MeanDelayMinutes,SilentDays,LastSilentDay
+Claims and eligibility,3183,3172,3047,99.65,96.06,87.6,0,
+Dental record system,1016,1014,982,99.8,96.84,59,0,
+Electronic case reports,706,705,681,99.86,96.6,24,0,
+Health information exchange,4293,4280,4226,99.7,98.74,17.6,0,
+Immunization registry,1491,1489,1457,99.87,97.85,34.7,0,
+Laboratory results,5392,5365,5303,99.5,98.84,15.4,0,
+Patient survey platform,628,626,620,99.68,99.04,160.4,0,

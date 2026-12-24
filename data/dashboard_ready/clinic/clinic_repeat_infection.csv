@@ -1,0 +1,21 @@
+Site,PeriodStart,PeriodEnd,InfectionCode,PeopleWithInfection,RetestedPct,RepeatWithin12MonthsPct
+All sites,2024-01-01,2026-11-30,CT,1010,14.4,3.9
+All sites,2024-01-01,2026-11-30,NG,767,13.3,2.1
+All sites,2024-01-01,2026-11-30,SYPH,318,9.7,
+All sites,2024-01-01,2026-11-30,TRICH,491,12.8,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,CT,520,14.6,3.8
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,NG,386,16.1,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,SYPH,154,9.1,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,TRICH,236,10.6,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,CT,101,12.9,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,NG,73,,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,SYPH,33,,0.0
+Pinecrest Mobile unit,2024-01-01,2026-11-30,TRICH,56,,0.0
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,CT,388,14.4,3.4
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,NG,302,11.6,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,SYPH,122,,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,TRICH,182,17.0,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,CT,28,,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,NG,19,,0.0
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,SYPH,,,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,TRICH,21,,0.0

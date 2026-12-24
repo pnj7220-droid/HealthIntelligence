@@ -1,0 +1,43 @@
+Site,PeriodStart,PeriodEnd,FacilityName,ItemName,MeanMonthlyUse,LatestOnHand,MonthsOfSupply,DaysOutOfStock,LastStockoutMonth
+All sites,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Benzathine penicillin doses,41.1,62,1.51,1,2024-02-01
+All sites,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,"Condoms, cases",30.5,19,0.62,0,
+All sites,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Dental sealant kits,25.2,46,1.83,2,2025-01-01
+All sites,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Hepatitis B vaccine doses,44.5,64,1.44,0,
+All sites,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Mpox vaccine doses,34.6,28,0.81,5,2025-02-01
+All sites,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Naloxone kits,70.5,104,1.47,0,
+All sites,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Rapid HIV tests,259.9,438,1.69,0,
+All sites,2024-01-01,2026-11-30,Pinecrest Mobile unit,Benzathine penicillin doses,12.3,20,1.63,0,
+All sites,2024-01-01,2026-11-30,Pinecrest Mobile unit,"Condoms, cases",9.5,16,1.68,2,2025-03-01
+All sites,2024-01-01,2026-11-30,Pinecrest Mobile unit,Dental sealant kits,8.1,22,2.71,0,
+All sites,2024-01-01,2026-11-30,Pinecrest Mobile unit,Hepatitis B vaccine doses,13.4,20,1.49,0,
+All sites,2024-01-01,2026-11-30,Pinecrest Mobile unit,Mpox vaccine doses,10.1,9,0.89,0,
+All sites,2024-01-01,2026-11-30,Pinecrest Mobile unit,Naloxone kits,21.6,27,1.25,0,
+All sites,2024-01-01,2026-11-30,Pinecrest Mobile unit,Rapid HIV tests,79.9,91,1.14,2,2025-04-01
+All sites,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Benzathine penicillin doses,34.4,32,0.93,12,2025-03-01
+All sites,2024-01-01,2026-11-30,Sable Ridge Public health clinic,"Condoms, cases",24.5,45,1.84,2,2025-04-01
+All sites,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Dental sealant kits,21.2,23,1.09,0,
+All sites,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Hepatitis B vaccine doses,38.8,25,0.64,0,
+All sites,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Mpox vaccine doses,29.2,43,1.47,0,
+All sites,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Naloxone kits,61.2,95,1.55,2,2025-04-01
+All sites,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Rapid HIV tests,219.6,226,1.03,1,2024-02-01
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Benzathine penicillin doses,41.1,62,1.51,1,2024-02-01
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,"Condoms, cases",30.5,19,0.62,0,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Dental sealant kits,25.2,46,1.83,2,2025-01-01
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Hepatitis B vaccine doses,44.5,64,1.44,0,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Mpox vaccine doses,34.6,28,0.81,5,2025-02-01
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Naloxone kits,70.5,104,1.47,0,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Kestrel Bay Public health clinic,Rapid HIV tests,259.9,438,1.69,0,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Pinecrest Mobile unit,Benzathine penicillin doses,12.3,20,1.63,0,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Pinecrest Mobile unit,"Condoms, cases",9.5,16,1.68,2,2025-03-01
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Pinecrest Mobile unit,Dental sealant kits,8.1,22,2.71,0,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Pinecrest Mobile unit,Hepatitis B vaccine doses,13.4,20,1.49,0,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Pinecrest Mobile unit,Mpox vaccine doses,10.1,9,0.89,0,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Pinecrest Mobile unit,Naloxone kits,21.6,27,1.25,0,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Pinecrest Mobile unit,Rapid HIV tests,79.9,91,1.14,2,2025-04-01
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Benzathine penicillin doses,34.4,32,0.93,12,2025-03-01
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Sable Ridge Public health clinic,"Condoms, cases",24.5,45,1.84,2,2025-04-01
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Dental sealant kits,21.2,23,1.09,0,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Hepatitis B vaccine doses,38.8,25,0.64,0,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Mpox vaccine doses,29.2,43,1.47,0,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Naloxone kits,61.2,95,1.55,2,2025-04-01
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Sable Ridge Public health clinic,Rapid HIV tests,219.6,226,1.03,1,2024-02-01

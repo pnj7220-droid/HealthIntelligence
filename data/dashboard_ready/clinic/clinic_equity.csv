@@ -1,0 +1,86 @@
+Site,PeriodStart,PeriodEnd,Characteristic,GroupName,Requests,MeanDaysToVisit,NoShowPct
+All sites,2025-12-01,2026-11-30,Gender,Man,5154,7.3,15.8
+All sites,2025-12-01,2026-11-30,Gender,Not collected,1721,10.2,17.1
+All sites,2025-12-01,2026-11-30,Gender,Transgender or nonbinary,398,8.2,14.0
+All sites,2025-12-01,2026-11-30,Gender,Woman,8576,8.3,16.6
+All sites,2025-12-01,2026-11-30,Insurance,Commercial,4546,8.1,15.9
+All sites,2025-12-01,2026-11-30,Insurance,Medicaid,6587,8.3,16.6
+All sites,2025-12-01,2026-11-30,Insurance,Medicare,757,7.8,15.5
+All sites,2025-12-01,2026-11-30,Insurance,Uninsured,3959,8.2,16.7
+All sites,2025-12-01,2026-11-30,Language,English,12648,8.3,16.4
+All sites,2025-12-01,2026-11-30,Language,Other,846,8.4,18.4
+All sites,2025-12-01,2026-11-30,Language,Spanish,2355,7.9,15.6
+All sites,2025-12-01,2026-11-30,Race and ethnicity,American Indian or Alaska Native,153,7.2,18.7
+All sites,2025-12-01,2026-11-30,Race and ethnicity,Asian,1090,8.3,15.4
+All sites,2025-12-01,2026-11-30,Race and ethnicity,Black or African American,4722,8.3,16.8
+All sites,2025-12-01,2026-11-30,Race and ethnicity,Hispanic or Latino,3514,8.3,15.1
+All sites,2025-12-01,2026-11-30,Race and ethnicity,Multiracial,983,8.0,16.3
+All sites,2025-12-01,2026-11-30,Race and ethnicity,White,5387,8.2,16.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Gender,Man,2439,7.4,15.2
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Gender,Not collected,844,10.0,18.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Gender,Transgender or nonbinary,179,7.7,15.8
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Gender,Woman,3994,8.3,16.2
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Insurance,Commercial,2108,8.0,15.7
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Insurance,Medicaid,3091,8.5,16.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Insurance,Medicare,370,7.9,18.1
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Insurance,Uninsured,1887,7.9,15.1
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Language,English,5982,8.3,16.2
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Language,Other,387,8.0,18.6
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Language,Spanish,1087,7.5,15.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,American Indian or Alaska Native,70,6.6,
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,Asian,515,7.9,14.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,Black or African American,2220,8.3,17.2
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,Hispanic or Latino,1647,8.0,14.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,Multiracial,476,8.4,17.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,White,2528,8.2,17.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Gender,Man,538,4.6,17.7
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Gender,Not collected,155,8.1,13.3
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Gender,Transgender or nonbinary,37,7.9,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Gender,Woman,748,5.4,15.2
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Insurance,Commercial,458,5.4,12.3
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Insurance,Medicaid,601,5.3,16.1
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Insurance,Medicare,58,5.2,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Insurance,Uninsured,361,5.9,19.3
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Language,English,1183,5.4,14.6
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Language,Other,80,4.9,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Language,Spanish,215,6.0,18.8
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Race and ethnicity,American Indian or Alaska Native,15,4.7,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Race and ethnicity,Asian,110,6.0,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Race and ethnicity,Black or African American,453,5.3,14.4
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Race and ethnicity,Hispanic or Latino,337,5.8,15.7
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Race and ethnicity,Multiracial,95,5.9,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Race and ethnicity,White,468,5.2,15.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Gender,Man,2019,7.9,15.3
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Gender,Not collected,706,11.0,16.0
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Gender,Transgender or nonbinary,168,8.6,14.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Gender,Woman,3502,9.0,17.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Insurance,Commercial,1827,8.9,16.3
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Insurance,Medicaid,2667,8.9,16.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Insurance,Medicare,314,8.1,13.7
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Insurance,Uninsured,1587,9.0,17.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Language,English,5077,8.8,16.9
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Language,Other,346,9.5,18.4
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Language,Spanish,972,8.9,14.5
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,American Indian or Alaska Native,66,8.2,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,Asian,441,8.9,16.0
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,Black or African American,1898,8.9,17.0
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,Hispanic or Latino,1402,9.1,15.3
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,Multiracial,376,8.2,16.2
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Race and ethnicity,White,2212,8.8,17.3
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Gender,Man,158,8.1,21.9
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Gender,Not collected,16,10.1,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Gender,Transgender or nonbinary,14,11.1,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Gender,Woman,332,8.9,14.9
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Insurance,Commercial,153,9.0,21.9
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Insurance,Medicaid,228,8.5,15.0
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Insurance,Medicare,15,8.7,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Insurance,Uninsured,124,8.8,18.0
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Language,English,406,9.0,16.3
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Language,Other,33,8.9,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Language,Spanish,81,7.4,26.7
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Race and ethnicity,American Indian or Alaska Native,,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Race and ethnicity,Asian,24,13.2,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Race and ethnicity,Black or African American,151,8.2,15.4
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Race and ethnicity,Hispanic or Latino,128,9.0,23.7
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Race and ethnicity,Multiracial,36,6.1,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Race and ethnicity,White,179,8.8,15.9

@@ -1,0 +1,45 @@
+Site,PeriodStart,PeriodEnd,DeliveryMode,SurveyLanguage,Invited,ResponsePct
+All sites,2025-12-01,2026-11-30,Email,English,1166,18.0
+All sites,2025-12-01,2026-11-30,Email,Other,77,
+All sites,2025-12-01,2026-11-30,Email,Spanish,211,14.7
+All sites,2025-12-01,2026-11-30,Paper or tablet,English,629,43.9
+All sites,2025-12-01,2026-11-30,Paper or tablet,Other,39,28.2
+All sites,2025-12-01,2026-11-30,Paper or tablet,Spanish,129,43.4
+All sites,2025-12-01,2026-11-30,Text message,English,1525,36.3
+All sites,2025-12-01,2026-11-30,Text message,Other,108,18.5
+All sites,2025-12-01,2026-11-30,Text message,Spanish,284,32.7
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Email,English,539,18.6
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Email,Other,31,
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Email,Spanish,104,20.2
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Paper or tablet,English,310,42.6
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Paper or tablet,Other,20,
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Paper or tablet,Spanish,62,45.2
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Text message,English,726,39.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Text message,Other,49,24.5
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Text message,Spanish,142,33.1
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Email,English,118,15.3
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Email,Other,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Email,Spanish,11,0.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Paper or tablet,English,65,40.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Paper or tablet,Other,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Paper or tablet,Spanish,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Text message,English,132,31.1
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Text message,Other,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Text message,Spanish,23,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Email,English,473,18.2
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Email,Other,36,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Email,Spanish,92,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Paper or tablet,English,240,47.5
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Paper or tablet,Other,16,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Paper or tablet,Spanish,56,39.3
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Text message,English,623,33.5
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Text message,Other,49,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Text message,Spanish,108,32.4
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Email,English,36,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Email,Other,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Email,Spanish,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Paper or tablet,English,14,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Paper or tablet,Spanish,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Text message,English,44,43.2
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Text message,Other,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Text message,Spanish,11,

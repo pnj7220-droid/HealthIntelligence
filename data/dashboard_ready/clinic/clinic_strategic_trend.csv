@@ -1,0 +1,660 @@
+Site,PeriodStart,PeriodEnd,FrameworkArea,MeasureCode,MeasureName,ReportYear,ReportQuarter,ResultPct,TargetValue
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,1,59.8,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,2,58.7,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,3,61.0,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,4,59.9,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,1,60.3,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,2,59.5,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,3,60.2,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,4,61.7,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,1,62.7,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,2,63.3,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,3,62.6,75
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,4,62.0,75
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,1,54.7,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,2,54.9,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,3,62.9,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,4,58.1,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,1,63.3,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,2,57.3,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,3,73.1,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,4,52.3,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,1,63.0,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,2,61.5,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,3,49.3,65
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,1,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,2,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,3,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,4,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,1,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,2,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,3,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,4,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,1,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,2,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,3,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,4,,90
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2024,1,97.8,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2024,2,97.6,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2024,3,97.7,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2024,4,97.7,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2025,1,97.7,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2025,2,97.7,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2025,3,97.7,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2025,4,97.7,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2026,1,97.7,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2026,2,97.7,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2026,3,95.3,97
+All sites,2024-01-01,2026-11-30,Data integration and interoperability,INTERFACE_ACCEPT,"Expected interface messages accepted, percent",2026,4,97.6,97
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,1,15.7,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,2,17.9,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,3,19.0,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,4,18.0,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,1,16.5,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,2,17.0,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,3,15.2,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,4,16.0,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,1,16.5,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,2,17.7,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,3,16.1,12
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,4,16.2,12
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,1,54.7,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,2,52.7,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,3,55.9,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,4,58.7,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,1,60.9,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,2,56.9,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,3,60.5,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,4,56.5,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,1,59.1,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,2,55.2,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,3,62.9,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,4,57.7,60
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,1,64.0,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,2,63.3,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,3,65.4,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,4,62.6,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,1,61.0,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,2,64.6,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,3,63.2,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,4,61.1,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,1,65.5,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,2,66.9,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,3,64.7,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,4,61.2,70
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,1,72.5,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,2,72.3,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,3,76.3,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,4,69.3,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,1,72.8,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,2,73.0,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,3,71.8,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,4,76.6,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,1,88.3,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,2,85.9,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,3,84.9,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,4,79.1,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,1,29.9,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,2,33.1,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,3,33.5,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,4,30.0,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,1,30.4,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,2,33.1,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,3,29.6,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,4,31.1,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,1,28.6,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,2,30.5,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,3,31.4,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,4,28.5,30
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,1,87.9,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,2,88.6,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,3,87.0,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,4,86.2,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,1,85.0,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,2,86.8,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,3,87.0,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,4,84.7,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,1,86.2,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,2,85.8,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,3,89.0,85
+All sites,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,4,85.9,85
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,2,,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,3,81.0,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,4,73.9,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,1,70.5,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,2,68.5,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,3,73.1,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,4,66.3,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,1,78.8,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,2,73.9,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,3,71.8,90
+All sites,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,4,73.8,90
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,1,13.3,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,2,11.3,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,3,11.7,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,4,10.8,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,1,13.1,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,2,10.8,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,3,12.6,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,4,12.9,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,1,12.0,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,2,13.1,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,3,11.8,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,4,13.3,10
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,1,92.7,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,2,92.2,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,3,92.8,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,4,92.0,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,1,91.9,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,2,91.4,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,3,93.1,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,4,92.2,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,1,92.7,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,2,93.5,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,3,92.1,85
+All sites,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,4,91.8,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,1,60.3,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,2,58.8,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,3,60.9,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,4,59.5,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,1,60.1,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,2,60.0,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,3,64.0,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,4,63.5,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,1,64.7,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,2,65.5,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,3,63.9,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,4,61.1,75
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,1,,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,2,56.9,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,3,62.2,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,4,54.3,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,1,57.1,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,2,63.5,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,3,63.9,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,4,52.0,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,1,61.7,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,2,59.2,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,3,45.2,65
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,1,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,2,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,3,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,1,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,2,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,3,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,4,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,1,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,2,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,4,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,1,17.1,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,2,18.6,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,3,19.3,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,4,18.5,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,1,16.3,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,2,16.5,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,3,14.2,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,4,16.4,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,1,17.3,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,2,17.1,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,3,14.8,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,4,16.2,12
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,1,53.3,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,2,53.2,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,3,56.2,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,4,56.8,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,1,60.9,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,2,54.6,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,3,58.2,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,4,51.9,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,1,60.4,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,2,53.0,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,3,61.4,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,4,52.2,60
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,1,61.5,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,2,66.9,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,3,66.2,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,4,66.1,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,1,66.4,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,2,65.8,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,3,63.2,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,4,60.1,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,1,64.1,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,2,69.4,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,3,68.2,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,4,62.6,70
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,1,71.6,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,2,72.2,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,3,77.2,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,4,65.5,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,1,69.7,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,2,74.8,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,3,69.6,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,4,74.9,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,1,88.2,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,2,84.0,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,3,83.6,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,4,72.6,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,1,29.0,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,2,32.8,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,3,31.3,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,4,31.2,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,1,29.8,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,2,31.5,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,3,30.7,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,4,29.2,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,1,32.3,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,2,31.6,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,3,32.1,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,4,32.0,30
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,1,87.1,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,2,89.1,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,3,85.0,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,4,87.7,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,1,84.9,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,2,84.7,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,3,87.9,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,4,81.6,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,1,90.3,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,2,86.3,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,3,89.2,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,4,80.9,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,2,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,3,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,4,85.2,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,1,80.3,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,2,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,3,82.2,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,4,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,1,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,2,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,3,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,4,,90
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,1,15.1,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,2,10.3,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,3,14.3,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,4,10.7,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,1,14.7,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,2,10.7,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,3,13.1,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,4,12.7,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,1,13.9,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,2,15.9,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,3,13.5,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,4,11.9,10
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,1,96.9,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,2,97.1,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,3,97.5,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,4,97.5,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,1,97.8,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,2,97.1,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,3,97.7,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,4,96.3,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,1,98.3,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,2,97.8,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,3,97.2,85
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,4,96.6,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,1,68.5,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,2,62.3,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,3,65.6,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,4,63.6,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,1,66.4,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,2,65.0,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,3,64.4,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,4,66.9,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,1,69.8,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,2,65.4,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,3,67.9,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,4,66.3,75
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,2,,90
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,1,,90
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,2,,90
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,3,,90
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,4,,90
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,1,14.8,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,2,12.0,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,3,15.0,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,4,17.5,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,1,17.1,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,2,13.7,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,3,15.5,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,4,9.5,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,1,10.1,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,2,15.4,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,3,19.6,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,4,21.4,12
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,1,62.2,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,2,50.0,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,3,51.0,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,4,63.2,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,1,65.1,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,2,58.1,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,3,65.0,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,4,66.7,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,1,62.2,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,2,52.0,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,3,70.5,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,4,,60
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,1,69.6,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,2,53.1,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,3,70.4,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,4,61.5,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,1,62.0,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,2,60.7,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,3,62.7,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,4,54.4,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,1,70.7,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,2,59.2,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,3,59.3,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,4,47.8,70
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,1,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,2,71.1,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,3,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,4,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,1,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,2,61.8,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,3,70.0,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,4,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,1,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,2,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,3,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,4,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,1,35.4,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,2,39.3,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,3,34.1,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,4,28.2,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,1,36.0,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,2,31.3,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,3,25.0,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,4,27.5,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,1,26.0,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,2,31.1,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,3,24.2,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,4,,30
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,1,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,2,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,3,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,4,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,1,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,2,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,3,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,4,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,1,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,2,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,3,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,4,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,1,8.7,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,2,11.6,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,3,5.8,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,4,8.7,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,1,10.1,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,2,11.6,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,3,11.6,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,4,7.2,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,1,4.3,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,2,11.6,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,3,5.8,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,4,8.7,10
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,1,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,2,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,3,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,4,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,1,96.2,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,2,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,3,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,4,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,1,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,2,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,3,,85
+Pinecrest Mobile unit,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,4,,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,1,58.3,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,2,57.8,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,3,59.7,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,4,59.8,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,1,59.2,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,2,58.0,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,3,55.4,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,4,59.0,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,1,59.8,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,2,60.5,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,3,60.3,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,4,62.2,75
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,1,62.5,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,2,52.9,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,3,63.6,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2024,4,61.5,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,1,68.8,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,2,51.0,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,3,,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2025,4,52.6,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,1,64.4,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,2,64.3,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,DENTAL_COMPLETE,"Dental treatment plans completed within 90 days, percent",2026,3,52.6,65
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,1,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,2,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,3,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2024,4,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,1,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,2,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,3,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,4,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,1,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,2,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,3,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,1,14.8,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,2,19.0,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,3,19.8,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,4,17.5,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,1,16.6,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,2,18.6,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,3,16.1,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,4,17.2,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,1,16.4,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,2,18.9,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,3,17.1,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,4,15.3,12
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,1,53.3,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,2,52.1,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,3,57.1,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,4,59.1,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,1,59.4,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,2,59.7,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,3,62.4,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,4,58.7,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,1,57.0,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,2,58.5,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,3,61.8,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,4,63.6,60
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,1,65.0,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,2,61.0,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,3,63.6,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,4,61.7,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,1,55.1,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,2,64.4,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,3,63.0,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,4,63.9,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,1,67.1,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,2,66.8,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,3,60.8,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,4,63.0,70
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,1,70.0,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,2,71.9,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,3,71.8,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,4,69.8,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,1,73.9,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,2,75.0,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,3,75.0,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,4,76.7,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,1,86.7,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,2,89.4,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,3,82.2,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,4,86.6,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,1,28.0,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,2,31.3,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,3,36.7,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,4,29.8,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,1,30.6,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,2,33.9,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,3,27.8,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,4,33.3,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,1,26.4,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,2,29.1,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,3,30.4,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,4,25.4,30
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,1,,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,2,85.1,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,3,89.6,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,4,85.3,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,1,82.4,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,2,89.1,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,3,85.0,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,4,88.3,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,1,81.0,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,2,85.7,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,3,89.0,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,4,,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,2,,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,3,67.6,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2024,4,64.6,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,1,63.5,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,2,57.6,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,3,66.0,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2025,4,50.6,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,1,70.5,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,2,62.7,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,3,59.5,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SYPHILIS_3RD_TRIM,"Pregnancies with third trimester syphilis screening, percent",2026,4,61.0,90
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,1,13.1,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,2,12.2,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,3,12.2,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,4,12.2,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,1,15.0,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,2,10.8,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,3,13.6,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,4,15.5,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,1,12.2,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,2,12.7,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,3,13.6,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,4,17.6,10
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,1,86.3,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,2,85.3,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,3,85.3,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,4,84.7,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,1,84.0,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,2,83.1,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,3,85.4,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,4,85.7,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,1,84.8,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,2,87.1,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,3,83.7,85
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,4,84.3,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,1,46.1,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,2,56.3,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,3,62.7,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2024,4,55.2,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,1,60.7,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,2,58.3,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,3,50.0,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2025,4,55.5,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,1,52.7,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,2,58.7,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,3,55.5,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,ACCESS_ON_TARGET,"Appointments scheduled within the service target, percent",2026,4,59.1,75
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2025,2,,90
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,3,,90
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,HIV_LINKED_30D,"New HIV diagnoses linked to care within 30 days, percent",2026,4,,90
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,1,12.0,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,2,11.4,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,3,16.0,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2024,4,17.4,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,1,14.3,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,2,12.6,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,3,18.5,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2025,4,13.0,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,1,21.2,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,2,17.4,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,3,14.9,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,NO_SHOW,"No-show rate among booked appointments, percent",2026,4,,12
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,1,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,2,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,3,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2024,4,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,1,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,2,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,3,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2025,4,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,1,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,2,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,3,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,PREP_START,"People offered PrEP who start, percent",2026,4,,60
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,1,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,2,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,3,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2024,4,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,1,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,2,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,3,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2025,4,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,1,50.0,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,2,52.2,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,3,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,SCREEN_FOLLOWUP,"Positive wellness screens followed up within 30 days, percent",2026,4,,70
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,3,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2024,4,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,3,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2025,4,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,3,100.0,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Epidemiological and clinical intelligence,STI_TREATED_7D,"Curable infections treated within 7 days of result, percent",2026,4,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,1,45.9,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,2,36.1,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,3,,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2024,4,,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,1,,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,2,51.4,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,3,48.3,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2025,4,40.0,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,1,,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,2,,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,3,54.5,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_RESPONSE,"Survey response rate, percent",2026,4,,30
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,3,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2024,4,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,3,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2025,4,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,3,100.0,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Executive performance,SURVEY_TOP_BOX,"Survey answers of 4 or 5 on would recommend, percent",2026,4,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,1,11.9,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,2,11.9,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,3,7.1,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2024,4,9.5,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,1,6.0,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,2,10.7,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,3,9.5,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2025,4,11.9,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,1,11.9,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,2,7.1,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,3,7.1,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VACANCY,"Vacant share of budgeted positions, percent",2026,4,10.7,10
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,3,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2024,4,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,3,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2025,4,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,1,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,2,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,3,,85
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,Operational and workforce analytics,VISIT_90_MIN,"Completed visits finished within 90 minutes, percent",2026,4,,85

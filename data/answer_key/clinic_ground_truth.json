@@ -1,0 +1,30 @@
+{
+  "seed": 48013,
+  "same_day_access": {
+    "site": "F04",
+    "service": "STI",
+    "start": "2025-07-01",
+    "share_same_day": 0.6
+  },
+  "slow_rooming": {
+    "site": "F08",
+    "extra_minutes": 17
+  },
+  "longest_wait_service": "DENTAL",
+  "no_show_log_odds_per_10_days": 0.35,
+  "third_trimester_screen_gap": {
+    "site": "F08",
+    "rate": 0.62,
+    "other_sites": 0.86
+  },
+  "faster_treatment_from": "2026-01-01",
+  "lab_interface_outage": [
+    "2026-08-10",
+    "2026-08-14"
+  ],
+  "penicillin_stockout": {
+    "site": "F08",
+    "month": "2025-03-01"
+  },
+  "survey_text_beats_email": true
+}

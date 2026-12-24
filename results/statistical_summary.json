@@ -1,0 +1,18 @@
+{
+  "negative_control_race_ethnicity": {
+    "likelihood_ratio": 9.15,
+    "df": 7,
+    "p_value": 0.242
+  },
+  "moran_diabetes_2025": {
+    "areas": 24,
+    "moran_i": 0.483,
+    "expected_if_random": -0.043,
+    "p_value": 0.0001
+  },
+  "forecast": {
+    "holt_winters_mape_pct": 3.72,
+    "naive_mape_pct": 6.38
+  },
+  "tests_analyzed": 52200
+}

@@ -1,0 +1,36 @@
+Site,PeriodStart,PeriodEnd,VaccineCode,DosesNeeded,PeopleStarted,FinishedWithin12MonthsPct
+All sites,2024-01-01,2026-11-30,FLU,1,1358,
+All sites,2024-01-01,2026-11-30,HEPA,2,880,71.0
+All sites,2024-01-01,2026-11-30,HEPB,3,1050,57.5
+All sites,2024-01-01,2026-11-30,HPV,3,1518,55.6
+All sites,2024-01-01,2026-11-30,MENACWY,1,495,
+All sites,2024-01-01,2026-11-30,MPOX,2,840,73.1
+All sites,2024-01-01,2026-11-30,TDAP,1,648,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,FLU,1,676,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,HEPA,2,424,70.5
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,HEPB,3,520,56.0
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,HPV,3,736,54.5
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,MENACWY,1,234,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,MPOX,2,383,73.0
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,TDAP,1,319,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,FLU,1,135,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,HEPA,2,110,64.0
+Pinecrest Mobile unit,2024-01-01,2026-11-30,HEPB,3,120,63.9
+Pinecrest Mobile unit,2024-01-01,2026-11-30,HPV,3,173,52.3
+Pinecrest Mobile unit,2024-01-01,2026-11-30,MENACWY,1,52,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,MPOX,2,86,68.5
+Pinecrest Mobile unit,2024-01-01,2026-11-30,TDAP,1,74,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,FLU,1,523,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,HEPA,2,331,71.7
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,HEPB,3,398,57.0
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,HPV,3,588,56.5
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,MENACWY,1,203,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,MPOX,2,362,74.8
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,TDAP,1,249,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,FLU,1,24,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,HEPA,2,15,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,HEPB,3,12,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,HPV,3,21,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,MENACWY,1,,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,MPOX,2,,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,TDAP,1,,

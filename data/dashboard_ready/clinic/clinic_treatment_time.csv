@@ -1,0 +1,21 @@
+Site,PeriodStart,PeriodEnd,InfectionCode,Positives,MedianDaysTestToResult,MedianDaysResultToNotified,MedianDaysTestToTreatment,P90DaysTestToTreatment,TreatedWithin7DaysPct,TreatedWithin14DaysPct
+All sites,2025-12-01,2026-11-30,CT,556,2,1,5.0,9.0,86.2,91.7
+All sites,2025-12-01,2026-11-30,NG,376,2,1,5.0,9.6,84.0,88.3
+All sites,2025-12-01,2026-11-30,SYPH,154,2,1,5.0,11.3,77.3,88.3
+All sites,2025-12-01,2026-11-30,TRICH,275,2,1,4.0,9.0,85.8,88.7
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,CT,262,3,1,5.0,9.3,84.4,90.8
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,NG,187,3,1,5.0,10.0,82.4,87.2
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,SYPH,76,2,1,5.0,12.4,73.7,85.5
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,TRICH,135,2,1,5.0,9.0,83.7,88.9
+Pinecrest Mobile unit,2025-12-01,2026-11-30,CT,71,3,1,5.0,10.0,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,NG,37,2,1,3.5,10.0,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,SYPH,11,2,1,3.0,7.0,,100.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,TRICH,29,2,1,4.0,7.0,,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,CT,207,2,1,4.0,8.2,87.4,91.3
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,NG,137,2,1,5.0,8.1,84.7,87.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,SYPH,64,3,1,5.0,9.4,81.3,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,TRICH,103,2,1,4.0,9.0,86.4,87.4
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,CT,16,2,1,4.0,7.2,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,NG,15,3,2,5.0,9.7,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,SYPH,,,,,,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,TRICH,,,,,,,

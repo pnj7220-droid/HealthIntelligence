@@ -1,0 +1,25 @@
+AreaCode,AreaName,RegionName,RuralUrban,DeprivationQuintile,CentroidLongitude,CentroidLatitude
+VR-101,Alder Point,Northreach,Rural,1,-0.9,0.45
+VR-102,Birch Hollow,Northreach,Rural,1,-0.6,0.45
+VR-103,Cedar Run,Northreach,Suburban,1,-0.3,0.45
+VR-104,Dunmere,Lakemoor,Suburban,2,-0.0,0.45
+VR-105,Elkridge Flats,Lakemoor,Urban,2,0.3,0.45
+VR-106,Fernway,Lakemoor,Urban,3,0.6,0.45
+VR-107,Gray Harbor,Northreach,Rural,1,-0.75,0.19
+VR-108,Hazel Bend,Northreach,Rural,2,-0.45,0.19
+VR-109,Ironwood,Northreach,Suburban,2,-0.15,0.19
+VR-110,Juniper Falls,Lakemoor,Suburban,4,0.15,0.19
+VR-111,Kestrel Bay,Lakemoor,Urban,3,0.45,0.19
+VR-112,Larkspur,Lakemoor,Urban,5,0.75,0.19
+VR-113,Maple Crossing,Eastvale,Rural,1,-0.9,-0.07
+VR-114,Nettle Creek,Eastvale,Rural,2,-0.6,-0.07
+VR-115,Oakhaven,Eastvale,Suburban,3,-0.3,-0.07
+VR-116,Pinecrest,Southmarch,Suburban,4,-0.0,-0.07
+VR-117,Quarry Hill,Southmarch,Urban,4,0.3,-0.07
+VR-118,Rosewater,Southmarch,Urban,5,0.6,-0.07
+VR-119,Sable Ridge,Eastvale,Rural,3,-0.75,-0.33
+VR-120,Thornbury,Eastvale,Rural,4,-0.45,-0.33
+VR-121,Umber Valley,Eastvale,Suburban,5,-0.15,-0.33
+VR-122,Violet Springs,Southmarch,Suburban,4,0.15,-0.33
+VR-123,Willow Glen,Southmarch,Urban,5,0.45,-0.33
+VR-124,Yarrow Heights,Southmarch,Urban,5,0.75,-0.33

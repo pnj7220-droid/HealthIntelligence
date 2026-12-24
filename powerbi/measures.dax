@@ -1,0 +1,85 @@
+// Health Intelligence 360: Power BI measures
+// Create each one with Modeling > New measure, after building the relationships in build_guide.md.
+// Definitions match docs/04_metric_definitions.md. Expected card values are listed in the build guide.
+
+// ---------------------------------------------------------------- Volume
+Encounters = COUNTROWS ( FactEncounter )
+
+Encounters Prior Year Same Period =
+VAR LastLoaded = CALCULATE ( MAX ( FactEncounter[DateKey] ), REMOVEFILTERS () )
+VAR LastDate = DATE ( INT ( LastLoaded / 10000 ), INT ( MOD ( LastLoaded, 10000 ) / 100 ), MOD ( LastLoaded, 100 ) )
+VAR VisibleDays = FILTER ( VALUES ( DimDate[FullDate] ), DimDate[FullDate] <= LastDate )
+VAR PriorDays = SELECTCOLUMNS ( VisibleDays, "PriorDate", EDATE ( DimDate[FullDate], -12 ) )
+RETURN CALCULATE ( [Encounters], REMOVEFILTERS ( DimDate ), TREATAS ( PriorDays, DimDate[FullDate] ) )
+
+Encounters Change % =
+DIVIDE ( [Encounters] - [Encounters Prior Year Same Period], [Encounters Prior Year Same Period] )
+
+Mean Wait Minutes = AVERAGE ( FactEncounter[WaitMinutes] )
+
+Capacity Used % =
+VAR FacilityMonths =
+    ADDCOLUMNS (
+        SUMMARIZE ( FactEncounter, DimFacility[FacilityCode], DimDate[MonthStart] ),
+        "@MonthCapacity", CALCULATE ( MAX ( DimFacility[MonthlyCapacity] ) )
+    )
+RETURN DIVIDE ( [Encounters], SUMX ( FacilityMonths, [@MonthCapacity] ) )
+
+// ---------------------------------------------------------------- Laboratory surveillance
+Interpretable Tests =
+CALCULATE ( COUNTROWS ( FactLaboratory ), KEEPFILTERS ( FactLaboratory[TestResult] IN { "Positive", "Negative" } ) )
+
+Positive Tests Unsuppressed =
+CALCULATE ( COUNTROWS ( FactLaboratory ), KEEPFILTERS ( FactLaboratory[TestResult] = "Positive" ) )
+
+Positive Tests =
+VAR Positives = [Positive Tests Unsuppressed]
+RETURN IF ( Positives >= 1 && Positives <= 10, BLANK (), Positives )
+
+Positivity % =
+VAR Positives = [Positive Tests Unsuppressed]
+VAR Negatives = [Interpretable Tests] - Positives
+VAR IsSmall = ( Positives >= 1 && Positives <= 10 ) || ( Negatives >= 1 && Negatives <= 10 )
+RETURN IF ( NOT IsSmall, DIVIDE ( Positives, [Interpretable Tests] ) )
+
+Small Cell Note =
+VAR Positives = [Positive Tests Unsuppressed]
+RETURN IF ( Positives >= 1 && Positives <= 10, "Suppressed: 1 to 10 positives" )
+
+On Time Results % =
+VAR Timed = FILTER ( FactLaboratory, NOT ISBLANK ( FactLaboratory[TurnaroundDays] ) )
+VAR OnTime = FILTER ( Timed, FactLaboratory[TurnaroundDays] <= RELATED ( DimCondition[TargetTurnaroundDays] ) )
+RETURN DIVIDE ( COUNTROWS ( OnTime ), COUNTROWS ( Timed ) )
+
+// ---------------------------------------------------------------- Linkage to care
+Referrals With Follow Up =
+CALCULATE (
+    COUNTROWS ( FactReferral ),
+    KEEPFILTERS ( FactReferral[ReferralDate] <= DATE ( 2026, 9, 1 ) ),
+    KEEPFILTERS ( FactReferral[ReferralStatus] <> "Needs review" )
+)
+
+Linked Within 30 Days =
+CALCULATE (
+    [Referrals With Follow Up],
+    KEEPFILTERS ( FILTER ( ALL ( FactReferral[DaysToLinkage] ), NOT ISBLANK ( FactReferral[DaysToLinkage] ) && FactReferral[DaysToLinkage] <= 30 ) )
+)
+
+Linked 30 Days % =
+IF ( [Referrals With Follow Up] >= 11 && ( [Linked Within 30 Days] = 0 || [Linked Within 30 Days] >= 11 ),
+    DIVIDE ( [Linked Within 30 Days], [Referrals With Follow Up] ) )
+
+// ---------------------------------------------------------------- Population rate
+Population = SUM ( FactPopulation[PopulationCount] )
+
+Diagnoses = COUNTROWS ( FactDiagnosis )
+
+Diagnoses Per 100k =
+VAR SelectedYear = SELECTEDVALUE ( DimDate[CalendarYear] )
+VAR YearPopulation = CALCULATE ( [Population], FactPopulation[PopulationYear] = SelectedYear )
+RETURN IF ( [Diagnoses] = 0 || [Diagnoses] >= 11, DIVIDE ( [Diagnoses], YearPopulation ) * 100000 )
+
+// ---------------------------------------------------------------- Data quality
+Rules In Breach = CALCULATE ( COUNTROWS ( DataQuality ), KEEPFILTERS ( DataQuality[RuleStatus] = "Breach" ) )
+
+Record Failure % = DIVIDE ( SUM ( DataQuality[RecordsFailed] ), SUM ( DataQuality[RecordsTested] ) )

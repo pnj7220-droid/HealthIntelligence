@@ -1,0 +1,12 @@
+# Local SQL Server 2022 for development. Starting it accepts the Microsoft SQL Server license terms.
+# 1. Copy .env.example to .env and set a strong password.   2. docker compose up -d
+# 3. docker compose exec -w /repo sqlserver bash -c 'SQLCMDPASSWORD="$MSSQL_SA_PASSWORD" scripts/deploy.sh localhost /repo/data/raw sa'
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?set MSSQL_SA_PASSWORD in .env}
+    ports: ["127.0.0.1:1433:1433"]
+    volumes: [".:/repo:ro"]

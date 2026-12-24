@@ -1,0 +1,9 @@
+# Data files must keep LF endings: Windows conversion would change what BULK INSERT reads.
+*.csv     text eol=lf
+*.geojson text eol=lf
+*.json    text eol=lf
+*.sh      text eol=lf
+*.sql     text
+*.md      text
+*.xlsx    binary
+*.png     binary

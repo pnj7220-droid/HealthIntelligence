@@ -1,0 +1,25 @@
+Site,PeriodStart,PeriodEnd,MeasureOrder,MeasureName,Eligible,Met,MetPct
+All sites,2025-12-01,2026-11-30,1,Asked about pregnancy goals,1395,1130,81.0
+All sites,2025-12-01,2026-11-30,2,Requested method provided the same day,763,610,79.9
+All sites,2025-12-01,2026-11-30,3,Requested implant or IUD provided the same day,268,147,54.9
+All sites,2025-12-01,2026-11-30,4,Cervical screening done when due,624,471,75.5
+All sites,2025-12-01,2026-11-30,5,Abnormal screen followed up within 90 days,39,28,71.8
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,1,Asked about pregnancy goals,613,502,81.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,2,Requested method provided the same day,316,251,79.4
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,3,Requested implant or IUD provided the same day,118,64,54.2
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,4,Cervical screening done when due,294,220,74.8
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,5,Abnormal screen followed up within 90 days,16,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,1,Asked about pregnancy goals,110,88,80.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,2,Requested method provided the same day,77,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,3,Requested implant or IUD provided the same day,26,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,4,Cervical screening done when due,27,14,51.9
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,1,Asked about pregnancy goals,549,438,79.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,2,Requested method provided the same day,277,221,79.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,3,Requested implant or IUD provided the same day,89,45,50.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,4,Cervical screening done when due,268,217,81.0
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,5,Abnormal screen followed up within 90 days,20,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,1,Asked about pregnancy goals,123,102,82.9
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,2,Requested method provided the same day,93,71,76.3
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,3,Requested implant or IUD provided the same day,35,19,54.3
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,4,Cervical screening done when due,35,20,57.1
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,5,Abnormal screen followed up within 90 days,,,

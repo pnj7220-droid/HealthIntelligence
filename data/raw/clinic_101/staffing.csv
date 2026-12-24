@@ -1,0 +1,1053 @@
+RecordSeq,StaffingCode,FacilityCode,StaffRole,MonthStart,BudgetedFTE,FilledFTE,OvertimeHours,TrainingDue,TrainingDone
+1,SF00001,F04,Clinician,2024-01-01,6.0,5.0,40.7,5,5
+2,SF00002,F04,Clinician,2024-02-01,6.0,5.5,24.6,6,6
+3,SF00003,F04,Clinician,2024-03-01,6.0,5.5,29.5,6,2
+4,SF00004,F04,Clinician,2024-04-01,6.0,5.5,18.6,6,6
+5,SF00005,F04,Clinician,2024-05-01,6.0,5.0,45.4,5,4
+6,SF00006,F04,Clinician,2024-06-01,6.0,5.5,28.2,6,6
+7,SF00007,F04,Clinician,2024-07-01,6.0,5.0,52.4,5,5
+8,SF00008,F04,Clinician,2024-08-01,6.0,5.5,23.1,6,6
+9,SF00009,F04,Clinician,2024-09-01,6.0,5.5,30.1,6,5
+10,SF00010,F04,Clinician,2024-10-01,6.0,6.0,3.1,6,6
+11,SF00011,F04,Clinician,2024-11-01,6.0,6.0,5.2,6,6
+12,SF00012,F04,Clinician,2024-12-01,6.0,5.5,22.0,6,6
+13,SF00013,F04,Clinician,2025-01-01,6.0,5.5,25.1,6,6
+14,SF00014,F04,Clinician,2025-02-01,6.0,5.5,27.7,6,6
+15,SF00015,F04,Clinician,2025-03-01,6.0,5.0,50.6,5,5
+16,SF00016,F04,Clinician,2025-04-01,6.0,6.0,6.0,6,5
+17,SF00017,F04,Clinician,2025-05-01,6.0,6.0,4.2,6,6
+18,SF00018,F04,Clinician,2025-06-01,6.0,5.5,30.3,6,6
+19,SF00019,F04,Clinician,2025-07-01,6.0,5.0,50.3,5,5
+20,SF00020,F04,Clinician,2025-08-01,6.0,4.5,62.4,5,3
+21,SF00021,F04,Clinician,2025-09-01,6.0,6.0,5.6,6,5
+22,SF00022,F04,Clinician,2025-10-01,6.0,5.5,18.4,6,5
+23,SF00023,F04,Clinician,2025-11-01,6.0,6.0,0.0,6,6
+24,SF00024,F04,Clinician,2025-12-01,6.0,5.0,42.0,5,5
+25,SF00025,F04,Clinician,2026-01-01,6.0,5.0,45.8,5,4
+26,SF00026,F04,Clinician,2026-02-01,6.0,5.5,25.7,6,6
+27,SF00027,F04,Clinician,2026-03-01,6.0,5.0,43.1,5,5
+28,SF00028,F04,Clinician,2026-04-01,6.0,5.5,15.3,6,6
+29,SF00029,F04,Clinician,2026-05-01,6.0,5.0,44.7,5,4
+30,SF00030,F04,Clinician,2026-06-01,6.0,5.5,20.9,6,5
+31,SF00031,F04,Clinician,2026-07-01,6.0,5.5,19.9,6,6
+32,SF00032,F04,Clinician,2026-08-01,6.0,5.0,44.8,5,4
+33,SF00033,F04,Clinician,2026-09-01,6.0,5.5,24.0,6,6
+34,SF00034,F04,Clinician,2026-10-01,6.0,6.0,7.7,6,5
+35,SF00035,F04,Clinician,2026-11-01,6.0,5.0,50.6,5,5
+36,SF00036,F04,Registered nurse,2024-01-01,7.0,6.0,42.0,6,6
+37,SF00037,F04,Registered nurse,2024-02-01,7.0,5.5,64.7,6,5
+38,SF00038,F04,Registered nurse,2024-03-01,7.0,5.5,62.6,6,6
+39,SF00039,F04,Registered nurse,2024-04-01,7.0,6.0,39.0,6,5
+40,SF00040,F04,Registered nurse,2024-05-01,7.0,5.5,64.5,6,6
+41,SF00041,F04,Registered nurse,2024-06-01,7.0,6.0,38.3,6,5
+42,SF00042,F04,Registered nurse,2024-07-01,7.0,5.5,65.1,6,6
+43,SF00043,F04,Registered nurse,2024-08-01,7.0,5.5,63.5,6,6
+44,SF00044,F04,Registered nurse,2024-09-01,7.0,5.0,83.8,5,4
+45,SF00045,F04,Registered nurse,2024-10-01,7.0,5.5,59.2,6,5
+46,SF00046,F04,Registered nurse,2024-11-01,7.0,5.5,60.9,6,6
+47,SF00047,F04,Registered nurse,2024-12-01,7.0,6.0,37.4,6,5
+48,SF00048,F04,Registered nurse,2025-01-01,7.0,5.0,79.6,5,4
+49,SF00049,F04,Registered nurse,2025-02-01,7.0,5.5,63.3,6,6
+50,SF00050,F04,Registered nurse,2025-03-01,7.0,5.0,82.7,5,4
+51,SF00051,F04,Registered nurse,2025-04-01,7.0,5.5,57.3,6,5
+52,SF00052,F04,Registered nurse,2025-05-01,7.0,5.0,82.5,5,5
+53,SF00053,F04,Registered nurse,2025-06-01,7.0,5.5,60.5,6,5
+54,SF00054,F04,Registered nurse,2025-07-01,7.0,6.0,53.5,6,5
+55,SF00055,F04,Registered nurse,2025-08-01,7.0,5.0,80.7,5,5
+56,SF00056,F04,Registered nurse,2025-09-01,7.0,5.5,64.2,6,5
+57,SF00057,F04,Registered nurse,2025-10-01,7.0,5.5,66.5,6,6
+58,SF00058,F04,Registered nurse,2025-11-01,7.0,5.0,82.4,5,4
+59,SF00059,F04,Registered nurse,2025-12-01,7.0,5.5,73.2,6,5
+60,SF00060,F04,Registered nurse,2026-01-01,7.0,5.0,91.1,5,5
+61,SF00061,F04,Registered nurse,2026-02-01,7.0,5.5,53.2,6,6
+62,SF00062,F04,Registered nurse,2026-03-01,7.0,5.5,59.5,6,4
+63,SF00063,F04,Registered nurse,2026-04-01,7.0,5.0,86.0,5,4
+64,SF00064,F04,Registered nurse,2026-05-01,7.0,5.0,77.8,5,4
+65,SF00065,F04,Registered nurse,2026-06-01,7.0,5.0,82.3,5,5
+66,SF00066,F04,Registered nurse,2026-07-01,7.0,5.5,60.1,6,5
+67,SF00067,F04,Registered nurse,2026-08-01,7.0,5.5,60.5,6,6
+68,SF00068,F04,Registered nurse,2026-09-01,7.0,6.5,27.3,7,7
+69,SF00069,F04,Registered nurse,2026-10-01,7.0,5.5,58.2,6,6
+70,SF00070,F04,Registered nurse,2026-11-01,7.0,5.5,56.2,6,6
+71,SF00071,F04,Medical assistant,2024-01-01,8.0,7.0,46.1,7,7
+72,SF00072,F04,Medical assistant,2024-02-01,8.0,7.0,46.1,7,7
+73,SF00073,F04,Medical assistant,2024-03-01,8.0,6.5,58.8,7,6
+74,SF00074,F04,Medical assistant,2024-04-01,8.0,7.5,33.4,8,6
+75,SF00075,F04,Medical assistant,2024-05-01,8.0,7.5,28.5,8,8
+76,SF00076,F04,Medical assistant,2024-06-01,8.0,6.5,61.0,7,7
+77,SF00077,F04,Medical assistant,2024-07-01,8.0,7.5,25.4,8,7
+78,SF00078,F04,Medical assistant,2024-08-01,8.0,7.5,27.7,8,7
+79,SF00079,F04,Medical assistant,2024-09-01,8.0,7.0,47.2,7,7
+80,SF00080,F04,Medical assistant,2024-10-01,8.0,8.0,1.6,8,8
+81,SF00081,F04,Medical assistant,2024-11-01,8.0,7.0,37.9,7,7
+82,SF00082,F04,Medical assistant,2024-12-01,8.0,7.0,43.8,7,7
+83,SF00083,F04,Medical assistant,2025-01-01,8.0,6.5,66.3,7,7
+84,SF00084,F04,Medical assistant,2025-02-01,8.0,7.0,44.3,7,7
+85,SF00085,F04,Medical assistant,2025-03-01,8.0,6.5,69.3,7,5
+86,SF00086,F04,Medical assistant,2025-04-01,8.0,8.0,2.9,8,8
+87,SF00087,F04,Medical assistant,2025-05-01,8.0,8.0,13.5,8,8
+88,SF00088,F04,Medical assistant,2025-06-01,8.0,7.5,24.9,8,8
+89,SF00089,F04,Medical assistant,2025-07-01,8.0,7.0,50.0,7,7
+90,SF00090,F04,Medical assistant,2025-08-01,8.0,7.0,47.3,7,7
+91,SF00091,F04,Medical assistant,2025-09-01,8.0,7.5,22.4,8,7
+92,SF00092,F04,Medical assistant,2025-10-01,8.0,7.0,52.7,7,6
+93,SF00093,F04,Medical assistant,2025-11-01,8.0,7.0,42.3,7,7
+94,SF00094,F04,Medical assistant,2025-12-01,8.0,8.0,4.1,8,8
+95,SF00095,F04,Medical assistant,2026-01-01,8.0,7.0,46.7,7,7
+96,SF00096,F04,Medical assistant,2026-02-01,8.0,7.0,41.3,7,7
+97,SF00097,F04,Medical assistant,2026-03-01,8.0,7.5,20.5,8,6
+98,SF00098,F04,Medical assistant,2026-04-01,8.0,7.0,50.0,7,7
+99,SF00099,F04,Medical assistant,2026-05-01,8.0,7.0,50.1,7,7
+100,SF00100,F04,Medical assistant,2026-06-01,8.0,6.5,66.2,7,6
+101,SF00101,F04,Medical assistant,2026-07-01,8.0,6.5,61.5,7,7
+102,SF00102,F04,Medical assistant,2026-08-01,8.0,7.5,17.9,8,8
+103,SF00103,F04,Medical assistant,2026-09-01,8.0,7.0,41.1,7,7
+104,SF00104,F04,Medical assistant,2026-10-01,8.0,7.0,43.6,7,7
+105,SF00105,F04,Medical assistant,2026-11-01,8.0,7.0,45.7,7,6
+106,SF00106,F04,Disease intervention specialist,2024-01-01,5.0,4.5,22.7,5,5
+107,SF00107,F04,Disease intervention specialist,2024-02-01,5.0,4.0,39.6,4,4
+108,SF00108,F04,Disease intervention specialist,2024-03-01,5.0,4.5,26.6,5,5
+109,SF00109,F04,Disease intervention specialist,2024-04-01,5.0,5.0,9.8,5,5
+110,SF00110,F04,Disease intervention specialist,2024-05-01,5.0,4.5,33.3,5,5
+111,SF00111,F04,Disease intervention specialist,2024-06-01,5.0,4.5,26.7,5,5
+112,SF00112,F04,Disease intervention specialist,2024-07-01,5.0,4.0,45.3,4,4
+113,SF00113,F04,Disease intervention specialist,2024-08-01,5.0,4.5,28.1,5,5
+114,SF00114,F04,Disease intervention specialist,2024-09-01,5.0,4.5,28.8,5,5
+115,SF00115,F04,Disease intervention specialist,2024-10-01,5.0,5.0,5.4,5,3
+116,SF00116,F04,Disease intervention specialist,2024-11-01,5.0,4.0,42.0,4,4
+117,SF00117,F04,Disease intervention specialist,2024-12-01,5.0,5.0,5.9,5,3
+118,SF00118,F04,Disease intervention specialist,2025-01-01,5.0,4.5,20.4,5,4
+119,SF00119,F04,Disease intervention specialist,2025-02-01,5.0,4.5,21.0,5,5
+120,SF00120,F04,Disease intervention specialist,2025-03-01,5.0,4.5,27.4,5,5
+121,SF00121,F04,Disease intervention specialist,2025-04-01,5.0,4.5,25.4,5,5
+122,SF00122,F04,Disease intervention specialist,2025-05-01,5.0,4.5,27.9,5,5
+123,SF00123,F04,Disease intervention specialist,2025-06-01,5.0,4.0,42.7,4,3
+124,SF00124,F04,Disease intervention specialist,2025-07-01,5.0,4.5,24.3,5,4
+125,SF00125,F04,Disease intervention specialist,2025-08-01,5.0,4.5,19.0,5,5
+126,SF00126,F04,Disease intervention specialist,2025-09-01,5.0,4.5,29.6,5,5
+127,SF00127,F04,Disease intervention specialist,2025-10-01,5.0,4.5,22.3,5,4
+128,SF00128,F04,Disease intervention specialist,2025-11-01,5.0,4.5,35.0,5,5
+129,SF00129,F04,Disease intervention specialist,2025-12-01,5.0,4.5,21.0,5,5
+130,SF00130,F04,Disease intervention specialist,2026-01-01,5.0,4.0,40.0,4,3
+131,SF00131,F04,Disease intervention specialist,2026-02-01,5.0,4.5,20.6,5,5
+132,SF00132,F04,Disease intervention specialist,2026-03-01,5.0,4.5,24.5,5,5
+133,SF00133,F04,Disease intervention specialist,2026-04-01,5.0,4.0,45.7,4,4
+134,SF00134,F04,Disease intervention specialist,2026-05-01,5.0,5.0,3.3,5,5
+135,SF00135,F04,Disease intervention specialist,2026-06-01,5.0,4.5,25.7,5,5
+136,SF00136,F04,Disease intervention specialist,2026-07-01,5.0,4.5,28.7,5,2
+137,SF00137,F04,Disease intervention specialist,2026-08-01,5.0,4.0,41.4,4,3
+138,SF00138,F04,Disease intervention specialist,2026-09-01,5.0,4.5,29.0,5,5
+139,SF00139,F04,Disease intervention specialist,2026-10-01,5.0,4.5,27.5,5,4
+140,SF00140,F04,Disease intervention specialist,2026-11-01,5.0,4.5,21.3,5,5
+141,SF00141,F04,Dental team,2024-01-01,4.0,2.5,58.1,3,3
+142,SF00142,F04,Dental team,2024-02-01,4.0,3.0,49.9,3,3
+143,SF00143,F04,Dental team,2024-03-01,4.0,3.0,40.2,3,3
+144,SF00144,F04,Dental team,2024-04-01,4.0,3.5,24.2,4,4
+145,SF00145,F04,Dental team,2024-05-01,4.0,3.0,49.1,3,3
+146,SF00146,F04,Dental team,2024-06-01,4.0,3.0,50.7,3,3
+147,SF00147,F04,Dental team,2024-07-01,4.0,3.0,51.1,3,2
+148,SF00148,F04,Dental team,2024-08-01,4.0,3.0,47.3,3,3
+149,SF00149,F04,Dental team,2024-09-01,4.0,3.0,41.2,3,3
+150,SF00150,F04,Dental team,2024-10-01,4.0,3.0,48.4,3,3
+151,SF00151,F04,Dental team,2024-11-01,4.0,3.0,44.8,3,3
+152,SF00152,F04,Dental team,2024-12-01,4.0,3.0,48.5,3,3
+153,SF00153,F04,Dental team,2025-01-01,4.0,3.0,42.9,3,3
+154,SF00154,F04,Dental team,2025-02-01,4.0,3.5,19.7,4,4
+155,SF00155,F04,Dental team,2025-03-01,4.0,3.0,45.4,3,3
+156,SF00156,F04,Dental team,2025-04-01,4.0,3.0,44.1,3,3
+157,SF00157,F04,Dental team,2025-05-01,4.0,3.0,44.4,3,3
+158,SF00158,F04,Dental team,2025-06-01,4.0,3.5,25.2,4,4
+159,SF00159,F04,Dental team,2025-07-01,4.0,3.0,45.7,3,2
+160,SF00160,F04,Dental team,2025-08-01,4.0,3.0,47.0,3,3
+161,SF00161,F04,Dental team,2025-09-01,4.0,3.0,39.3,3,3
+162,SF00162,F04,Dental team,2025-10-01,4.0,3.0,47.2,3,2
+163,SF00163,F04,Dental team,2025-11-01,4.0,3.0,41.4,3,3
+164,SF00164,F04,Dental team,2025-12-01,4.0,3.0,43.2,3,2
+165,SF00165,F04,Dental team,2026-01-01,4.0,3.0,39.2,3,2
+166,SF00166,F04,Dental team,2026-02-01,4.0,3.0,51.8,3,2
+167,SF00167,F04,Dental team,2026-03-01,4.0,3.5,30.2,4,4
+168,SF00168,F04,Dental team,2026-04-01,4.0,3.0,43.7,3,3
+169,SF00169,F04,Dental team,2026-05-01,4.0,2.5,55.7,3,3
+170,SF00170,F04,Dental team,2026-06-01,4.0,3.0,50.2,3,3
+171,SF00171,F04,Dental team,2026-07-01,4.0,3.0,43.4,3,3
+172,SF00172,F04,Dental team,2026-08-01,4.0,3.0,42.4,3,3
+173,SF00173,F04,Dental team,2026-09-01,4.0,3.5,30.6,4,4
+174,SF00174,F04,Dental team,2026-10-01,4.0,3.5,21.9,4,4
+175,SF00175,F04,Dental team,2026-11-01,4.0,3.0,45.6,3,3
+176,SF00176,F04,Behavioral health,2024-01-01,3.0,2.5,26.7,3,3
+177,SF00177,F04,Behavioral health,2024-02-01,3.0,2.5,25.8,3,3
+178,SF00178,F04,Behavioral health,2024-03-01,3.0,3.0,12.9,3,3
+179,SF00179,F04,Behavioral health,2024-04-01,3.0,3.0,9.6,3,3
+180,SF00180,F04,Behavioral health,2024-05-01,3.0,3.0,3.7,3,3
+181,SF00181,F04,Behavioral health,2024-06-01,3.0,3.0,6.6,3,3
+182,SF00182,F04,Behavioral health,2024-07-01,3.0,2.5,24.6,3,3
+183,SF00183,F04,Behavioral health,2024-08-01,3.0,2.5,24.3,3,3
+184,SF00184,F04,Behavioral health,2024-09-01,3.0,2.5,20.2,3,3
+185,SF00185,F04,Behavioral health,2024-10-01,3.0,3.0,2.5,3,3
+186,SF00186,F04,Behavioral health,2024-11-01,3.0,3.0,0.0,3,3
+187,SF00187,F04,Behavioral health,2024-12-01,3.0,2.5,22.3,3,3
+188,SF00188,F04,Behavioral health,2025-01-01,3.0,3.0,6.6,3,2
+189,SF00189,F04,Behavioral health,2025-02-01,3.0,3.0,8.0,3,3
+190,SF00190,F04,Behavioral health,2025-03-01,3.0,2.5,21.2,3,3
+191,SF00191,F04,Behavioral health,2025-04-01,3.0,2.5,21.3,3,2
+192,SF00192,F04,Behavioral health,2025-05-01,3.0,3.0,7.6,3,3
+193,SF00193,F04,Behavioral health,2025-06-01,3.0,2.5,28.3,3,2
+194,SF00194,F04,Behavioral health,2025-07-01,3.0,3.0,5.0,3,3
+195,SF00195,F04,Behavioral health,2025-08-01,3.0,2.5,19.8,3,3
+196,SF00196,F04,Behavioral health,2025-09-01,3.0,3.0,9.9,3,3
+197,SF00197,F04,Behavioral health,2025-10-01,3.0,2.5,25.8,3,2
+198,SF00198,F04,Behavioral health,2025-11-01,3.0,3.0,12.0,3,3
+199,SF00199,F04,Behavioral health,2025-12-01,3.0,2.5,28.6,3,3
+200,SF00200,F04,Behavioral health,2026-01-01,3.0,2.5,22.9,3,3
+201,SF00201,F04,Behavioral health,2026-02-01,3.0,3.0,9.3,3,3
+202,SF00202,F04,Behavioral health,2026-03-01,3.0,3.0,4.5,3,1
+203,SF00203,F04,Behavioral health,2026-04-01,3.0,2.5,24.8,3,3
+204,SF00204,F04,Behavioral health,2026-05-01,3.0,3.0,8.1,3,3
+205,SF00205,F04,Behavioral health,2026-06-01,3.0,3.0,9.0,3,3
+206,SF00206,F04,Behavioral health,2026-07-01,3.0,2.5,22.9,3,3
+207,SF00207,F04,Behavioral health,2026-08-01,3.0,3.0,3.8,3,3
+208,SF00208,F04,Behavioral health,2026-09-01,3.0,2.5,12.3,3,3
+209,SF00209,F04,Behavioral health,2026-10-01,3.0,3.0,5.8,3,2
+210,SF00210,F04,Behavioral health,2026-11-01,3.0,2.5,20.9,3,2
+211,SF00211,F04,Front desk,2024-01-01,5.0,4.0,41.8,4,4
+212,SF00212,F04,Front desk,2024-02-01,5.0,4.5,20.2,5,5
+213,SF00213,F04,Front desk,2024-03-01,5.0,4.0,45.5,4,4
+214,SF00214,F04,Front desk,2024-04-01,5.0,4.5,24.1,5,5
+215,SF00215,F04,Front desk,2024-05-01,5.0,4.5,23.4,5,5
+216,SF00216,F04,Front desk,2024-06-01,5.0,5.0,6.8,5,4
+217,SF00217,F04,Front desk,2024-07-01,5.0,4.5,25.2,5,5
+218,SF00218,F04,Front desk,2024-08-01,5.0,4.5,23.4,5,4
+219,SF00219,F04,Front desk,2024-09-01,5.0,5.0,9.4,5,5
+220,SF00220,F04,Front desk,2024-10-01,5.0,5.0,4.2,5,5
+221,SF00221,F04,Front desk,2024-11-01,5.0,4.5,24.0,5,3
+222,SF00222,F04,Front desk,2024-12-01,5.0,4.5,22.7,5,5
+223,SF00223,F04,Front desk,2025-01-01,5.0,4.5,26.8,5,3
+224,SF00224,F04,Front desk,2025-02-01,5.0,4.5,22.2,5,4
+225,SF00225,F04,Front desk,2025-03-01,5.0,4.5,23.5,5,5
+226,SF00226,F04,Front desk,2025-04-01,5.0,5.0,0.0,5,5
+227,SF00227,F04,Front desk,2025-05-01,5.0,4.5,24.9,5,5
+228,SF00228,F04,Front desk,2025-06-01,5.0,4.5,28.6,5,5
+229,SF00229,F04,Front desk,2025-07-01,5.0,4.5,23.8,5,5
+230,SF00230,F04,Front desk,2025-08-01,5.0,4.5,22.1,5,5
+231,SF00231,F04,Front desk,2025-09-01,5.0,5.0,5.5,5,5
+232,SF00232,F04,Front desk,2025-10-01,5.0,4.5,25.7,5,4
+233,SF00233,F04,Front desk,2025-11-01,5.0,5.0,3.7,5,4
+234,SF00234,F04,Front desk,2025-12-01,5.0,4.5,28.4,5,5
+235,SF00235,F04,Front desk,2026-01-01,5.0,5.0,8.0,5,5
+236,SF00236,F04,Front desk,2026-02-01,5.0,4.5,22.7,5,4
+237,SF00237,F04,Front desk,2026-03-01,5.0,4.5,30.3,5,5
+238,SF00238,F04,Front desk,2026-04-01,5.0,4.5,24.9,5,4
+239,SF00239,F04,Front desk,2026-05-01,5.0,5.0,5.1,5,5
+240,SF00240,F04,Front desk,2026-06-01,5.0,4.5,20.4,5,5
+241,SF00241,F04,Front desk,2026-07-01,5.0,4.5,27.4,5,5
+242,SF00242,F04,Front desk,2026-08-01,5.0,4.5,25.1,5,5
+243,SF00243,F04,Front desk,2026-09-01,5.0,4.5,25.5,5,4
+244,SF00244,F04,Front desk,2026-10-01,5.0,5.0,8.1,5,5
+245,SF00245,F04,Front desk,2026-11-01,5.0,4.5,26.4,5,4
+246,SF00246,F04,Community health worker,2024-01-01,4.0,3.5,24.4,4,3
+247,SF00247,F04,Community health worker,2024-02-01,4.0,4.0,8.8,4,4
+248,SF00248,F04,Community health worker,2024-03-01,4.0,4.0,5.0,4,4
+249,SF00249,F04,Community health worker,2024-04-01,4.0,4.0,3.6,4,4
+250,SF00250,F04,Community health worker,2024-05-01,4.0,4.0,3.0,4,4
+251,SF00251,F04,Community health worker,2024-06-01,4.0,3.5,21.3,4,4
+252,SF00252,F04,Community health worker,2024-07-01,4.0,3.5,23.4,4,4
+253,SF00253,F04,Community health worker,2024-08-01,4.0,3.5,30.4,4,3
+254,SF00254,F04,Community health worker,2024-09-01,4.0,3.5,28.2,4,4
+255,SF00255,F04,Community health worker,2024-10-01,4.0,3.5,32.2,4,4
+256,SF00256,F04,Community health worker,2024-11-01,4.0,3.5,19.4,4,4
+257,SF00257,F04,Community health worker,2024-12-01,4.0,3.5,25.9,4,4
+258,SF00258,F04,Community health worker,2025-01-01,4.0,3.5,27.0,4,4
+259,SF00259,F04,Community health worker,2025-02-01,4.0,4.0,11.4,4,4
+260,SF00260,F04,Community health worker,2025-03-01,4.0,3.5,22.9,4,3
+261,SF00261,F04,Community health worker,2025-04-01,4.0,3.5,30.5,4,4
+262,SF00262,F04,Community health worker,2025-05-01,4.0,4.0,1.0,4,4
+263,SF00263,F04,Community health worker,2025-06-01,4.0,3.5,20.3,4,4
+264,SF00264,F04,Community health worker,2025-07-01,4.0,3.5,31.8,4,4
+265,SF00265,F04,Community health worker,2025-08-01,4.0,3.5,24.0,4,4
+266,SF00266,F04,Community health worker,2025-09-01,4.0,4.0,14.6,4,4
+267,SF00267,F04,Community health worker,2025-10-01,4.0,3.5,29.7,4,3
+268,SF00268,F04,Community health worker,2025-11-01,4.0,3.5,29.5,4,4
+269,SF00269,F04,Community health worker,2025-12-01,4.0,4.0,2.4,4,4
+270,SF00270,F04,Community health worker,2026-01-01,4.0,3.5,17.2,4,3
+271,SF00271,F04,Community health worker,2026-02-01,4.0,3.5,18.4,4,4
+272,SF00272,F04,Community health worker,2026-03-01,4.0,3.5,28.2,4,4
+273,SF00273,F04,Community health worker,2026-04-01,4.0,3.5,27.6,4,3
+274,SF00274,F04,Community health worker,2026-05-01,4.0,3.5,23.9,4,4
+275,SF00275,F04,Community health worker,2026-06-01,4.0,3.0,46.3,3,3
+276,SF00276,F04,Community health worker,2026-07-01,4.0,3.5,21.2,4,4
+277,SF00277,F04,Community health worker,2026-08-01,4.0,3.5,26.8,4,4
+278,SF00278,F04,Community health worker,2026-09-01,4.0,3.5,28.8,4,4
+279,SF00279,F04,Community health worker,2026-10-01,4.0,4.0,0.0,4,4
+280,SF00280,F04,Community health worker,2026-11-01,4.0,3.5,22.3,4,4
+281,SF00281,F08,Clinician,2024-01-01,5.0,5.0,1.4,5,5
+282,SF00282,F08,Clinician,2024-02-01,5.0,4.5,28.2,5,5
+283,SF00283,F08,Clinician,2024-03-01,5.0,5.0,8.5,5,5
+284,SF00284,F08,Clinician,2024-04-01,5.0,4.5,27.3,5,5
+285,SF00285,F08,Clinician,2024-05-01,5.0,4.5,28.3,5,5
+286,SF00286,F08,Clinician,2024-06-01,5.0,4.5,28.6,5,5
+287,SF00287,F08,Clinician,2024-07-01,5.0,4.5,23.1,5,4
+288,SF00288,F08,Clinician,2024-08-01,5.0,4.5,15.4,5,5
+289,SF00289,F08,Clinician,2024-09-01,5.0,4.5,29.0,5,5
+290,SF00290,F08,Clinician,2024-10-01,5.0,4.5,33.6,5,5
+291,SF00291,F08,Clinician,2024-11-01,5.0,4.5,31.5,5,5
+292,SF00292,F08,Clinician,2024-12-01,5.0,4.5,29.3,5,5
+293,SF00293,F08,Clinician,2025-01-01,5.0,4.5,23.1,5,5
+294,SF00294,F08,Clinician,2025-02-01,5.0,4.5,27.2,5,5
+295,SF00295,F08,Clinician,2025-03-01,5.0,4.5,19.5,5,5
+296,SF00296,F08,Clinician,2025-04-01,5.0,4.5,24.0,5,5
+297,SF00297,F08,Clinician,2025-05-01,5.0,4.5,28.0,5,2
+298,SF00298,F08,Clinician,2025-06-01,5.0,4.0,40.2,4,4
+299,SF00299,F08,Clinician,2025-07-01,5.0,5.0,3.8,5,5
+300,SF00300,F08,Clinician,2025-08-01,5.0,4.5,23.0,5,4
+301,SF00301,F08,Clinician,2025-09-01,5.0,4.5,24.4,5,4
+302,SF00302,F08,Clinician,2025-10-01,5.0,4.5,29.6,5,5
+303,SF00303,F08,Clinician,2025-11-01,5.0,4.5,29.2,5,5
+304,SF00304,F08,Clinician,2025-12-01,5.0,4.5,30.9,5,5
+305,SF00305,F08,Clinician,2026-01-01,5.0,4.5,27.9,5,4
+306,SF00306,F08,Clinician,2026-02-01,5.0,4.5,24.8,5,5
+307,SF00307,F08,Clinician,2026-03-01,5.0,4.5,25.9,5,5
+308,SF00308,F08,Clinician,2026-04-01,5.0,4.5,26.8,5,5
+309,SF00309,F08,Clinician,2026-05-01,5.0,5.0,7.8,5,4
+310,SF00310,F08,Clinician,2026-06-01,5.0,5.0,12.5,5,5
+311,SF00311,F08,Clinician,2026-07-01,5.0,4.5,22.6,5,4
+312,SF00312,F08,Clinician,2026-08-01,5.0,4.0,35.5,4,4
+313,SF00313,F08,Clinician,2026-09-01,5.0,4.0,50.4,4,4
+314,SF00314,F08,Clinician,2026-10-01,5.0,4.5,28.9,5,5
+315,SF00315,F08,Clinician,2026-11-01,5.0,4.5,29.3,5,4
+316,SF00316,F08,Registered nurse,2024-01-01,6.0,4.5,63.2,5,5
+317,SF00317,F08,Registered nurse,2024-02-01,6.0,4.5,62.0,5,5
+318,SF00318,F08,Registered nurse,2024-03-01,6.0,5.0,45.9,5,5
+319,SF00319,F08,Registered nurse,2024-04-01,6.0,5.0,43.5,5,5
+320,SF00320,F08,Registered nurse,2024-05-01,6.0,4.5,63.5,5,4
+321,SF00321,F08,Registered nurse,2024-06-01,6.0,5.0,48.5,5,5
+322,SF00322,F08,Registered nurse,2024-07-01,6.0,5.0,49.0,5,5
+323,SF00323,F08,Registered nurse,2024-08-01,6.0,4.5,72.5,5,4
+324,SF00324,F08,Registered nurse,2024-09-01,6.0,5.0,44.9,5,4
+325,SF00325,F08,Registered nurse,2024-10-01,6.0,4.5,70.0,5,4
+326,SF00326,F08,Registered nurse,2024-11-01,6.0,4.5,62.5,5,5
+327,SF00327,F08,Registered nurse,2024-12-01,6.0,4.5,56.6,5,5
+328,SF00328,F08,Registered nurse,2025-01-01,6.0,5.0,46.5,5,3
+329,SF00329,F08,Registered nurse,2025-02-01,6.0,5.0,48.7,5,4
+330,SF00330,F08,Registered nurse,2025-03-01,6.0,4.5,60.7,5,5
+331,SF00331,F08,Registered nurse,2025-04-01,6.0,5.5,27.1,6,4
+332,SF00332,F08,Registered nurse,2025-05-01,6.0,5.0,38.1,5,5
+333,SF00333,F08,Registered nurse,2025-06-01,6.0,5.0,45.6,5,4
+334,SF00334,F08,Registered nurse,2025-07-01,6.0,4.5,65.4,5,5
+335,SF00335,F08,Registered nurse,2025-08-01,6.0,5.0,42.7,5,5
+336,SF00336,F08,Registered nurse,2025-09-01,6.0,5.5,22.3,6,6
+337,SF00337,F08,Registered nurse,2025-10-01,6.0,4.5,58.0,5,5
+338,SF00338,F08,Registered nurse,2025-11-01,6.0,4.5,62.8,5,4
+339,SF00339,F08,Registered nurse,2025-12-01,6.0,5.0,42.2,5,5
+340,SF00340,F08,Registered nurse,2026-01-01,6.0,4.5,66.9,5,4
+341,SF00341,F08,Registered nurse,2026-02-01,6.0,5.0,41.8,5,5
+342,SF00342,F08,Registered nurse,2026-03-01,6.0,5.0,44.8,5,5
+343,SF00343,F08,Registered nurse,2026-04-01,6.0,4.0,82.4,4,4
+344,SF00344,F08,Registered nurse,2026-05-01,6.0,5.0,47.5,5,5
+345,SF00345,F08,Registered nurse,2026-06-01,6.0,5.0,45.5,5,5
+346,SF00346,F08,Registered nurse,2026-07-01,6.0,4.5,62.3,5,5
+347,SF00347,F08,Registered nurse,2026-08-01,6.0,5.0,33.7,5,5
+348,SF00348,F08,Registered nurse,2026-09-01,6.0,5.0,37.7,5,5
+349,SF00349,F08,Registered nurse,2026-10-01,6.0,4.0,82.7,4,4
+350,SF00350,F08,Registered nurse,2026-11-01,6.0,4.0,82.2,4,4
+351,SF00351,F08,Medical assistant,2024-01-01,7.0,6.0,37.5,6,5
+352,SF00352,F08,Medical assistant,2024-02-01,7.0,6.5,24.3,7,7
+353,SF00353,F08,Medical assistant,2024-03-01,7.0,6.0,41.3,6,6
+354,SF00354,F08,Medical assistant,2024-04-01,7.0,6.0,46.8,6,6
+355,SF00355,F08,Medical assistant,2024-05-01,7.0,6.5,22.2,7,6
+356,SF00356,F08,Medical assistant,2024-06-01,7.0,6.0,42.9,6,6
+357,SF00357,F08,Medical assistant,2024-07-01,7.0,6.5,19.8,7,7
+358,SF00358,F08,Medical assistant,2024-08-01,7.0,6.5,24.2,7,7
+359,SF00359,F08,Medical assistant,2024-09-01,7.0,6.5,23.7,7,7
+360,SF00360,F08,Medical assistant,2024-10-01,7.0,6.5,18.9,7,6
+361,SF00361,F08,Medical assistant,2024-11-01,7.0,6.5,24.6,7,6
+362,SF00362,F08,Medical assistant,2024-12-01,7.0,6.5,27.4,7,6
+363,SF00363,F08,Medical assistant,2025-01-01,7.0,6.0,37.2,6,6
+364,SF00364,F08,Medical assistant,2025-02-01,7.0,5.5,63.5,6,6
+365,SF00365,F08,Medical assistant,2025-03-01,7.0,6.0,45.8,6,6
+366,SF00366,F08,Medical assistant,2025-04-01,7.0,6.0,44.0,6,5
+367,SF00367,F08,Medical assistant,2025-05-01,7.0,7.0,5.8,7,6
+368,SF00368,F08,Medical assistant,2025-06-01,7.0,7.0,4.8,7,5
+369,SF00369,F08,Medical assistant,2025-07-01,7.0,6.0,43.9,6,5
+370,SF00370,F08,Medical assistant,2025-08-01,7.0,6.0,40.2,6,6
+371,SF00371,F08,Medical assistant,2025-09-01,7.0,6.5,25.1,7,6
+372,SF00372,F08,Medical assistant,2025-10-01,7.0,6.5,26.5,7,7
+373,SF00373,F08,Medical assistant,2025-11-01,7.0,6.5,22.9,7,6
+374,SF00374,F08,Medical assistant,2025-12-01,7.0,6.0,43.3,6,5
+375,SF00375,F08,Medical assistant,2026-01-01,7.0,6.5,26.1,7,6
+376,SF00376,F08,Medical assistant,2026-02-01,7.0,6.5,21.0,7,7
+377,SF00377,F08,Medical assistant,2026-03-01,7.0,6.5,22.6,7,6
+378,SF00378,F08,Medical assistant,2026-04-01,7.0,6.5,31.5,7,7
+379,SF00379,F08,Medical assistant,2026-05-01,7.0,6.5,20.4,7,6
+380,SF00380,F08,Medical assistant,2026-06-01,7.0,5.5,56.9,6,6
+381,SF00381,F08,Medical assistant,2026-07-01,7.0,6.0,46.5,6,6
+382,SF00382,F08,Medical assistant,2026-08-01,7.0,7.0,6.2,7,6
+383,SF00383,F08,Medical assistant,2026-09-01,7.0,5.5,65.6,6,5
+384,SF00384,F08,Medical assistant,2026-10-01,7.0,6.0,46.5,6,5
+385,SF00385,F08,Medical assistant,2026-11-01,7.0,6.5,18.9,7,7
+386,SF00386,F08,Disease intervention specialist,2024-01-01,4.0,3.5,22.5,4,4
+387,SF00387,F08,Disease intervention specialist,2024-02-01,4.0,3.5,30.8,4,4
+388,SF00388,F08,Disease intervention specialist,2024-03-01,4.0,4.0,13.4,4,4
+389,SF00389,F08,Disease intervention specialist,2024-04-01,4.0,4.0,0.0,4,3
+390,SF00390,F08,Disease intervention specialist,2024-05-01,4.0,4.0,0.4,4,4
+391,SF00391,F08,Disease intervention specialist,2024-06-01,4.0,3.5,29.4,4,4
+392,SF00392,F08,Disease intervention specialist,2024-07-01,4.0,3.5,24.1,4,4
+393,SF00393,F08,Disease intervention specialist,2024-08-01,4.0,3.5,21.2,4,3
+394,SF00394,F08,Disease intervention specialist,2024-09-01,4.0,3.5,24.6,4,3
+395,SF00395,F08,Disease intervention specialist,2024-10-01,4.0,4.0,6.0,4,4
+396,SF00396,F08,Disease intervention specialist,2024-11-01,4.0,3.5,23.5,4,4
+397,SF00397,F08,Disease intervention specialist,2024-12-01,4.0,4.0,10.0,4,4
+398,SF00398,F08,Disease intervention specialist,2025-01-01,4.0,3.5,20.9,4,4
+399,SF00399,F08,Disease intervention specialist,2025-02-01,4.0,3.5,25.1,4,4
+400,SF00400,F08,Disease intervention specialist,2025-03-01,4.0,3.5,26.9,4,4
+401,SF00401,F08,Disease intervention specialist,2025-04-01,4.0,4.0,0.0,4,3
+402,SF00402,F08,Disease intervention specialist,2025-05-01,4.0,3.5,23.5,4,4
+403,SF00403,F08,Disease intervention specialist,2025-06-01,4.0,3.5,23.8,4,4
+404,SF00404,F08,Disease intervention specialist,2025-07-01,4.0,3.0,44.8,3,3
+405,SF00405,F08,Disease intervention specialist,2025-08-01,4.0,3.0,44.0,3,3
+406,SF00406,F08,Disease intervention specialist,2025-09-01,4.0,3.5,25.8,4,4
+407,SF00407,F08,Disease intervention specialist,2025-10-01,4.0,3.5,34.3,4,3
+408,SF00408,F08,Disease intervention specialist,2025-11-01,4.0,3.5,26.2,4,3
+409,SF00409,F08,Disease intervention specialist,2025-12-01,4.0,3.5,26.6,4,4
+410,SF00410,F08,Disease intervention specialist,2026-01-01,4.0,3.5,30.4,4,4
+411,SF00411,F08,Disease intervention specialist,2026-02-01,4.0,3.5,30.7,4,4
+412,SF00412,F08,Disease intervention specialist,2026-03-01,4.0,4.0,2.2,4,3
+413,SF00413,F08,Disease intervention specialist,2026-04-01,4.0,3.5,23.0,4,4
+414,SF00414,F08,Disease intervention specialist,2026-05-01,4.0,3.5,23.0,4,4
+415,SF00415,F08,Disease intervention specialist,2026-06-01,4.0,3.5,26.7,4,4
+416,SF00416,F08,Disease intervention specialist,2026-07-01,4.0,3.5,22.1,4,2
+417,SF00417,F08,Disease intervention specialist,2026-08-01,4.0,3.5,24.9,4,3
+418,SF00418,F08,Disease intervention specialist,2026-09-01,4.0,3.5,22.9,4,4
+419,SF00419,F08,Disease intervention specialist,2026-10-01,4.0,3.0,40.5,3,3
+420,SF00420,F08,Disease intervention specialist,2026-11-01,4.0,3.5,34.4,4,4
+421,SF00421,F08,Dental team,2024-01-01,3.5,2.5,42.8,3,3
+422,SF00422,F08,Dental team,2024-02-01,3.5,3.0,22.3,3,3
+423,SF00423,F08,Dental team,2024-03-01,3.5,2.5,41.2,3,3
+424,SF00424,F08,Dental team,2024-04-01,3.5,3.0,23.7,3,3
+425,SF00425,F08,Dental team,2024-05-01,3.5,2.5,46.2,3,3
+426,SF00426,F08,Dental team,2024-06-01,3.5,3.0,16.0,3,3
+427,SF00427,F08,Dental team,2024-07-01,3.5,3.0,28.0,3,3
+428,SF00428,F08,Dental team,2024-08-01,3.5,2.5,39.7,3,3
+429,SF00429,F08,Dental team,2024-09-01,3.5,3.0,21.8,3,3
+430,SF00430,F08,Dental team,2024-10-01,3.5,3.0,33.1,3,3
+431,SF00431,F08,Dental team,2024-11-01,3.5,2.5,47.7,3,3
+432,SF00432,F08,Dental team,2024-12-01,3.5,2.5,41.0,3,3
+433,SF00433,F08,Dental team,2025-01-01,3.5,2.5,40.6,3,3
+434,SF00434,F08,Dental team,2025-02-01,3.5,3.0,21.9,3,3
+435,SF00435,F08,Dental team,2025-03-01,3.5,3.0,24.5,3,3
+436,SF00436,F08,Dental team,2025-04-01,3.5,3.0,27.9,3,3
+437,SF00437,F08,Dental team,2025-05-01,3.5,2.5,42.4,3,3
+438,SF00438,F08,Dental team,2025-06-01,3.5,3.0,26.3,3,3
+439,SF00439,F08,Dental team,2025-07-01,3.5,3.0,28.5,3,3
+440,SF00440,F08,Dental team,2025-08-01,3.5,2.5,47.6,3,3
+441,SF00441,F08,Dental team,2025-09-01,3.5,3.0,25.2,3,2
+442,SF00442,F08,Dental team,2025-10-01,3.5,2.5,35.6,3,2
+443,SF00443,F08,Dental team,2025-11-01,3.5,2.5,44.9,3,3
+444,SF00444,F08,Dental team,2025-12-01,3.5,2.5,34.0,3,3
+445,SF00445,F08,Dental team,2026-01-01,3.5,3.0,27.9,3,3
+446,SF00446,F08,Dental team,2026-02-01,3.5,3.0,17.9,3,2
+447,SF00447,F08,Dental team,2026-03-01,3.5,3.0,20.8,3,3
+448,SF00448,F08,Dental team,2026-04-01,3.5,2.5,47.9,3,3
+449,SF00449,F08,Dental team,2026-05-01,3.5,2.5,37.3,3,3
+450,SF00450,F08,Dental team,2026-06-01,3.5,3.0,19.2,3,3
+451,SF00451,F08,Dental team,2026-07-01,3.5,2.5,49.0,3,3
+452,SF00452,F08,Dental team,2026-08-01,3.5,2.5,45.8,3,3
+453,SF00453,F08,Dental team,2026-09-01,3.5,3.0,27.8,3,2
+454,SF00454,F08,Dental team,2026-10-01,3.5,2.5,43.3,3,3
+455,SF00455,F08,Dental team,2026-11-01,3.5,2.5,45.3,3,2
+456,SF00456,F08,Behavioral health,2024-01-01,2.5,2.0,29.2,2,2
+457,SF00457,F08,Behavioral health,2024-02-01,2.5,2.0,23.0,2,2
+458,SF00458,F08,Behavioral health,2024-03-01,2.5,2.0,30.4,2,2
+459,SF00459,F08,Behavioral health,2024-04-01,2.5,2.5,4.7,3,3
+460,SF00460,F08,Behavioral health,2024-05-01,2.5,2.5,6.1,3,3
+461,SF00461,F08,Behavioral health,2024-06-01,2.5,2.0,23.2,2,2
+462,SF00462,F08,Behavioral health,2024-07-01,2.5,2.5,15.5,3,3
+463,SF00463,F08,Behavioral health,2024-08-01,2.5,2.0,25.7,2,2
+464,SF00464,F08,Behavioral health,2024-09-01,2.5,2.5,0.6,3,3
+465,SF00465,F08,Behavioral health,2024-10-01,2.5,2.0,28.6,2,2
+466,SF00466,F08,Behavioral health,2024-11-01,2.5,2.5,4.6,3,3
+467,SF00467,F08,Behavioral health,2024-12-01,2.5,2.5,3.1,3,2
+468,SF00468,F08,Behavioral health,2025-01-01,2.5,2.0,22.6,2,2
+469,SF00469,F08,Behavioral health,2025-02-01,2.5,2.5,10.7,3,3
+470,SF00470,F08,Behavioral health,2025-03-01,2.5,2.0,30.8,2,2
+471,SF00471,F08,Behavioral health,2025-04-01,2.5,2.5,0.7,3,3
+472,SF00472,F08,Behavioral health,2025-05-01,2.5,2.5,8.6,3,3
+473,SF00473,F08,Behavioral health,2025-06-01,2.5,2.5,0.0,3,3
+474,SF00474,F08,Behavioral health,2025-07-01,2.5,2.0,22.1,2,2
+475,SF00475,F08,Behavioral health,2025-08-01,2.5,2.0,18.3,2,2
+476,SF00476,F08,Behavioral health,2025-09-01,2.5,2.5,6.4,3,3
+477,SF00477,F08,Behavioral health,2025-10-01,2.5,2.0,21.7,2,2
+478,SF00478,F08,Behavioral health,2025-11-01,2.5,2.0,28.1,2,2
+479,SF00479,F08,Behavioral health,2025-12-01,2.5,2.0,26.8,2,2
+480,SF00480,F08,Behavioral health,2026-01-01,2.5,2.0,26.1,2,2
+481,SF00481,F08,Behavioral health,2026-02-01,2.5,2.0,29.2,2,2
+482,SF00482,F08,Behavioral health,2026-03-01,2.5,2.0,32.5,2,2
+483,SF00483,F08,Behavioral health,2026-04-01,2.5,2.5,7.6,3,3
+484,SF00484,F08,Behavioral health,2026-05-01,2.5,2.0,29.6,2,2
+485,SF00485,F08,Behavioral health,2026-06-01,2.5,2.5,3.7,3,3
+486,SF00486,F08,Behavioral health,2026-07-01,2.5,2.0,22.3,2,2
+487,SF00487,F08,Behavioral health,2026-08-01,2.5,2.0,21.0,2,2
+488,SF00488,F08,Behavioral health,2026-09-01,2.5,2.5,14.0,3,1
+489,SF00489,F08,Behavioral health,2026-10-01,2.5,2.5,7.5,3,3
+490,SF00490,F08,Behavioral health,2026-11-01,2.5,2.0,23.9,2,2
+491,SF00491,F08,Front desk,2024-01-01,4.0,3.5,26.6,4,4
+492,SF00492,F08,Front desk,2024-02-01,4.0,4.0,3.2,4,3
+493,SF00493,F08,Front desk,2024-03-01,4.0,3.5,22.5,4,3
+494,SF00494,F08,Front desk,2024-04-01,4.0,4.0,6.9,4,3
+495,SF00495,F08,Front desk,2024-05-01,4.0,3.5,26.6,4,3
+496,SF00496,F08,Front desk,2024-06-01,4.0,3.5,26.6,4,4
+497,SF00497,F08,Front desk,2024-07-01,4.0,3.5,25.5,4,4
+498,SF00498,F08,Front desk,2024-08-01,4.0,4.0,3.9,4,4
+499,SF00499,F08,Front desk,2024-09-01,4.0,3.0,44.2,3,2
+500,SF00500,F08,Front desk,2024-10-01,4.0,3.5,26.5,4,4
+501,SF00501,F08,Front desk,2024-11-01,4.0,3.5,23.6,4,4
+502,SF00502,F08,Front desk,2024-12-01,4.0,3.5,23.2,4,2
+503,SF00503,F08,Front desk,2025-01-01,4.0,3.5,20.1,4,3
+504,SF00504,F08,Front desk,2025-02-01,4.0,3.5,24.1,4,3
+505,SF00505,F08,Front desk,2025-03-01,4.0,3.5,21.4,4,3
+506,SF00506,F08,Front desk,2025-04-01,4.0,3.5,23.0,4,4
+507,SF00507,F08,Front desk,2025-05-01,4.0,3.5,20.4,4,4
+508,SF00508,F08,Front desk,2025-06-01,4.0,3.5,24.8,4,4
+509,SF00509,F08,Front desk,2025-07-01,4.0,4.0,13.0,4,4
+510,SF00510,F08,Front desk,2025-08-01,4.0,3.5,19.4,4,4
+511,SF00511,F08,Front desk,2025-09-01,4.0,3.5,23.6,4,4
+512,SF00512,F08,Front desk,2025-10-01,4.0,3.5,25.1,4,4
+513,SF00513,F08,Front desk,2025-11-01,4.0,3.5,19.5,4,4
+514,SF00514,F08,Front desk,2025-12-01,4.0,3.0,40.5,3,3
+515,SF00515,F08,Front desk,2026-01-01,4.0,4.0,9.5,4,4
+516,SF00516,F08,Front desk,2026-02-01,4.0,3.5,26.4,4,3
+517,SF00517,F08,Front desk,2026-03-01,4.0,3.5,23.3,4,3
+518,SF00518,F08,Front desk,2026-04-01,4.0,3.5,28.1,4,4
+519,SF00519,F08,Front desk,2026-05-01,4.0,3.5,28.6,4,4
+520,SF00520,F08,Front desk,2026-06-01,4.0,4.0,2.8,4,4
+521,SF00521,F08,Front desk,2026-07-01,4.0,4.0,4.2,4,3
+522,SF00522,F08,Front desk,2026-08-01,4.0,4.0,6.6,4,4
+523,SF00523,F08,Front desk,2026-09-01,4.0,3.5,27.2,4,4
+524,SF00524,F08,Front desk,2026-10-01,4.0,3.5,20.9,4,4
+525,SF00525,F08,Front desk,2026-11-01,4.0,3.5,24.4,4,3
+526,SF00526,F08,Community health worker,2024-01-01,3.5,3.0,24.0,3,3
+527,SF00527,F08,Community health worker,2024-02-01,3.5,3.0,21.6,3,2
+528,SF00528,F08,Community health worker,2024-03-01,3.5,3.5,2.9,4,4
+529,SF00529,F08,Community health worker,2024-04-01,3.5,3.0,25.5,3,3
+530,SF00530,F08,Community health worker,2024-05-01,3.5,3.0,27.8,3,3
+531,SF00531,F08,Community health worker,2024-06-01,3.5,3.0,29.0,3,3
+532,SF00532,F08,Community health worker,2024-07-01,3.5,3.0,26.0,3,3
+533,SF00533,F08,Community health worker,2024-08-01,3.5,3.0,31.9,3,2
+534,SF00534,F08,Community health worker,2024-09-01,3.5,3.5,9.0,4,4
+535,SF00535,F08,Community health worker,2024-10-01,3.5,3.0,22.9,3,3
+536,SF00536,F08,Community health worker,2024-11-01,3.5,3.5,7.4,4,4
+537,SF00537,F08,Community health worker,2024-12-01,3.5,3.5,0.3,4,4
+538,SF00538,F08,Community health worker,2025-01-01,3.5,3.0,28.7,3,3
+539,SF00539,F08,Community health worker,2025-02-01,3.5,3.0,26.2,3,3
+540,SF00540,F08,Community health worker,2025-03-01,3.5,3.0,25.6,3,3
+541,SF00541,F08,Community health worker,2025-04-01,3.5,3.0,23.2,3,3
+542,SF00542,F08,Community health worker,2025-05-01,3.5,3.0,16.7,3,3
+543,SF00543,F08,Community health worker,2025-06-01,3.5,3.0,29.0,3,3
+544,SF00544,F08,Community health worker,2025-07-01,3.5,3.0,24.2,3,2
+545,SF00545,F08,Community health worker,2025-08-01,3.5,3.0,26.7,3,3
+546,SF00546,F08,Community health worker,2025-09-01,3.5,3.0,27.7,3,3
+547,SF00547,F08,Community health worker,2025-10-01,3.5,3.5,0.0,4,4
+548,SF00548,F08,Community health worker,2025-11-01,3.5,3.0,24.6,3,3
+549,SF00549,F08,Community health worker,2025-12-01,3.5,3.0,24.4,3,3
+550,SF00550,F08,Community health worker,2026-01-01,3.5,3.0,22.7,3,3
+551,SF00551,F08,Community health worker,2026-02-01,3.5,3.0,27.0,3,3
+552,SF00552,F08,Community health worker,2026-03-01,3.5,3.0,25.6,3,3
+553,SF00553,F08,Community health worker,2026-04-01,3.5,3.0,26.5,3,3
+554,SF00554,F08,Community health worker,2026-05-01,3.5,3.0,23.9,3,3
+555,SF00555,F08,Community health worker,2026-06-01,3.5,3.5,10.6,4,3
+556,SF00556,F08,Community health worker,2026-07-01,3.5,3.5,7.1,4,4
+557,SF00557,F08,Community health worker,2026-08-01,3.5,3.5,6.8,4,4
+558,SF00558,F08,Community health worker,2026-09-01,3.5,3.0,26.3,3,3
+559,SF00559,F08,Community health worker,2026-10-01,3.5,3.0,22.6,3,2
+560,SF00560,F08,Community health worker,2026-11-01,3.5,3.0,25.0,3,3
+561,SF00561,F06,Clinician,2024-01-01,2.0,2.0,6.7,2,2
+562,SF00562,F06,Clinician,2024-02-01,2.0,1.5,28.1,2,1
+563,SF00563,F06,Clinician,2024-03-01,2.0,2.0,2.6,2,2
+564,SF00564,F06,Clinician,2024-04-01,2.0,1.5,25.3,2,2
+565,SF00565,F06,Clinician,2024-05-01,2.0,1.5,30.4,2,1
+566,SF00566,F06,Clinician,2024-06-01,2.0,1.5,20.0,2,2
+567,SF00567,F06,Clinician,2024-07-01,2.0,2.0,3.9,2,2
+568,SF00568,F06,Clinician,2024-08-01,2.0,2.0,8.7,2,2
+569,SF00569,F06,Clinician,2024-09-01,2.0,2.0,12.4,2,1
+570,SF00570,F06,Clinician,2024-10-01,2.0,2.0,5.7,2,1
+571,SF00571,F06,Clinician,2024-11-01,2.0,1.5,16.5,2,1
+572,SF00572,F06,Clinician,2024-12-01,2.0,2.0,8.7,2,2
+573,SF00573,F06,Clinician,2025-01-01,2.0,1.5,24.9,2,2
+574,SF00574,F06,Clinician,2025-02-01,2.0,2.0,9.6,2,2
+575,SF00575,F06,Clinician,2025-03-01,2.0,2.0,3.9,2,2
+576,SF00576,F06,Clinician,2025-04-01,2.0,2.0,0.0,2,2
+577,SF00577,F06,Clinician,2025-05-01,2.0,1.5,24.0,2,2
+578,SF00578,F06,Clinician,2025-06-01,2.0,1.5,21.3,2,2
+579,SF00579,F06,Clinician,2025-07-01,2.0,2.0,4.6,2,2
+580,SF00580,F06,Clinician,2025-08-01,2.0,1.5,23.8,2,2
+581,SF00581,F06,Clinician,2025-09-01,2.0,1.5,29.1,2,2
+582,SF00582,F06,Clinician,2025-10-01,2.0,2.0,0.2,2,2
+583,SF00583,F06,Clinician,2025-11-01,2.0,2.0,9.4,2,2
+584,SF00584,F06,Clinician,2025-12-01,2.0,2.0,4.5,2,2
+585,SF00585,F06,Clinician,2026-01-01,2.0,2.0,5.0,2,2
+586,SF00586,F06,Clinician,2026-02-01,2.0,2.0,9.1,2,1
+587,SF00587,F06,Clinician,2026-03-01,2.0,2.0,8.4,2,2
+588,SF00588,F06,Clinician,2026-04-01,2.0,2.0,3.9,2,2
+589,SF00589,F06,Clinician,2026-05-01,2.0,1.5,33.0,2,2
+590,SF00590,F06,Clinician,2026-06-01,2.0,2.0,4.0,2,2
+591,SF00591,F06,Clinician,2026-07-01,2.0,2.0,6.2,2,2
+592,SF00592,F06,Clinician,2026-08-01,2.0,2.0,2.8,2,2
+593,SF00593,F06,Clinician,2026-09-01,2.0,2.0,1.5,2,2
+594,SF00594,F06,Clinician,2026-10-01,2.0,2.0,5.8,2,2
+595,SF00595,F06,Clinician,2026-11-01,2.0,1.5,20.6,2,2
+596,SF00596,F06,Registered nurse,2024-01-01,2.0,1.5,23.6,2,2
+597,SF00597,F06,Registered nurse,2024-02-01,2.0,1.5,26.8,2,2
+598,SF00598,F06,Registered nurse,2024-03-01,2.0,1.5,28.9,2,2
+599,SF00599,F06,Registered nurse,2024-04-01,2.0,1.5,27.0,2,2
+600,SF00600,F06,Registered nurse,2024-05-01,2.0,1.5,28.1,2,2
+601,SF00601,F06,Registered nurse,2024-06-01,2.0,1.5,25.4,2,2
+602,SF00602,F06,Registered nurse,2024-07-01,2.0,2.0,6.8,2,2
+603,SF00603,F06,Registered nurse,2024-08-01,2.0,1.5,21.1,2,2
+604,SF00604,F06,Registered nurse,2024-09-01,2.0,1.5,31.1,2,1
+605,SF00605,F06,Registered nurse,2024-10-01,2.0,1.5,29.0,2,2
+606,SF00606,F06,Registered nurse,2024-11-01,2.0,1.5,26.8,2,2
+607,SF00607,F06,Registered nurse,2024-12-01,2.0,1.5,18.1,2,2
+608,SF00608,F06,Registered nurse,2025-01-01,2.0,1.5,18.0,2,2
+609,SF00609,F06,Registered nurse,2025-02-01,2.0,1.5,26.0,2,2
+610,SF00610,F06,Registered nurse,2025-03-01,2.0,1.5,28.1,2,1
+611,SF00611,F06,Registered nurse,2025-04-01,2.0,1.5,24.8,2,2
+612,SF00612,F06,Registered nurse,2025-05-01,2.0,1.5,21.0,2,2
+613,SF00613,F06,Registered nurse,2025-06-01,2.0,1.5,29.3,2,2
+614,SF00614,F06,Registered nurse,2025-07-01,2.0,1.5,31.5,2,2
+615,SF00615,F06,Registered nurse,2025-08-01,2.0,1.5,29.8,2,2
+616,SF00616,F06,Registered nurse,2025-09-01,2.0,1.5,24.4,2,2
+617,SF00617,F06,Registered nurse,2025-10-01,2.0,1.5,24.6,2,2
+618,SF00618,F06,Registered nurse,2025-11-01,2.0,1.5,17.1,2,2
+619,SF00619,F06,Registered nurse,2025-12-01,2.0,1.5,21.3,2,2
+620,SF00620,F06,Registered nurse,2026-01-01,2.0,1.5,27.1,2,1
+621,SF00621,F06,Registered nurse,2026-02-01,2.0,1.5,25.6,2,2
+622,SF00622,F06,Registered nurse,2026-03-01,2.0,1.5,26.1,2,2
+623,SF00623,F06,Registered nurse,2026-04-01,2.0,1.5,25.0,2,2
+624,SF00624,F06,Registered nurse,2026-05-01,2.0,1.5,30.9,2,2
+625,SF00625,F06,Registered nurse,2026-06-01,2.0,1.5,22.3,2,2
+626,SF00626,F06,Registered nurse,2026-07-01,2.0,1.5,27.5,2,2
+627,SF00627,F06,Registered nurse,2026-08-01,2.0,1.5,21.7,2,2
+628,SF00628,F06,Registered nurse,2026-09-01,2.0,1.5,26.6,2,2
+629,SF00629,F06,Registered nurse,2026-10-01,2.0,1.5,28.9,2,2
+630,SF00630,F06,Registered nurse,2026-11-01,2.0,1.5,27.8,2,2
+631,SF00631,F06,Medical assistant,2024-01-01,2.5,2.5,5.4,3,3
+632,SF00632,F06,Medical assistant,2024-02-01,2.5,2.0,19.3,2,1
+633,SF00633,F06,Medical assistant,2024-03-01,2.5,2.5,4.3,3,3
+634,SF00634,F06,Medical assistant,2024-04-01,2.5,2.5,12.5,3,3
+635,SF00635,F06,Medical assistant,2024-05-01,2.5,2.0,22.8,2,2
+636,SF00636,F06,Medical assistant,2024-06-01,2.5,2.5,7.9,3,3
+637,SF00637,F06,Medical assistant,2024-07-01,2.5,2.5,0.0,3,3
+638,SF00638,F06,Medical assistant,2024-08-01,2.5,2.0,22.7,2,2
+639,SF00639,F06,Medical assistant,2024-09-01,2.5,2.0,20.1,2,2
+640,SF00640,F06,Medical assistant,2024-10-01,2.5,2.5,6.1,3,3
+641,SF00641,F06,Medical assistant,2024-11-01,2.5,2.5,4.1,3,3
+642,SF00642,F06,Medical assistant,2024-12-01,2.5,2.0,22.6,2,2
+643,SF00643,F06,Medical assistant,2025-01-01,2.5,2.0,25.7,2,2
+644,SF00644,F06,Medical assistant,2025-02-01,2.5,2.0,25.1,2,1
+645,SF00645,F06,Medical assistant,2025-03-01,2.5,2.0,20.5,2,2
+646,SF00646,F06,Medical assistant,2025-04-01,2.5,2.5,8.8,3,3
+647,SF00647,F06,Medical assistant,2025-05-01,2.5,2.0,32.1,2,2
+648,SF00648,F06,Medical assistant,2025-06-01,2.5,2.0,28.9,2,2
+649,SF00649,F06,Medical assistant,2025-07-01,2.5,2.0,21.5,2,2
+650,SF00650,F06,Medical assistant,2025-08-01,2.5,2.0,26.9,2,2
+651,SF00651,F06,Medical assistant,2025-09-01,2.5,2.5,8.5,3,3
+652,SF00652,F06,Medical assistant,2025-10-01,2.5,2.5,6.6,3,3
+653,SF00653,F06,Medical assistant,2025-11-01,2.5,2.0,23.4,2,2
+654,SF00654,F06,Medical assistant,2025-12-01,2.5,2.5,4.6,3,2
+655,SF00655,F06,Medical assistant,2026-01-01,2.5,2.5,5.1,3,2
+656,SF00656,F06,Medical assistant,2026-02-01,2.5,2.5,2.0,3,3
+657,SF00657,F06,Medical assistant,2026-03-01,2.5,2.5,9.4,3,3
+658,SF00658,F06,Medical assistant,2026-04-01,2.5,2.0,30.8,2,2
+659,SF00659,F06,Medical assistant,2026-05-01,2.5,2.5,8.4,3,3
+660,SF00660,F06,Medical assistant,2026-06-01,2.5,2.0,25.0,2,2
+661,SF00661,F06,Medical assistant,2026-07-01,2.5,2.5,0.0,3,3
+662,SF00662,F06,Medical assistant,2026-08-01,2.5,2.5,10.8,3,3
+663,SF00663,F06,Medical assistant,2026-09-01,2.5,2.0,29.0,2,2
+664,SF00664,F06,Medical assistant,2026-10-01,2.5,2.5,13.5,3,3
+665,SF00665,F06,Medical assistant,2026-11-01,2.5,2.0,27.2,2,2
+666,SF00666,F06,Disease intervention specialist,2024-01-01,1.5,1.5,11.6,2,2
+667,SF00667,F06,Disease intervention specialist,2024-02-01,1.5,1.5,0.0,2,2
+668,SF00668,F06,Disease intervention specialist,2024-03-01,1.5,1.5,1.8,2,2
+669,SF00669,F06,Disease intervention specialist,2024-04-01,1.5,1.5,8.6,2,2
+670,SF00670,F06,Disease intervention specialist,2024-05-01,1.5,1.5,5.7,2,2
+671,SF00671,F06,Disease intervention specialist,2024-06-01,1.5,1.5,10.6,2,2
+672,SF00672,F06,Disease intervention specialist,2024-07-01,1.5,1.5,5.0,2,2
+673,SF00673,F06,Disease intervention specialist,2024-08-01,1.5,1.5,0.0,2,2
+674,SF00674,F06,Disease intervention specialist,2024-09-01,1.5,1.5,11.1,2,2
+675,SF00675,F06,Disease intervention specialist,2024-10-01,1.5,1.5,5.6,2,1
+676,SF00676,F06,Disease intervention specialist,2024-11-01,1.5,1.5,11.2,2,2
+677,SF00677,F06,Disease intervention specialist,2024-12-01,1.5,1.5,2.7,2,1
+678,SF00678,F06,Disease intervention specialist,2025-01-01,1.5,1.5,3.5,2,2
+679,SF00679,F06,Disease intervention specialist,2025-02-01,1.5,1.5,10.2,2,1
+680,SF00680,F06,Disease intervention specialist,2025-03-01,1.5,1.5,0.1,2,2
+681,SF00681,F06,Disease intervention specialist,2025-04-01,1.5,1.5,2.6,2,2
+682,SF00682,F06,Disease intervention specialist,2025-05-01,1.5,1.5,9.5,2,2
+683,SF00683,F06,Disease intervention specialist,2025-06-01,1.5,1.5,11.8,2,2
+684,SF00684,F06,Disease intervention specialist,2025-07-01,1.5,1.5,0.0,2,2
+685,SF00685,F06,Disease intervention specialist,2025-08-01,1.5,1.5,6.2,2,2
+686,SF00686,F06,Disease intervention specialist,2025-09-01,1.5,1.0,23.9,1,1
+687,SF00687,F06,Disease intervention specialist,2025-10-01,1.5,1.5,9.5,2,2
+688,SF00688,F06,Disease intervention specialist,2025-11-01,1.5,1.0,20.3,1,0
+689,SF00689,F06,Disease intervention specialist,2025-12-01,1.5,1.5,8.7,2,2
+690,SF00690,F06,Disease intervention specialist,2026-01-01,1.5,1.5,0.0,2,2
+691,SF00691,F06,Disease intervention specialist,2026-02-01,1.5,1.5,4.5,2,1
+692,SF00692,F06,Disease intervention specialist,2026-03-01,1.5,1.5,6.1,2,2
+693,SF00693,F06,Disease intervention specialist,2026-04-01,1.5,1.5,5.3,2,1
+694,SF00694,F06,Disease intervention specialist,2026-05-01,1.5,1.0,22.7,1,1
+695,SF00695,F06,Disease intervention specialist,2026-06-01,1.5,1.5,9.6,2,1
+696,SF00696,F06,Disease intervention specialist,2026-07-01,1.5,1.5,4.6,2,2
+697,SF00697,F06,Disease intervention specialist,2026-08-01,1.5,1.5,7.4,2,2
+698,SF00698,F06,Disease intervention specialist,2026-09-01,1.5,1.5,10.5,2,1
+699,SF00699,F06,Disease intervention specialist,2026-10-01,1.5,1.5,2.9,2,2
+700,SF00700,F06,Disease intervention specialist,2026-11-01,1.5,1.5,7.6,2,2
+701,SF00701,F06,Behavioral health,2024-01-01,1.0,1.0,2.3,1,1
+702,SF00702,F06,Behavioral health,2024-02-01,1.0,1.0,5.2,1,1
+703,SF00703,F06,Behavioral health,2024-03-01,1.0,1.0,9.5,1,1
+704,SF00704,F06,Behavioral health,2024-04-01,1.0,1.0,3.2,1,0
+705,SF00705,F06,Behavioral health,2024-05-01,1.0,1.0,8.6,1,1
+706,SF00706,F06,Behavioral health,2024-06-01,1.0,1.0,11.0,1,1
+707,SF00707,F06,Behavioral health,2024-07-01,1.0,1.0,5.9,1,1
+708,SF00708,F06,Behavioral health,2024-08-01,1.0,1.0,9.2,1,1
+709,SF00709,F06,Behavioral health,2024-09-01,1.0,1.0,10.4,1,1
+710,SF00710,F06,Behavioral health,2024-10-01,1.0,1.0,6.1,1,1
+711,SF00711,F06,Behavioral health,2024-11-01,1.0,1.0,7.6,1,1
+712,SF00712,F06,Behavioral health,2024-12-01,1.0,1.0,9.9,1,1
+713,SF00713,F06,Behavioral health,2025-01-01,1.0,1.0,8.3,1,1
+714,SF00714,F06,Behavioral health,2025-02-01,1.0,1.0,7.2,1,1
+715,SF00715,F06,Behavioral health,2025-03-01,1.0,1.0,2.5,1,1
+716,SF00716,F06,Behavioral health,2025-04-01,1.0,1.0,8.2,1,1
+717,SF00717,F06,Behavioral health,2025-05-01,1.0,1.0,0.0,1,1
+718,SF00718,F06,Behavioral health,2025-06-01,1.0,1.0,11.3,1,1
+719,SF00719,F06,Behavioral health,2025-07-01,1.0,1.0,2.0,1,1
+720,SF00720,F06,Behavioral health,2025-08-01,1.0,1.0,6.0,1,1
+721,SF00721,F06,Behavioral health,2025-09-01,1.0,1.0,3.8,1,1
+722,SF00722,F06,Behavioral health,2025-10-01,1.0,1.0,12.3,1,1
+723,SF00723,F06,Behavioral health,2025-11-01,1.0,1.0,6.0,1,1
+724,SF00724,F06,Behavioral health,2025-12-01,1.0,1.0,0.0,1,1
+725,SF00725,F06,Behavioral health,2026-01-01,1.0,1.0,12.5,1,1
+726,SF00726,F06,Behavioral health,2026-02-01,1.0,1.0,4.0,1,1
+727,SF00727,F06,Behavioral health,2026-03-01,1.0,1.0,6.4,1,1
+728,SF00728,F06,Behavioral health,2026-04-01,1.0,1.0,6.1,1,1
+729,SF00729,F06,Behavioral health,2026-05-01,1.0,1.0,4.1,1,1
+730,SF00730,F06,Behavioral health,2026-06-01,1.0,1.0,4.9,1,1
+731,SF00731,F06,Behavioral health,2026-07-01,1.0,1.0,9.0,1,1
+732,SF00732,F06,Behavioral health,2026-08-01,1.0,1.0,4.2,1,1
+733,SF00733,F06,Behavioral health,2026-09-01,1.0,1.0,9.8,1,1
+734,SF00734,F06,Behavioral health,2026-10-01,1.0,1.0,1.9,1,1
+735,SF00735,F06,Behavioral health,2026-11-01,1.0,1.0,10.0,1,1
+736,SF00736,F06,Front desk,2024-01-01,1.5,1.0,24.6,1,1
+737,SF00737,F06,Front desk,2024-02-01,1.5,1.5,6.5,2,2
+738,SF00738,F06,Front desk,2024-03-01,1.5,1.5,8.7,2,2
+739,SF00739,F06,Front desk,2024-04-01,1.5,1.5,12.8,2,2
+740,SF00740,F06,Front desk,2024-05-01,1.5,1.0,24.7,1,1
+741,SF00741,F06,Front desk,2024-06-01,1.5,1.5,8.3,2,2
+742,SF00742,F06,Front desk,2024-07-01,1.5,1.5,10.1,2,2
+743,SF00743,F06,Front desk,2024-08-01,1.5,1.5,5.5,2,2
+744,SF00744,F06,Front desk,2024-09-01,1.5,1.5,6.8,2,2
+745,SF00745,F06,Front desk,2024-10-01,1.5,1.0,30.2,1,1
+746,SF00746,F06,Front desk,2024-11-01,1.5,1.5,1.3,2,2
+747,SF00747,F06,Front desk,2024-12-01,1.5,1.5,6.4,2,1
+748,SF00748,F06,Front desk,2025-01-01,1.5,1.5,5.2,2,2
+749,SF00749,F06,Front desk,2025-02-01,1.5,1.5,1.8,2,2
+750,SF00750,F06,Front desk,2025-03-01,1.5,1.5,9.1,2,2
+751,SF00751,F06,Front desk,2025-04-01,1.5,1.5,8.8,2,2
+752,SF00752,F06,Front desk,2025-05-01,1.5,1.0,24.4,1,1
+753,SF00753,F06,Front desk,2025-06-01,1.5,1.5,9.0,2,2
+754,SF00754,F06,Front desk,2025-07-01,1.5,1.5,1.7,2,1
+755,SF00755,F06,Front desk,2025-08-01,1.5,1.5,8.9,2,1
+756,SF00756,F06,Front desk,2025-09-01,1.5,1.5,1.0,2,2
+757,SF00757,F06,Front desk,2025-10-01,1.5,1.5,10.9,2,1
+758,SF00758,F06,Front desk,2025-11-01,1.5,1.5,0.0,2,2
+759,SF00759,F06,Front desk,2025-12-01,1.5,1.5,3.4,2,2
+760,SF00760,F06,Front desk,2026-01-01,1.5,1.5,1.2,2,2
+761,SF00761,F06,Front desk,2026-02-01,1.5,1.5,9.2,2,2
+762,SF00762,F06,Front desk,2026-03-01,1.5,1.5,6.3,2,2
+763,SF00763,F06,Front desk,2026-04-01,1.5,1.0,26.5,1,1
+764,SF00764,F06,Front desk,2026-05-01,1.5,1.5,4.1,2,2
+765,SF00765,F06,Front desk,2026-06-01,1.5,1.5,3.8,2,1
+766,SF00766,F06,Front desk,2026-07-01,1.5,1.5,3.3,2,2
+767,SF00767,F06,Front desk,2026-08-01,1.5,1.5,3.6,2,2
+768,SF00768,F06,Front desk,2026-09-01,1.5,1.5,12.8,2,2
+769,SF00769,F06,Front desk,2026-10-01,1.5,1.5,4.4,2,2
+770,SF00770,F06,Front desk,2026-11-01,1.5,1.5,0.9,2,1
+771,SF00771,F06,Community health worker,2024-01-01,1.0,1.0,2.2,1,1
+772,SF00772,F06,Community health worker,2024-02-01,1.0,1.0,7.3,1,1
+773,SF00773,F06,Community health worker,2024-03-01,1.0,1.0,7.4,1,1
+774,SF00774,F06,Community health worker,2024-04-01,1.0,1.0,0.4,1,1
+775,SF00775,F06,Community health worker,2024-05-01,1.0,1.0,5.0,1,1
+776,SF00776,F06,Community health worker,2024-06-01,1.0,1.0,12.6,1,1
+777,SF00777,F06,Community health worker,2024-07-01,1.0,1.0,1.6,1,1
+778,SF00778,F06,Community health worker,2024-08-01,1.0,1.0,9.8,1,1
+779,SF00779,F06,Community health worker,2024-09-01,1.0,1.0,2.1,1,1
+780,SF00780,F06,Community health worker,2024-10-01,1.0,1.0,8.3,1,1
+781,SF00781,F06,Community health worker,2024-11-01,1.0,1.0,8.8,1,1
+782,SF00782,F06,Community health worker,2024-12-01,1.0,1.0,6.6,1,1
+783,SF00783,F06,Community health worker,2025-01-01,1.0,1.0,3.8,1,1
+784,SF00784,F06,Community health worker,2025-02-01,1.0,1.0,8.7,1,1
+785,SF00785,F06,Community health worker,2025-03-01,1.0,1.0,4.6,1,1
+786,SF00786,F06,Community health worker,2025-04-01,1.0,1.0,8.1,1,0
+787,SF00787,F06,Community health worker,2025-05-01,1.0,1.0,0.0,1,1
+788,SF00788,F06,Community health worker,2025-06-01,1.0,1.0,3.2,1,1
+789,SF00789,F06,Community health worker,2025-07-01,1.0,1.0,3.2,1,1
+790,SF00790,F06,Community health worker,2025-08-01,1.0,1.0,4.7,1,1
+791,SF00791,F06,Community health worker,2025-09-01,1.0,1.0,0.0,1,1
+792,SF00792,F06,Community health worker,2025-10-01,1.0,1.0,15.1,1,1
+793,SF00793,F06,Community health worker,2025-11-01,1.0,1.0,12.5,1,1
+794,SF00794,F06,Community health worker,2025-12-01,1.0,1.0,6.5,1,1
+795,SF00795,F06,Community health worker,2026-01-01,1.0,1.0,13.8,1,1
+796,SF00796,F06,Community health worker,2026-02-01,1.0,1.0,4.5,1,1
+797,SF00797,F06,Community health worker,2026-03-01,1.0,1.0,8.4,1,1
+798,SF00798,F06,Community health worker,2026-04-01,1.0,1.0,6.8,1,1
+799,SF00799,F06,Community health worker,2026-05-01,1.0,1.0,13.8,1,1
+800,SF00800,F06,Community health worker,2026-06-01,1.0,1.0,9.3,1,1
+801,SF00801,F06,Community health worker,2026-07-01,1.0,1.0,3.1,1,1
+802,SF00802,F06,Community health worker,2026-08-01,1.0,1.0,1.7,1,1
+803,SF00803,F06,Community health worker,2026-09-01,1.0,1.0,3.8,1,1
+804,SF00804,F06,Community health worker,2026-10-01,1.0,1.0,0.0,1,1
+805,SF00805,F06,Community health worker,2026-11-01,1.0,1.0,8.0,1,1
+806,SF00806,F10,Clinician,2024-01-01,2.0,2.0,5.7,2,2
+807,SF00807,F10,Clinician,2024-02-01,2.0,1.5,25.6,2,2
+808,SF00808,F10,Clinician,2024-03-01,2.0,2.0,4.2,2,2
+809,SF00809,F10,Clinician,2024-04-01,2.0,1.5,28.2,2,2
+810,SF00810,F10,Clinician,2024-05-01,2.0,1.5,21.7,2,2
+811,SF00811,F10,Clinician,2024-06-01,2.0,2.0,14.7,2,2
+812,SF00812,F10,Clinician,2024-07-01,2.0,1.5,31.5,2,2
+813,SF00813,F10,Clinician,2024-08-01,2.0,2.0,0.0,2,2
+814,SF00814,F10,Clinician,2024-09-01,2.0,2.0,2.7,2,2
+815,SF00815,F10,Clinician,2024-10-01,2.0,1.5,25.8,2,2
+816,SF00816,F10,Clinician,2024-11-01,2.0,2.0,7.2,2,2
+817,SF00817,F10,Clinician,2024-12-01,2.0,2.0,2.6,2,1
+818,SF00818,F10,Clinician,2025-01-01,2.0,2.0,0.0,2,1
+819,SF00819,F10,Clinician,2025-02-01,2.0,2.0,6.6,2,2
+820,SF00820,F10,Clinician,2025-03-01,2.0,1.5,26.5,2,2
+821,SF00821,F10,Clinician,2025-04-01,2.0,1.5,25.0,2,2
+822,SF00822,F10,Clinician,2025-05-01,2.0,2.0,2.6,2,2
+823,SF00823,F10,Clinician,2025-06-01,2.0,1.5,19.1,2,2
+824,SF00824,F10,Clinician,2025-07-01,2.0,2.0,5.5,2,2
+825,SF00825,F10,Clinician,2025-08-01,2.0,2.0,6.7,2,2
+826,SF00826,F10,Clinician,2025-09-01,2.0,2.0,2.4,2,2
+827,SF00827,F10,Clinician,2025-10-01,2.0,2.0,4.6,2,2
+828,SF00828,F10,Clinician,2025-11-01,2.0,1.5,25.2,2,2
+829,SF00829,F10,Clinician,2025-12-01,2.0,2.0,0.0,2,2
+830,SF00830,F10,Clinician,2026-01-01,2.0,1.5,18.8,2,2
+831,SF00831,F10,Clinician,2026-02-01,2.0,2.0,4.0,2,1
+832,SF00832,F10,Clinician,2026-03-01,2.0,1.5,16.4,2,1
+833,SF00833,F10,Clinician,2026-04-01,2.0,2.0,3.8,2,2
+834,SF00834,F10,Clinician,2026-05-01,2.0,2.0,2.9,2,2
+835,SF00835,F10,Clinician,2026-06-01,2.0,2.0,5.0,2,1
+836,SF00836,F10,Clinician,2026-07-01,2.0,2.0,12.7,2,1
+837,SF00837,F10,Clinician,2026-08-01,2.0,2.0,1.3,2,2
+838,SF00838,F10,Clinician,2026-09-01,2.0,2.0,6.5,2,2
+839,SF00839,F10,Clinician,2026-10-01,2.0,2.0,13.1,2,2
+840,SF00840,F10,Clinician,2026-11-01,2.0,2.0,6.6,2,1
+841,SF00841,F10,Registered nurse,2024-01-01,2.5,2.0,20.5,2,2
+842,SF00842,F10,Registered nurse,2024-02-01,2.5,2.0,23.8,2,2
+843,SF00843,F10,Registered nurse,2024-03-01,2.5,2.0,26.6,2,2
+844,SF00844,F10,Registered nurse,2024-04-01,2.5,2.0,33.7,2,1
+845,SF00845,F10,Registered nurse,2024-05-01,2.5,2.0,24.5,2,2
+846,SF00846,F10,Registered nurse,2024-06-01,2.5,2.0,21.0,2,1
+847,SF00847,F10,Registered nurse,2024-07-01,2.5,2.0,25.9,2,2
+848,SF00848,F10,Registered nurse,2024-08-01,2.5,2.0,29.6,2,2
+849,SF00849,F10,Registered nurse,2024-09-01,2.5,2.0,24.4,2,2
+850,SF00850,F10,Registered nurse,2024-10-01,2.5,2.0,20.2,2,2
+851,SF00851,F10,Registered nurse,2024-11-01,2.5,2.0,21.5,2,2
+852,SF00852,F10,Registered nurse,2024-12-01,2.5,2.0,21.8,2,1
+853,SF00853,F10,Registered nurse,2025-01-01,2.5,2.0,26.1,2,2
+854,SF00854,F10,Registered nurse,2025-02-01,2.5,2.0,30.2,2,1
+855,SF00855,F10,Registered nurse,2025-03-01,2.5,2.0,28.2,2,2
+856,SF00856,F10,Registered nurse,2025-04-01,2.5,2.0,26.6,2,2
+857,SF00857,F10,Registered nurse,2025-05-01,2.5,2.0,22.4,2,2
+858,SF00858,F10,Registered nurse,2025-06-01,2.5,2.0,24.3,2,2
+859,SF00859,F10,Registered nurse,2025-07-01,2.5,2.0,26.6,2,2
+860,SF00860,F10,Registered nurse,2025-08-01,2.5,2.0,23.9,2,2
+861,SF00861,F10,Registered nurse,2025-09-01,2.5,2.0,28.6,2,2
+862,SF00862,F10,Registered nurse,2025-10-01,2.5,2.0,27.0,2,1
+863,SF00863,F10,Registered nurse,2025-11-01,2.5,2.0,25.2,2,2
+864,SF00864,F10,Registered nurse,2025-12-01,2.5,2.0,24.6,2,2
+865,SF00865,F10,Registered nurse,2026-01-01,2.5,2.0,22.8,2,2
+866,SF00866,F10,Registered nurse,2026-02-01,2.5,2.0,28.3,2,2
+867,SF00867,F10,Registered nurse,2026-03-01,2.5,1.5,45.1,2,2
+868,SF00868,F10,Registered nurse,2026-04-01,2.5,2.0,20.3,2,2
+869,SF00869,F10,Registered nurse,2026-05-01,2.5,2.0,19.3,2,2
+870,SF00870,F10,Registered nurse,2026-06-01,2.5,2.0,25.0,2,2
+871,SF00871,F10,Registered nurse,2026-07-01,2.5,2.0,27.0,2,2
+872,SF00872,F10,Registered nurse,2026-08-01,2.5,2.0,27.8,2,2
+873,SF00873,F10,Registered nurse,2026-09-01,2.5,2.0,18.2,2,2
+874,SF00874,F10,Registered nurse,2026-10-01,2.5,2.0,26.8,2,1
+875,SF00875,F10,Registered nurse,2026-11-01,2.5,2.0,20.4,2,2
+876,SF00876,F10,Medical assistant,2024-01-01,3.0,2.5,24.3,3,3
+877,SF00877,F10,Medical assistant,2024-02-01,3.0,2.5,26.0,3,3
+878,SF00878,F10,Medical assistant,2024-03-01,3.0,2.5,25.5,3,3
+879,SF00879,F10,Medical assistant,2024-04-01,3.0,2.5,24.9,3,2
+880,SF00880,F10,Medical assistant,2024-05-01,3.0,2.5,22.4,3,3
+881,SF00881,F10,Medical assistant,2024-06-01,3.0,2.5,22.1,3,3
+882,SF00882,F10,Medical assistant,2024-07-01,3.0,2.5,28.9,3,3
+883,SF00883,F10,Medical assistant,2024-08-01,3.0,2.5,22.3,3,2
+884,SF00884,F10,Medical assistant,2024-09-01,3.0,3.0,0.7,3,2
+885,SF00885,F10,Medical assistant,2024-10-01,3.0,3.0,4.4,3,2
+886,SF00886,F10,Medical assistant,2024-11-01,3.0,2.5,23.5,3,3
+887,SF00887,F10,Medical assistant,2024-12-01,3.0,2.5,26.3,3,3
+888,SF00888,F10,Medical assistant,2025-01-01,3.0,3.0,6.8,3,3
+889,SF00889,F10,Medical assistant,2025-02-01,3.0,3.0,3.6,3,3
+890,SF00890,F10,Medical assistant,2025-03-01,3.0,3.0,8.0,3,2
+891,SF00891,F10,Medical assistant,2025-04-01,3.0,2.5,22.4,3,2
+892,SF00892,F10,Medical assistant,2025-05-01,3.0,2.5,18.2,3,2
+893,SF00893,F10,Medical assistant,2025-06-01,3.0,2.5,21.0,3,3
+894,SF00894,F10,Medical assistant,2025-07-01,3.0,3.0,10.7,3,2
+895,SF00895,F10,Medical assistant,2025-08-01,3.0,3.0,8.9,3,3
+896,SF00896,F10,Medical assistant,2025-09-01,3.0,3.0,11.2,3,2
+897,SF00897,F10,Medical assistant,2025-10-01,3.0,2.5,27.4,3,2
+898,SF00898,F10,Medical assistant,2025-11-01,3.0,2.5,27.5,3,3
+899,SF00899,F10,Medical assistant,2025-12-01,3.0,3.0,12.4,3,3
+900,SF00900,F10,Medical assistant,2026-01-01,3.0,2.5,27.2,3,2
+901,SF00901,F10,Medical assistant,2026-02-01,3.0,2.5,21.6,3,3
+902,SF00902,F10,Medical assistant,2026-03-01,3.0,3.0,2.7,3,2
+903,SF00903,F10,Medical assistant,2026-04-01,3.0,2.5,25.9,3,3
+904,SF00904,F10,Medical assistant,2026-05-01,3.0,3.0,7.8,3,3
+905,SF00905,F10,Medical assistant,2026-06-01,3.0,3.0,0.0,3,3
+906,SF00906,F10,Medical assistant,2026-07-01,3.0,2.5,19.0,3,3
+907,SF00907,F10,Medical assistant,2026-08-01,3.0,3.0,9.6,3,3
+908,SF00908,F10,Medical assistant,2026-09-01,3.0,2.5,22.2,3,3
+909,SF00909,F10,Medical assistant,2026-10-01,3.0,3.0,8.4,3,3
+910,SF00910,F10,Medical assistant,2026-11-01,3.0,3.0,5.5,3,3
+911,SF00911,F10,Disease intervention specialist,2024-01-01,2.0,2.0,3.6,2,2
+912,SF00912,F10,Disease intervention specialist,2024-02-01,2.0,1.5,21.2,2,2
+913,SF00913,F10,Disease intervention specialist,2024-03-01,2.0,2.0,13.4,2,2
+914,SF00914,F10,Disease intervention specialist,2024-04-01,2.0,1.5,25.8,2,2
+915,SF00915,F10,Disease intervention specialist,2024-05-01,2.0,2.0,4.1,2,1
+916,SF00916,F10,Disease intervention specialist,2024-06-01,2.0,2.0,1.1,2,1
+917,SF00917,F10,Disease intervention specialist,2024-07-01,2.0,2.0,1.6,2,2
+918,SF00918,F10,Disease intervention specialist,2024-08-01,2.0,2.0,7.3,2,2
+919,SF00919,F10,Disease intervention specialist,2024-09-01,2.0,2.0,6.1,2,2
+920,SF00920,F10,Disease intervention specialist,2024-10-01,2.0,2.0,6.1,2,2
+921,SF00921,F10,Disease intervention specialist,2024-11-01,2.0,1.5,23.4,2,1
+922,SF00922,F10,Disease intervention specialist,2024-12-01,2.0,2.0,5.7,2,2
+923,SF00923,F10,Disease intervention specialist,2025-01-01,2.0,1.5,28.0,2,2
+924,SF00924,F10,Disease intervention specialist,2025-02-01,2.0,2.0,12.4,2,2
+925,SF00925,F10,Disease intervention specialist,2025-03-01,2.0,2.0,9.7,2,2
+926,SF00926,F10,Disease intervention specialist,2025-04-01,2.0,2.0,8.0,2,1
+927,SF00927,F10,Disease intervention specialist,2025-05-01,2.0,2.0,0.0,2,2
+928,SF00928,F10,Disease intervention specialist,2025-06-01,2.0,2.0,9.6,2,1
+929,SF00929,F10,Disease intervention specialist,2025-07-01,2.0,1.5,21.7,2,2
+930,SF00930,F10,Disease intervention specialist,2025-08-01,2.0,1.5,21.6,2,2
+931,SF00931,F10,Disease intervention specialist,2025-09-01,2.0,1.5,33.5,2,1
+932,SF00932,F10,Disease intervention specialist,2025-10-01,2.0,1.5,24.4,2,2
+933,SF00933,F10,Disease intervention specialist,2025-11-01,2.0,1.5,27.7,2,2
+934,SF00934,F10,Disease intervention specialist,2025-12-01,2.0,2.0,12.0,2,1
+935,SF00935,F10,Disease intervention specialist,2026-01-01,2.0,1.5,27.8,2,2
+936,SF00936,F10,Disease intervention specialist,2026-02-01,2.0,1.5,25.1,2,2
+937,SF00937,F10,Disease intervention specialist,2026-03-01,2.0,2.0,2.8,2,2
+938,SF00938,F10,Disease intervention specialist,2026-04-01,2.0,1.5,30.5,2,2
+939,SF00939,F10,Disease intervention specialist,2026-05-01,2.0,2.0,5.4,2,2
+940,SF00940,F10,Disease intervention specialist,2026-06-01,2.0,2.0,4.6,2,2
+941,SF00941,F10,Disease intervention specialist,2026-07-01,2.0,2.0,6.2,2,2
+942,SF00942,F10,Disease intervention specialist,2026-08-01,2.0,2.0,8.9,2,2
+943,SF00943,F10,Disease intervention specialist,2026-09-01,2.0,2.0,12.0,2,2
+944,SF00944,F10,Disease intervention specialist,2026-10-01,2.0,1.5,26.2,2,2
+945,SF00945,F10,Disease intervention specialist,2026-11-01,2.0,2.0,1.5,2,1
+946,SF00946,F10,Behavioral health,2024-01-01,1.0,1.0,2.1,1,1
+947,SF00947,F10,Behavioral health,2024-02-01,1.0,1.0,8.9,1,1
+948,SF00948,F10,Behavioral health,2024-03-01,1.0,1.0,6.5,1,1
+949,SF00949,F10,Behavioral health,2024-04-01,1.0,1.0,12.4,1,1
+950,SF00950,F10,Behavioral health,2024-05-01,1.0,1.0,2.7,1,1
+951,SF00951,F10,Behavioral health,2024-06-01,1.0,1.0,7.9,1,0
+952,SF00952,F10,Behavioral health,2024-07-01,1.0,1.0,7.9,1,1
+953,SF00953,F10,Behavioral health,2024-08-01,1.0,1.0,9.2,1,1
+954,SF00954,F10,Behavioral health,2024-09-01,1.0,1.0,5.2,1,1
+955,SF00955,F10,Behavioral health,2024-10-01,1.0,1.0,7.4,1,1
+956,SF00956,F10,Behavioral health,2024-11-01,1.0,1.0,6.6,1,1
+957,SF00957,F10,Behavioral health,2024-12-01,1.0,1.0,7.5,1,1
+958,SF00958,F10,Behavioral health,2025-01-01,1.0,1.0,10.4,1,0
+959,SF00959,F10,Behavioral health,2025-02-01,1.0,1.0,14.5,1,1
+960,SF00960,F10,Behavioral health,2025-03-01,1.0,1.0,0.0,1,1
+961,SF00961,F10,Behavioral health,2025-04-01,1.0,1.0,6.9,1,1
+962,SF00962,F10,Behavioral health,2025-05-01,1.0,1.0,9.5,1,1
+963,SF00963,F10,Behavioral health,2025-06-01,1.0,1.0,7.2,1,1
+964,SF00964,F10,Behavioral health,2025-07-01,1.0,1.0,3.3,1,1
+965,SF00965,F10,Behavioral health,2025-08-01,1.0,1.0,1.5,1,1
+966,SF00966,F10,Behavioral health,2025-09-01,1.0,1.0,10.2,1,1
+967,SF00967,F10,Behavioral health,2025-10-01,1.0,1.0,3.3,1,1
+968,SF00968,F10,Behavioral health,2025-11-01,1.0,1.0,5.9,1,1
+969,SF00969,F10,Behavioral health,2025-12-01,1.0,1.0,0.3,1,1
+970,SF00970,F10,Behavioral health,2026-01-01,1.0,1.0,3.3,1,1
+971,SF00971,F10,Behavioral health,2026-02-01,1.0,1.0,8.8,1,1
+972,SF00972,F10,Behavioral health,2026-03-01,1.0,1.0,7.9,1,1
+973,SF00973,F10,Behavioral health,2026-04-01,1.0,1.0,7.7,1,1
+974,SF00974,F10,Behavioral health,2026-05-01,1.0,1.0,3.9,1,1
+975,SF00975,F10,Behavioral health,2026-06-01,1.0,1.0,0.8,1,1
+976,SF00976,F10,Behavioral health,2026-07-01,1.0,1.0,6.3,1,1
+977,SF00977,F10,Behavioral health,2026-08-01,1.0,1.0,10.4,1,1
+978,SF00978,F10,Behavioral health,2026-09-01,1.0,1.0,5.9,1,1
+979,SF00979,F10,Behavioral health,2026-10-01,1.0,1.0,2.0,1,1
+980,SF00980,F10,Behavioral health,2026-11-01,1.0,1.0,7.2,1,1
+981,SF00981,F10,Front desk,2024-01-01,2.0,1.5,16.9,2,2
+982,SF00982,F10,Front desk,2024-02-01,2.0,1.5,28.8,2,1
+983,SF00983,F10,Front desk,2024-03-01,2.0,2.0,14.0,2,2
+984,SF00984,F10,Front desk,2024-04-01,2.0,2.0,5.5,2,2
+985,SF00985,F10,Front desk,2024-05-01,2.0,1.5,27.3,2,2
+986,SF00986,F10,Front desk,2024-06-01,2.0,2.0,13.7,2,1
+987,SF00987,F10,Front desk,2024-07-01,2.0,2.0,5.2,2,2
+988,SF00988,F10,Front desk,2024-08-01,2.0,2.0,4.8,2,2
+989,SF00989,F10,Front desk,2024-09-01,2.0,2.0,7.7,2,2
+990,SF00990,F10,Front desk,2024-10-01,2.0,2.0,3.1,2,2
+991,SF00991,F10,Front desk,2024-11-01,2.0,1.5,26.2,2,2
+992,SF00992,F10,Front desk,2024-12-01,2.0,2.0,8.5,2,1
+993,SF00993,F10,Front desk,2025-01-01,2.0,2.0,7.4,2,2
+994,SF00994,F10,Front desk,2025-02-01,2.0,2.0,14.9,2,2
+995,SF00995,F10,Front desk,2025-03-01,2.0,2.0,0.0,2,2
+996,SF00996,F10,Front desk,2025-04-01,2.0,2.0,9.0,2,2
+997,SF00997,F10,Front desk,2025-05-01,2.0,2.0,6.9,2,2
+998,SF00998,F10,Front desk,2025-06-01,2.0,1.5,21.2,2,2
+999,SF00999,F10,Front desk,2025-07-01,2.0,2.0,0.0,2,2
+1000,SF01000,F10,Front desk,2025-08-01,2.0,1.5,22.4,2,2
+1001,SF01001,F10,Front desk,2025-09-01,2.0,1.5,26.2,2,2
+1002,SF01002,F10,Front desk,2025-10-01,2.0,2.0,6.8,2,2
+1003,SF01003,F10,Front desk,2025-11-01,2.0,1.5,30.0,2,1
+1004,SF01004,F10,Front desk,2025-12-01,2.0,1.5,24.1,2,2
+1005,SF01005,F10,Front desk,2026-01-01,2.0,2.0,3.7,2,2
+1006,SF01006,F10,Front desk,2026-02-01,2.0,2.0,11.9,2,2
+1007,SF01007,F10,Front desk,2026-03-01,2.0,2.0,4.6,2,2
+1008,SF01008,F10,Front desk,2026-04-01,2.0,1.5,19.4,2,2
+1009,SF01009,F10,Front desk,2026-05-01,2.0,2.0,10.4,2,2
+1010,SF01010,F10,Front desk,2026-06-01,2.0,2.0,11.1,2,2
+1011,SF01011,F10,Front desk,2026-07-01,2.0,2.0,1.7,2,2
+1012,SF01012,F10,Front desk,2026-08-01,2.0,1.5,23.3,2,2
+1013,SF01013,F10,Front desk,2026-09-01,2.0,2.0,11.5,2,1
+1014,SF01014,F10,Front desk,2026-10-01,2.0,1.5,28.9,2,1
+1015,SF01015,F10,Front desk,2026-11-01,2.0,1.5,21.1,2,2
+1016,SF01016,F10,Community health worker,2024-01-01,1.5,1.5,4.1,2,2
+1017,SF01017,F10,Community health worker,2024-02-01,1.5,1.5,8.6,2,2
+1018,SF01018,F10,Community health worker,2024-03-01,1.5,1.5,12.1,2,2
+1019,SF01019,F10,Community health worker,2024-04-01,1.5,1.5,13.1,2,2
+1020,SF01020,F10,Community health worker,2024-05-01,1.5,1.5,8.6,2,2
+1021,SF01021,F10,Community health worker,2024-06-01,1.5,1.5,5.9,2,2
+1022,SF01022,F10,Community health worker,2024-07-01,1.5,1.5,1.9,2,1
+1023,SF01023,F10,Community health worker,2024-08-01,1.5,1.5,8.3,2,2
+1024,SF01024,F10,Community health worker,2024-09-01,1.5,1.5,9.3,2,2
+1025,SF01025,F10,Community health worker,2024-10-01,1.5,1.5,8.0,2,2
+1026,SF01026,F10,Community health worker,2024-11-01,1.5,1.5,13.8,2,2
+1027,SF01027,F10,Community health worker,2024-12-01,1.5,1.5,11.0,2,2
+1028,SF01028,F10,Community health worker,2025-01-01,1.5,1.5,2.6,2,2
+1029,SF01029,F10,Community health worker,2025-02-01,1.5,1.5,15.5,2,2
+1030,SF01030,F10,Community health worker,2025-03-01,1.5,1.5,0.1,2,2
+1031,SF01031,F10,Community health worker,2025-04-01,1.5,1.5,6.9,2,2
+1032,SF01032,F10,Community health worker,2025-05-01,1.5,1.5,9.0,2,2
+1033,SF01033,F10,Community health worker,2025-06-01,1.5,1.5,1.9,2,2
+1034,SF01034,F10,Community health worker,2025-07-01,1.5,1.5,2.6,2,1
+1035,SF01035,F10,Community health worker,2025-08-01,1.5,1.5,8.6,2,1
+1036,SF01036,F10,Community health worker,2025-09-01,1.5,1.5,6.5,2,2
+1037,SF01037,F10,Community health worker,2025-10-01,1.5,1.5,8.0,2,1
+1038,SF01038,F10,Community health worker,2025-11-01,1.5,1.5,9.8,2,2
+1039,SF01039,F10,Community health worker,2025-12-01,1.5,1.5,4.6,2,2
+1040,SF01040,F10,Community health worker,2026-01-01,1.5,1.5,3.8,2,1
+1041,SF01041,F10,Community health worker,2026-02-01,1.5,1.5,8.0,2,1
+1042,SF01042,F10,Community health worker,2026-03-01,1.5,1.5,12.2,2,2
+1043,SF01043,F10,Community health worker,2026-04-01,1.5,1.5,8.4,2,2
+1044,SF01044,F10,Community health worker,2026-05-01,1.5,1.5,8.9,2,1
+1045,SF01045,F10,Community health worker,2026-06-01,1.5,1.5,9.2,2,1
+1046,SF01046,F10,Community health worker,2026-07-01,1.5,1.5,0.0,2,2
+1047,SF01047,F10,Community health worker,2026-08-01,1.5,1.5,2.6,2,2
+1048,SF01048,F10,Community health worker,2026-09-01,1.5,1.5,4.7,2,2
+1049,SF01049,F10,Community health worker,2026-10-01,1.5,1.0,18.8,1,1
+1050,SF01050,F10,Community health worker,2026-11-01,1.5,1.5,4.5,2,1
+1051,SF00048,F04,Registered nurse,2025-01-01,7.0,5.0,79.6,5,4
+1052,SF00295,F08,Clinician,2025-03-01,5.0,4.5,19.5,5,5

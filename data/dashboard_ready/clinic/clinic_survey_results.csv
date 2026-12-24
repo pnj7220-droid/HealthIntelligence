@@ -1,0 +1,75 @@
+Site,PeriodStart,PeriodEnd,QuestionCode,Theme,QuestionText,Answers,MeanScore,AgreePct
+All sites,2025-12-01,2026-11-30,D01,Comfort,The dental team kept me as comfortable as possible.,95,4.07,80.0
+All sites,2025-12-01,2026-11-30,D02,Cost and plan,I understood my treatment plan and any cost.,90,3.93,67.8
+All sites,2025-12-01,2026-11-30,M01,Family support,"My questions about pregnancy, feeding or my child were answered.",166,4.3,86.1
+All sites,2025-12-01,2026-11-30,M02,Family support,I was connected to other help my family needed.,164,4.12,82.3
+All sites,2025-12-01,2026-11-30,Q01,Access,I was able to get an appointment as soon as I needed one.,1247,3.79,64.7
+All sites,2025-12-01,2026-11-30,Q02,Waiting time,The time I spent waiting today was reasonable.,1244,3.71,60.1
+All sites,2025-12-01,2026-11-30,Q03,Respect,Staff treated me with respect.,1259,4.39,88.8
+All sites,2025-12-01,2026-11-30,Q04,Privacy,I felt my privacy was protected.,1259,4.33,87.7
+All sites,2025-12-01,2026-11-30,Q05,Respect,I felt welcome here as the person I am.,1248,4.38,89.2
+All sites,2025-12-01,2026-11-30,Q06,Communication,Things were explained in a way I could understand.,1258,4.22,84.5
+All sites,2025-12-01,2026-11-30,Q07,Communication,I had enough say in decisions about my care.,1243,4.31,86.5
+All sites,2025-12-01,2026-11-30,Q08,Follow through,I know what happens next and how to get my results.,1249,4.16,80.6
+All sites,2025-12-01,2026-11-30,Q09,Overall,I got the help I came for.,1245,4.25,84.8
+All sites,2025-12-01,2026-11-30,Q10,Overall,I would recommend this clinic to someone I care about.,1246,4.3,86.7
+All sites,2025-12-01,2026-11-30,S01,Comfort,I felt comfortable talking about my sexual health.,993,4.33,86.7
+All sites,2025-12-01,2026-11-30,S02,Prevention,I was told about ways to protect my health that fit my life.,997,4.2,80.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,D01,Comfort,The dental team kept me as comfortable as possible.,47,4.15,
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,D02,Cost and plan,I understood my treatment plan and any cost.,45,3.96,68.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,M01,Family support,"My questions about pregnancy, feeding or my child were answered.",83,4.28,86.7
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,M02,Family support,I was connected to other help my family needed.,83,4.17,81.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q01,Access,I was able to get an appointment as soon as I needed one.,624,3.75,63.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q02,Waiting time,The time I spent waiting today was reasonable.,620,3.87,68.1
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q03,Respect,Staff treated me with respect.,627,4.37,88.5
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q04,Privacy,I felt my privacy was protected.,630,4.31,86.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q05,Respect,I felt welcome here as the person I am.,620,4.39,90.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q06,Communication,Things were explained in a way I could understand.,627,4.21,85.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q07,Communication,I had enough say in decisions about my care.,612,4.3,85.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q08,Follow through,I know what happens next and how to get my results.,627,4.15,79.4
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q09,Overall,I got the help I came for.,619,4.23,84.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Q10,Overall,I would recommend this clinic to someone I care about.,620,4.31,86.8
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,S01,Comfort,I felt comfortable talking about my sexual health.,493,4.33,86.6
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,S02,Prevention,I was told about ways to protect my health that fit my life.,498,4.19,79.5
+Pinecrest Mobile unit,2025-12-01,2026-11-30,M01,Family support,"My questions about pregnancy, feeding or my child were answered.",,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,M02,Family support,I was connected to other help my family needed.,,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q01,Access,I was able to get an appointment as soon as I needed one.,97,3.96,72.2
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q02,Waiting time,The time I spent waiting today was reasonable.,98,3.87,66.3
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q03,Respect,Staff treated me with respect.,100,4.42,88.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q04,Privacy,I felt my privacy was protected.,98,4.42,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q05,Respect,I felt welcome here as the person I am.,98,4.45,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q06,Communication,Things were explained in a way I could understand.,98,4.29,86.7
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q07,Communication,I had enough say in decisions about my care.,98,4.42,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q08,Follow through,I know what happens next and how to get my results.,96,4.2,87.5
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q09,Overall,I got the help I came for.,95,4.29,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Q10,Overall,I would recommend this clinic to someone I care about.,98,4.29,83.7
+Pinecrest Mobile unit,2025-12-01,2026-11-30,S01,Comfort,I felt comfortable talking about my sexual health.,92,4.39,88.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,S02,Prevention,I was told about ways to protect my health that fit my life.,86,4.09,79.1
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,D01,Comfort,The dental team kept me as comfortable as possible.,48,4.0,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,D02,Cost and plan,I understood my treatment plan and any cost.,45,3.91,66.7
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,M01,Family support,"My questions about pregnancy, feeding or my child were answered.",77,4.27,84.4
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,M02,Family support,I was connected to other help my family needed.,75,4.05,82.7
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q01,Access,I was able to get an appointment as soon as I needed one.,488,3.8,64.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q02,Waiting time,The time I spent waiting today was reasonable.,489,3.46,47.9
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q03,Respect,Staff treated me with respect.,492,4.4,88.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q04,Privacy,I felt my privacy was protected.,491,4.33,88.4
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q05,Respect,I felt welcome here as the person I am.,490,4.33,86.7
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q06,Communication,Things were explained in a way I could understand.,493,4.21,83.0
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q07,Communication,I had enough say in decisions about my care.,495,4.3,87.7
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q08,Follow through,I know what happens next and how to get my results.,488,4.16,80.9
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q09,Overall,I got the help I came for.,492,4.25,84.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Q10,Overall,I would recommend this clinic to someone I care about.,491,4.27,86.4
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,S01,Comfort,I felt comfortable talking about my sexual health.,369,4.29,85.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,S02,Prevention,I was told about ways to protect my health that fit my life.,375,4.2,81.3
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q01,Access,I was able to get an appointment as soon as I needed one.,38,3.97,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q02,Waiting time,The time I spent waiting today was reasonable.,37,4.0,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q03,Respect,Staff treated me with respect.,40,4.5,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q04,Privacy,I felt my privacy was protected.,40,4.58,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q05,Respect,I felt welcome here as the person I am.,40,4.53,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q06,Communication,Things were explained in a way I could understand.,40,4.3,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q07,Communication,I had enough say in decisions about my care.,38,4.29,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q08,Follow through,I know what happens next and how to get my results.,38,4.16,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q09,Overall,I got the help I came for.,39,4.31,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Q10,Overall,I would recommend this clinic to someone I care about.,37,4.59,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,S01,Comfort,I felt comfortable talking about my sexual health.,39,4.49,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,S02,Prevention,I was told about ways to protect my health that fit my life.,38,4.39,

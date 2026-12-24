@@ -1,0 +1,2734 @@
+MMWRYear,MMWRWeek,FirstTestDate,RegionName,ConditionName,TotalTests,PositiveTests
+2021,52,2022-01-01,Eastvale,Influenza,2,0
+2021,52,2022-01-01,Eastvale,Respiratory syncytial virus,1,0
+2022,1,2022-01-03,Eastvale,COVID-19,8,2
+2022,1,2022-01-03,Eastvale,Influenza,7,2
+2022,1,2022-01-03,Eastvale,Respiratory syncytial virus,6,1
+2022,1,2022-01-04,Lakemoor,COVID-19,8,2
+2022,1,2022-01-03,Lakemoor,Influenza,15,6
+2022,1,2022-01-03,Lakemoor,Respiratory syncytial virus,8,3
+2022,1,2022-01-02,Northreach,COVID-19,11,2
+2022,1,2022-01-03,Northreach,Influenza,17,8
+2022,1,2022-01-03,Northreach,Respiratory syncytial virus,10,2
+2022,1,2022-01-03,Southmarch,COVID-19,4,0
+2022,1,2022-01-03,Southmarch,Influenza,4,3
+2022,1,2022-01-03,Southmarch,Respiratory syncytial virus,5,1
+2022,2,2022-01-09,Eastvale,COVID-19,8,1
+2022,2,2022-01-10,Eastvale,Influenza,11,4
+2022,2,2022-01-10,Eastvale,Respiratory syncytial virus,3,0
+2022,2,2022-01-10,Lakemoor,COVID-19,6,0
+2022,2,2022-01-10,Lakemoor,Influenza,9,1
+2022,2,2022-01-10,Lakemoor,Respiratory syncytial virus,3,1
+2022,2,2022-01-10,Northreach,COVID-19,9,2
+2022,2,2022-01-10,Northreach,Influenza,6,1
+2022,2,2022-01-14,Northreach,Respiratory syncytial virus,1,0
+2022,2,2022-01-11,Southmarch,COVID-19,6,1
+2022,2,2022-01-11,Southmarch,Influenza,6,1
+2022,3,2022-01-17,Eastvale,COVID-19,14,1
+2022,3,2022-01-17,Eastvale,Influenza,8,2
+2022,3,2022-01-19,Eastvale,Respiratory syncytial virus,3,1
+2022,3,2022-01-17,Lakemoor,COVID-19,14,1
+2022,3,2022-01-16,Lakemoor,Influenza,10,6
+2022,3,2022-01-19,Lakemoor,Respiratory syncytial virus,6,3
+2022,3,2022-01-17,Northreach,COVID-19,11,1
+2022,3,2022-01-18,Northreach,Influenza,6,1
+2022,3,2022-01-17,Northreach,Respiratory syncytial virus,4,2
+2022,3,2022-01-17,Southmarch,COVID-19,7,1
+2022,3,2022-01-17,Southmarch,Influenza,8,4
+2022,3,2022-01-18,Southmarch,Respiratory syncytial virus,4,2
+2022,4,2022-01-24,Eastvale,COVID-19,11,1
+2022,4,2022-01-24,Eastvale,Influenza,4,1
+2022,4,2022-01-25,Eastvale,Respiratory syncytial virus,3,1
+2022,4,2022-01-24,Lakemoor,COVID-19,7,3
+2022,4,2022-01-26,Lakemoor,Influenza,8,2
+2022,4,2022-01-25,Lakemoor,Respiratory syncytial virus,7,2
+2022,4,2022-01-24,Northreach,COVID-19,6,3
+2022,4,2022-01-24,Northreach,Influenza,5,1
+2022,4,2022-01-25,Northreach,Respiratory syncytial virus,2,0
+2022,4,2022-01-24,Southmarch,COVID-19,4,0
+2022,4,2022-01-23,Southmarch,Influenza,6,3
+2022,4,2022-01-24,Southmarch,Respiratory syncytial virus,4,1
+2022,5,2022-01-31,Eastvale,COVID-19,8,3
+2022,5,2022-02-02,Eastvale,Influenza,3,2
+2022,5,2022-02-01,Eastvale,Respiratory syncytial virus,3,1
+2022,5,2022-01-30,Lakemoor,COVID-19,11,1
+2022,5,2022-02-01,Lakemoor,Influenza,13,2
+2022,5,2022-01-31,Lakemoor,Respiratory syncytial virus,13,4
+2022,5,2022-01-31,Northreach,COVID-19,8,0
+2022,5,2022-01-31,Northreach,Influenza,10,1
+2022,5,2022-01-30,Northreach,Respiratory syncytial virus,3,0
+2022,5,2022-02-01,Southmarch,COVID-19,12,2
+2022,5,2022-01-31,Southmarch,Influenza,6,2
+2022,5,2022-02-01,Southmarch,Respiratory syncytial virus,8,1
+2022,6,2022-02-07,Eastvale,COVID-19,10,3
+2022,6,2022-02-07,Eastvale,Influenza,4,0
+2022,6,2022-02-08,Eastvale,Respiratory syncytial virus,3,1
+2022,6,2022-02-07,Lakemoor,COVID-19,7,2
+2022,6,2022-02-09,Lakemoor,Influenza,7,1
+2022,6,2022-02-07,Lakemoor,Respiratory syncytial virus,4,1
+2022,6,2022-02-07,Northreach,COVID-19,7,0
+2022,6,2022-02-07,Northreach,Influenza,6,1
+2022,6,2022-02-07,Northreach,Respiratory syncytial virus,8,2
+2022,6,2022-02-07,Southmarch,COVID-19,5,2
+2022,6,2022-02-07,Southmarch,Influenza,5,3
+2022,6,2022-02-08,Southmarch,Respiratory syncytial virus,1,0
+2022,7,2022-02-14,Eastvale,COVID-19,9,1
+2022,7,2022-02-14,Eastvale,Influenza,6,3
+2022,7,2022-02-14,Eastvale,Respiratory syncytial virus,5,1
+2022,7,2022-02-14,Lakemoor,COVID-19,9,3
+2022,7,2022-02-14,Lakemoor,Influenza,6,0
+2022,7,2022-02-14,Lakemoor,Respiratory syncytial virus,4,2
+2022,7,2022-02-14,Northreach,COVID-19,19,4
+2022,7,2022-02-14,Northreach,Influenza,10,1
+2022,7,2022-02-16,Northreach,Respiratory syncytial virus,6,3
+2022,7,2022-02-14,Southmarch,COVID-19,11,4
+2022,7,2022-02-14,Southmarch,Influenza,4,4
+2022,7,2022-02-14,Southmarch,Respiratory syncytial virus,8,3
+2022,8,2022-02-21,Eastvale,COVID-19,10,2
+2022,8,2022-02-21,Eastvale,Influenza,11,3
+2022,8,2022-02-21,Eastvale,Respiratory syncytial virus,5,0
+2022,8,2022-02-21,Lakemoor,COVID-19,7,2
+2022,8,2022-02-21,Lakemoor,Influenza,4,2
+2022,8,2022-02-21,Lakemoor,Respiratory syncytial virus,5,2
+2022,8,2022-02-21,Northreach,COVID-19,8,3
+2022,8,2022-02-21,Northreach,Influenza,10,5
+2022,8,2022-02-23,Northreach,Respiratory syncytial virus,2,0
+2022,8,2022-02-22,Southmarch,COVID-19,2,0
+2022,8,2022-02-21,Southmarch,Influenza,6,1
+2022,8,2022-02-21,Southmarch,Respiratory syncytial virus,4,1
+2022,9,2022-02-28,Eastvale,COVID-19,7,4
+2022,9,2022-02-28,Eastvale,Influenza,8,2
+2022,9,2022-02-28,Eastvale,Respiratory syncytial virus,1,0
+2022,9,2022-02-28,Lakemoor,COVID-19,9,3
+2022,9,2022-02-28,Lakemoor,Influenza,10,0
+2022,9,2022-03-01,Lakemoor,Respiratory syncytial virus,6,0
+2022,9,2022-02-28,Northreach,COVID-19,6,2
+2022,9,2022-02-28,Northreach,Influenza,7,2
+2022,9,2022-02-28,Northreach,Respiratory syncytial virus,7,0
+2022,9,2022-02-28,Southmarch,COVID-19,8,2
+2022,9,2022-02-28,Southmarch,Influenza,5,2
+2022,9,2022-02-27,Southmarch,Respiratory syncytial virus,4,0
+2022,10,2022-03-07,Eastvale,COVID-19,11,3
+2022,10,2022-03-07,Eastvale,Influenza,6,3
+2022,10,2022-03-07,Eastvale,Respiratory syncytial virus,5,1
+2022,10,2022-03-07,Lakemoor,COVID-19,12,5
+2022,10,2022-03-07,Lakemoor,Influenza,8,4
+2022,10,2022-03-07,Lakemoor,Respiratory syncytial virus,6,3
+2022,10,2022-03-07,Northreach,COVID-19,12,3
+2022,10,2022-03-07,Northreach,Influenza,4,1
+2022,10,2022-03-07,Northreach,Respiratory syncytial virus,6,1
+2022,10,2022-03-07,Southmarch,COVID-19,9,2
+2022,10,2022-03-10,Southmarch,Influenza,1,0
+2022,10,2022-03-09,Southmarch,Respiratory syncytial virus,2,0
+2022,11,2022-03-15,Eastvale,COVID-19,6,2
+2022,11,2022-03-15,Eastvale,Influenza,7,0
+2022,11,2022-03-14,Eastvale,Respiratory syncytial virus,4,1
+2022,11,2022-03-13,Lakemoor,COVID-19,7,2
+2022,11,2022-03-15,Lakemoor,Influenza,7,2
+2022,11,2022-03-14,Lakemoor,Respiratory syncytial virus,1,0
+2022,11,2022-03-15,Northreach,COVID-19,5,1
+2022,11,2022-03-14,Northreach,Influenza,12,3
+2022,11,2022-03-15,Northreach,Respiratory syncytial virus,3,1
+2022,11,2022-03-14,Southmarch,COVID-19,5,0
+2022,11,2022-03-14,Southmarch,Influenza,9,1
+2022,11,2022-03-14,Southmarch,Respiratory syncytial virus,4,1
+2022,12,2022-03-22,Eastvale,COVID-19,7,1
+2022,12,2022-03-21,Eastvale,Influenza,9,1
+2022,12,2022-03-21,Eastvale,Respiratory syncytial virus,2,0
+2022,12,2022-03-23,Lakemoor,COVID-19,3,0
+2022,12,2022-03-21,Lakemoor,Influenza,4,0
+2022,12,2022-03-23,Lakemoor,Respiratory syncytial virus,3,0
+2022,12,2022-03-21,Northreach,COVID-19,7,1
+2022,12,2022-03-21,Northreach,Influenza,9,3
+2022,12,2022-03-22,Northreach,Respiratory syncytial virus,4,0
+2022,12,2022-03-21,Southmarch,COVID-19,3,0
+2022,12,2022-03-21,Southmarch,Influenza,7,1
+2022,12,2022-03-21,Southmarch,Respiratory syncytial virus,2,0
+2022,13,2022-03-27,Eastvale,COVID-19,7,1
+2022,13,2022-03-28,Eastvale,Influenza,6,1
+2022,13,2022-03-29,Eastvale,Respiratory syncytial virus,3,0
+2022,13,2022-04-01,Lakemoor,COVID-19,2,0
+2022,13,2022-03-28,Lakemoor,Influenza,5,1
+2022,13,2022-03-29,Lakemoor,Respiratory syncytial virus,3,0
+2022,13,2022-03-28,Northreach,COVID-19,6,1
+2022,13,2022-03-28,Northreach,Influenza,5,3
+2022,13,2022-03-30,Northreach,Respiratory syncytial virus,3,0
+2022,13,2022-03-27,Southmarch,COVID-19,4,0
+2022,13,2022-03-27,Southmarch,Influenza,8,1
+2022,13,2022-03-28,Southmarch,Respiratory syncytial virus,2,0
+2022,14,2022-04-03,Eastvale,COVID-19,5,2
+2022,14,2022-04-04,Eastvale,Influenza,3,0
+2022,14,2022-04-05,Lakemoor,COVID-19,6,2
+2022,14,2022-04-03,Lakemoor,Influenza,9,5
+2022,14,2022-04-04,Northreach,COVID-19,7,0
+2022,14,2022-04-05,Northreach,Influenza,4,0
+2022,14,2022-04-06,Northreach,Respiratory syncytial virus,3,0
+2022,14,2022-04-04,Southmarch,COVID-19,4,2
+2022,14,2022-04-05,Southmarch,Influenza,2,0
+2022,14,2022-04-04,Southmarch,Respiratory syncytial virus,2,0
+2022,15,2022-04-11,Eastvale,COVID-19,6,1
+2022,15,2022-04-12,Eastvale,Influenza,4,1
+2022,15,2022-04-11,Eastvale,Respiratory syncytial virus,4,1
+2022,15,2022-04-12,Lakemoor,COVID-19,7,2
+2022,15,2022-04-11,Lakemoor,Influenza,6,0
+2022,15,2022-04-12,Lakemoor,Respiratory syncytial virus,8,0
+2022,15,2022-04-11,Northreach,COVID-19,7,0
+2022,15,2022-04-11,Northreach,Influenza,7,3
+2022,15,2022-04-11,Northreach,Respiratory syncytial virus,2,0
+2022,15,2022-04-12,Southmarch,COVID-19,3,0
+2022,15,2022-04-11,Southmarch,Influenza,8,2
+2022,15,2022-04-12,Southmarch,Respiratory syncytial virus,2,0
+2022,16,2022-04-18,Eastvale,COVID-19,3,1
+2022,16,2022-04-18,Eastvale,Influenza,6,2
+2022,16,2022-04-19,Eastvale,Respiratory syncytial virus,3,0
+2022,16,2022-04-17,Lakemoor,COVID-19,9,3
+2022,16,2022-04-17,Lakemoor,Influenza,6,1
+2022,16,2022-04-18,Lakemoor,Respiratory syncytial virus,2,0
+2022,16,2022-04-18,Northreach,COVID-19,5,1
+2022,16,2022-04-18,Northreach,Influenza,5,0
+2022,16,2022-04-19,Southmarch,COVID-19,4,0
+2022,16,2022-04-19,Southmarch,Influenza,6,0
+2022,16,2022-04-19,Southmarch,Respiratory syncytial virus,1,0
+2022,17,2022-04-24,Eastvale,COVID-19,4,0
+2022,17,2022-04-25,Eastvale,Influenza,5,0
+2022,17,2022-04-26,Eastvale,Respiratory syncytial virus,2,0
+2022,17,2022-04-25,Lakemoor,COVID-19,10,1
+2022,17,2022-04-24,Lakemoor,Influenza,3,0
+2022,17,2022-04-24,Lakemoor,Respiratory syncytial virus,3,0
+2022,17,2022-04-25,Northreach,COVID-19,6,0
+2022,17,2022-04-27,Northreach,Influenza,4,1
+2022,17,2022-04-29,Northreach,Respiratory syncytial virus,1,0
+2022,17,2022-04-25,Southmarch,COVID-19,2,0
+2022,17,2022-04-25,Southmarch,Influenza,3,0
+2022,17,2022-04-26,Southmarch,Respiratory syncytial virus,2,1
+2022,18,2022-05-02,Eastvale,COVID-19,7,0
+2022,18,2022-05-03,Eastvale,Influenza,4,0
+2022,18,2022-05-02,Eastvale,Respiratory syncytial virus,3,0
+2022,18,2022-05-03,Lakemoor,COVID-19,7,1
+2022,18,2022-05-02,Lakemoor,Influenza,4,1
+2022,18,2022-05-01,Lakemoor,Respiratory syncytial virus,3,0
+2022,18,2022-05-02,Northreach,COVID-19,5,1
+2022,18,2022-05-02,Northreach,Influenza,3,1
+2022,18,2022-05-07,Northreach,Respiratory syncytial virus,1,0
+2022,18,2022-05-04,Southmarch,COVID-19,3,0
+2022,18,2022-05-02,Southmarch,Influenza,3,0
+2022,18,2022-05-03,Southmarch,Respiratory syncytial virus,2,0
+2022,19,2022-05-10,Eastvale,COVID-19,6,0
+2022,19,2022-05-10,Eastvale,Influenza,3,1
+2022,19,2022-05-10,Eastvale,Respiratory syncytial virus,5,1
+2022,19,2022-05-09,Lakemoor,COVID-19,5,0
+2022,19,2022-05-11,Lakemoor,Influenza,1,0
+2022,19,2022-05-09,Lakemoor,Respiratory syncytial virus,1,0
+2022,19,2022-05-11,Northreach,COVID-19,3,0
+2022,19,2022-05-08,Northreach,Influenza,5,0
+2022,19,2022-05-09,Southmarch,COVID-19,7,1
+2022,19,2022-05-09,Southmarch,Influenza,6,0
+2022,19,2022-05-10,Southmarch,Respiratory syncytial virus,1,0
+2022,20,2022-05-16,Eastvale,COVID-19,6,2
+2022,20,2022-05-17,Eastvale,Influenza,2,0
+2022,20,2022-05-19,Eastvale,Respiratory syncytial virus,1,0
+2022,20,2022-05-16,Lakemoor,COVID-19,6,0
+2022,20,2022-05-18,Lakemoor,Influenza,4,1
+2022,20,2022-05-17,Lakemoor,Respiratory syncytial virus,1,1
+2022,20,2022-05-16,Northreach,COVID-19,3,1
+2022,20,2022-05-16,Northreach,Influenza,2,0
+2022,20,2022-05-17,Northreach,Respiratory syncytial virus,2,1
+2022,20,2022-05-16,Southmarch,COVID-19,2,0
+2022,20,2022-05-19,Southmarch,Influenza,2,0
+2022,20,2022-05-16,Southmarch,Respiratory syncytial virus,2,0
+2022,21,2022-05-23,Eastvale,COVID-19,3,1
+2022,21,2022-05-26,Eastvale,Influenza,2,0
+2022,21,2022-05-23,Lakemoor,COVID-19,3,1
+2022,21,2022-05-23,Lakemoor,Influenza,3,0
+2022,21,2022-05-25,Lakemoor,Respiratory syncytial virus,1,0
+2022,21,2022-05-22,Northreach,COVID-19,2,0
+2022,21,2022-05-27,Northreach,Respiratory syncytial virus,1,0
+2022,21,2022-05-23,Southmarch,COVID-19,2,0
+2022,21,2022-05-27,Southmarch,Influenza,3,1
+2022,21,2022-05-23,Southmarch,Respiratory syncytial virus,2,0
+2022,22,2022-06-02,Eastvale,COVID-19,2,0
+2022,22,2022-05-30,Eastvale,Influenza,4,0
+2022,22,2022-05-29,Eastvale,Respiratory syncytial virus,2,0
+2022,22,2022-06-03,Lakemoor,Influenza,1,0
+2022,22,2022-05-30,Lakemoor,Respiratory syncytial virus,1,0
+2022,22,2022-06-03,Northreach,COVID-19,1,1
+2022,22,2022-05-29,Northreach,Influenza,3,0
+2022,22,2022-05-30,Northreach,Respiratory syncytial virus,3,0
+2022,22,2022-05-31,Southmarch,COVID-19,2,0
+2022,22,2022-05-30,Southmarch,Influenza,2,0
+2022,22,2022-05-30,Southmarch,Respiratory syncytial virus,2,0
+2022,23,2022-06-06,Eastvale,COVID-19,4,0
+2022,23,2022-06-10,Eastvale,Respiratory syncytial virus,1,0
+2022,23,2022-06-07,Lakemoor,COVID-19,1,0
+2022,23,2022-06-07,Lakemoor,Influenza,2,0
+2022,23,2022-06-09,Northreach,COVID-19,2,0
+2022,23,2022-06-06,Northreach,Respiratory syncytial virus,3,0
+2022,23,2022-06-10,Southmarch,Influenza,1,0
+2022,24,2022-06-14,Eastvale,COVID-19,2,0
+2022,24,2022-06-17,Eastvale,Influenza,1,0
+2022,24,2022-06-16,Lakemoor,COVID-19,4,0
+2022,24,2022-06-13,Lakemoor,Influenza,2,0
+2022,24,2022-06-14,Northreach,COVID-19,5,1
+2022,24,2022-06-16,Northreach,Influenza,1,0
+2022,24,2022-06-15,Northreach,Respiratory syncytial virus,2,0
+2022,24,2022-06-14,Southmarch,COVID-19,2,0
+2022,24,2022-06-14,Southmarch,Influenza,2,0
+2022,25,2022-06-19,Eastvale,COVID-19,1,0
+2022,25,2022-06-21,Eastvale,Influenza,1,0
+2022,25,2022-06-24,Eastvale,Respiratory syncytial virus,1,0
+2022,25,2022-06-20,Lakemoor,COVID-19,2,0
+2022,25,2022-06-19,Lakemoor,Influenza,1,0
+2022,25,2022-06-20,Northreach,COVID-19,1,0
+2022,25,2022-06-23,Northreach,Influenza,2,0
+2022,25,2022-06-23,Southmarch,COVID-19,2,0
+2022,25,2022-06-23,Southmarch,Influenza,1,0
+2022,26,2022-07-01,Eastvale,COVID-19,1,1
+2022,26,2022-06-28,Eastvale,Respiratory syncytial virus,1,0
+2022,26,2022-07-01,Lakemoor,Influenza,1,0
+2022,26,2022-07-01,Lakemoor,Respiratory syncytial virus,1,0
+2022,26,2022-07-01,Northreach,COVID-19,1,0
+2022,26,2022-06-29,Northreach,Influenza,1,0
+2022,26,2022-06-28,Northreach,Respiratory syncytial virus,1,0
+2022,26,2022-06-28,Southmarch,COVID-19,1,0
+2022,26,2022-06-29,Southmarch,Influenza,1,1
+2022,26,2022-06-28,Southmarch,Respiratory syncytial virus,1,0
+2022,27,2022-07-04,Eastvale,COVID-19,1,0
+2022,27,2022-07-05,Eastvale,Influenza,1,0
+2022,27,2022-07-04,Eastvale,Respiratory syncytial virus,1,0
+2022,27,2022-07-06,Lakemoor,COVID-19,3,1
+2022,27,2022-07-04,Lakemoor,Influenza,3,0
+2022,27,2022-07-07,Lakemoor,Respiratory syncytial virus,1,0
+2022,27,2022-07-04,Northreach,COVID-19,1,0
+2022,27,2022-07-06,Northreach,Respiratory syncytial virus,1,0
+2022,27,2022-07-05,Southmarch,COVID-19,1,0
+2022,28,2022-07-12,Eastvale,COVID-19,1,0
+2022,28,2022-07-13,Eastvale,Influenza,1,0
+2022,28,2022-07-12,Lakemoor,COVID-19,1,0
+2022,28,2022-07-12,Northreach,Influenza,2,0
+2022,28,2022-07-11,Southmarch,COVID-19,2,0
+2022,29,2022-07-21,Eastvale,Influenza,2,0
+2022,29,2022-07-18,Lakemoor,Influenza,2,1
+2022,29,2022-07-20,Northreach,COVID-19,1,0
+2022,29,2022-07-18,Southmarch,COVID-19,1,0
+2022,30,2022-07-28,Eastvale,COVID-19,1,0
+2022,30,2022-07-26,Lakemoor,Influenza,1,0
+2022,30,2022-07-28,Northreach,COVID-19,1,0
+2022,30,2022-07-25,Northreach,Influenza,1,0
+2022,30,2022-07-25,Northreach,Respiratory syncytial virus,1,0
+2022,30,2022-07-29,Southmarch,COVID-19,1,0
+2022,30,2022-07-26,Southmarch,Influenza,1,0
+2022,31,2022-08-01,Eastvale,Influenza,1,0
+2022,31,2022-08-05,Lakemoor,COVID-19,1,0
+2022,31,2022-08-04,Lakemoor,Influenza,1,0
+2022,31,2022-08-02,Lakemoor,Respiratory syncytial virus,2,0
+2022,31,2022-08-01,Northreach,Influenza,1,0
+2022,31,2022-08-04,Southmarch,Influenza,2,0
+2022,31,2022-08-04,Southmarch,Respiratory syncytial virus,1,0
+2022,32,2022-08-09,Eastvale,COVID-19,3,1
+2022,32,2022-08-11,Eastvale,Respiratory syncytial virus,1,0
+2022,32,2022-08-10,Lakemoor,Influenza,1,0
+2022,32,2022-08-08,Northreach,COVID-19,2,0
+2022,32,2022-08-12,Northreach,Influenza,1,1
+2022,32,2022-08-12,Southmarch,COVID-19,1,0
+2022,33,2022-08-16,Eastvale,Respiratory syncytial virus,1,0
+2022,33,2022-08-19,Lakemoor,COVID-19,1,0
+2022,33,2022-08-15,Lakemoor,Influenza,2,0
+2022,33,2022-08-16,Northreach,Influenza,2,0
+2022,33,2022-08-18,Northreach,Respiratory syncytial virus,2,0
+2022,33,2022-08-18,Southmarch,COVID-19,1,0
+2022,34,2022-08-27,Eastvale,COVID-19,1,0
+2022,34,2022-08-24,Eastvale,Influenza,1,0
+2022,34,2022-08-23,Eastvale,Respiratory syncytial virus,1,0
+2022,34,2022-08-24,Lakemoor,Influenza,1,0
+2022,34,2022-08-23,Lakemoor,Respiratory syncytial virus,3,0
+2022,34,2022-08-22,Northreach,COVID-19,2,0
+2022,34,2022-08-22,Northreach,Respiratory syncytial virus,1,0
+2022,34,2022-08-23,Southmarch,Respiratory syncytial virus,1,0
+2022,35,2022-09-02,Eastvale,COVID-19,2,1
+2022,35,2022-08-30,Eastvale,Respiratory syncytial virus,1,0
+2022,35,2022-09-01,Lakemoor,COVID-19,3,1
+2022,35,2022-08-29,Northreach,COVID-19,2,0
+2022,35,2022-08-30,Northreach,Influenza,1,0
+2022,35,2022-08-30,Northreach,Respiratory syncytial virus,1,0
+2022,35,2022-09-02,Southmarch,COVID-19,1,0
+2022,36,2022-09-05,Eastvale,COVID-19,1,1
+2022,36,2022-09-06,Eastvale,Influenza,1,0
+2022,36,2022-09-05,Lakemoor,COVID-19,7,1
+2022,36,2022-09-05,Lakemoor,Influenza,3,0
+2022,36,2022-09-06,Northreach,COVID-19,2,0
+2022,36,2022-09-05,Northreach,Influenza,2,0
+2022,36,2022-09-06,Northreach,Respiratory syncytial virus,2,0
+2022,36,2022-09-07,Southmarch,COVID-19,1,0
+2022,37,2022-09-13,Eastvale,COVID-19,3,0
+2022,37,2022-09-12,Eastvale,Influenza,4,0
+2022,37,2022-09-12,Lakemoor,COVID-19,1,0
+2022,37,2022-09-16,Lakemoor,Influenza,1,0
+2022,37,2022-09-14,Lakemoor,Respiratory syncytial virus,2,0
+2022,37,2022-09-12,Northreach,COVID-19,4,1
+2022,37,2022-09-12,Northreach,Influenza,2,0
+2022,37,2022-09-14,Southmarch,COVID-19,2,0
+2022,37,2022-09-15,Southmarch,Influenza,2,0
+2022,37,2022-09-16,Southmarch,Respiratory syncytial virus,1,0
+2022,38,2022-09-19,Eastvale,COVID-19,4,0
+2022,38,2022-09-20,Eastvale,Influenza,4,0
+2022,38,2022-09-20,Lakemoor,COVID-19,1,1
+2022,38,2022-09-19,Lakemoor,Influenza,2,0
+2022,38,2022-09-20,Lakemoor,Respiratory syncytial virus,3,0
+2022,38,2022-09-19,Northreach,COVID-19,4,0
+2022,38,2022-09-22,Northreach,Influenza,3,0
+2022,38,2022-09-22,Northreach,Respiratory syncytial virus,1,0
+2022,38,2022-09-21,Southmarch,COVID-19,1,0
+2022,38,2022-09-19,Southmarch,Influenza,3,0
+2022,38,2022-09-19,Southmarch,Respiratory syncytial virus,1,0
+2022,39,2022-09-26,Eastvale,COVID-19,1,0
+2022,39,2022-09-26,Eastvale,Influenza,5,1
+2022,39,2022-09-28,Eastvale,Respiratory syncytial virus,1,0
+2022,39,2022-09-26,Lakemoor,COVID-19,3,0
+2022,39,2022-09-26,Lakemoor,Influenza,5,0
+2022,39,2022-10-01,Lakemoor,Respiratory syncytial virus,1,0
+2022,39,2022-09-29,Northreach,COVID-19,3,0
+2022,39,2022-09-27,Northreach,Influenza,2,0
+2022,39,2022-09-28,Northreach,Respiratory syncytial virus,2,0
+2022,39,2022-09-26,Southmarch,COVID-19,2,0
+2022,39,2022-09-28,Southmarch,Influenza,1,0
+2022,39,2022-09-29,Southmarch,Respiratory syncytial virus,1,0
+2022,40,2022-10-04,Eastvale,COVID-19,7,1
+2022,40,2022-10-04,Eastvale,Influenza,6,1
+2022,40,2022-10-04,Eastvale,Respiratory syncytial virus,2,0
+2022,40,2022-10-03,Lakemoor,COVID-19,4,0
+2022,40,2022-10-04,Lakemoor,Respiratory syncytial virus,6,0
+2022,40,2022-10-05,Northreach,COVID-19,5,1
+2022,40,2022-10-05,Northreach,Influenza,3,0
+2022,40,2022-10-06,Northreach,Respiratory syncytial virus,1,0
+2022,40,2022-10-04,Southmarch,COVID-19,2,0
+2022,40,2022-10-03,Southmarch,Influenza,1,0
+2022,40,2022-10-03,Southmarch,Respiratory syncytial virus,1,0
+2022,41,2022-10-11,Eastvale,COVID-19,0,0
+2022,41,2022-10-10,Eastvale,Influenza,3,1
+2022,41,2022-10-10,Eastvale,Respiratory syncytial virus,5,0
+2022,41,2022-10-10,Lakemoor,COVID-19,7,1
+2022,41,2022-10-11,Lakemoor,Influenza,3,0
+2022,41,2022-10-13,Lakemoor,Respiratory syncytial virus,1,0
+2022,41,2022-10-10,Northreach,COVID-19,2,0
+2022,41,2022-10-11,Northreach,Influenza,3,2
+2022,41,2022-10-11,Southmarch,Influenza,3,0
+2022,41,2022-10-11,Southmarch,Respiratory syncytial virus,2,0
+2022,42,2022-10-18,Eastvale,COVID-19,2,0
+2022,42,2022-10-17,Eastvale,Influenza,5,0
+2022,42,2022-10-17,Eastvale,Respiratory syncytial virus,4,1
+2022,42,2022-10-18,Lakemoor,COVID-19,2,1
+2022,42,2022-10-17,Lakemoor,Influenza,8,1
+2022,42,2022-10-20,Lakemoor,Respiratory syncytial virus,1,0
+2022,42,2022-10-17,Northreach,COVID-19,9,2
+2022,42,2022-10-18,Northreach,Influenza,4,0
+2022,42,2022-10-21,Northreach,Respiratory syncytial virus,1,1
+2022,42,2022-10-17,Southmarch,COVID-19,2,0
+2022,42,2022-10-19,Southmarch,Influenza,1,0
+2022,43,2022-10-24,Eastvale,COVID-19,4,1
+2022,43,2022-10-24,Eastvale,Influenza,6,0
+2022,43,2022-10-26,Eastvale,Respiratory syncytial virus,2,0
+2022,43,2022-10-24,Lakemoor,COVID-19,5,0
+2022,43,2022-10-26,Lakemoor,Influenza,7,1
+2022,43,2022-10-25,Lakemoor,Respiratory syncytial virus,2,0
+2022,43,2022-10-26,Northreach,COVID-19,2,0
+2022,43,2022-10-26,Northreach,Influenza,4,0
+2022,43,2022-10-25,Northreach,Respiratory syncytial virus,2,0
+2022,43,2022-10-25,Southmarch,COVID-19,7,0
+2022,43,2022-10-24,Southmarch,Influenza,7,1
+2022,43,2022-10-24,Southmarch,Respiratory syncytial virus,6,0
+2022,44,2022-10-31,Eastvale,COVID-19,8,1
+2022,44,2022-11-01,Eastvale,Influenza,2,1
+2022,44,2022-10-31,Lakemoor,COVID-19,8,1
+2022,44,2022-10-31,Lakemoor,Influenza,5,0
+2022,44,2022-11-02,Lakemoor,Respiratory syncytial virus,1,0
+2022,44,2022-10-31,Northreach,COVID-19,6,1
+2022,44,2022-11-01,Northreach,Influenza,3,0
+2022,44,2022-11-02,Northreach,Respiratory syncytial virus,4,1
+2022,44,2022-11-03,Southmarch,COVID-19,1,0
+2022,44,2022-10-31,Southmarch,Influenza,4,0
+2022,44,2022-10-31,Southmarch,Respiratory syncytial virus,1,1
+2022,45,2022-11-07,Eastvale,COVID-19,6,1
+2022,45,2022-11-07,Eastvale,Influenza,7,1
+2022,45,2022-11-07,Eastvale,Respiratory syncytial virus,2,0
+2022,45,2022-11-07,Lakemoor,COVID-19,9,2
+2022,45,2022-11-07,Lakemoor,Influenza,4,0
+2022,45,2022-11-07,Lakemoor,Respiratory syncytial virus,6,2
+2022,45,2022-11-07,Northreach,COVID-19,5,1
+2022,45,2022-11-08,Northreach,Influenza,5,0
+2022,45,2022-11-08,Northreach,Respiratory syncytial virus,8,2
+2022,45,2022-11-09,Southmarch,COVID-19,4,1
+2022,45,2022-11-09,Southmarch,Influenza,1,0
+2022,46,2022-11-14,Eastvale,COVID-19,4,0
+2022,46,2022-11-14,Eastvale,Influenza,5,1
+2022,46,2022-11-15,Eastvale,Respiratory syncytial virus,3,1
+2022,46,2022-11-14,Lakemoor,COVID-19,6,3
+2022,46,2022-11-13,Lakemoor,Influenza,7,0
+2022,46,2022-11-15,Lakemoor,Respiratory syncytial virus,3,0
+2022,46,2022-11-14,Northreach,COVID-19,7,1
+2022,46,2022-11-14,Northreach,Influenza,6,0
+2022,46,2022-11-14,Northreach,Respiratory syncytial virus,2,0
+2022,46,2022-11-14,Southmarch,COVID-19,5,2
+2022,46,2022-11-14,Southmarch,Influenza,5,0
+2022,46,2022-11-16,Southmarch,Respiratory syncytial virus,3,0
+2022,47,2022-11-22,Eastvale,COVID-19,5,0
+2022,47,2022-11-21,Eastvale,Influenza,5,1
+2022,47,2022-11-21,Eastvale,Respiratory syncytial virus,2,0
+2022,47,2022-11-21,Lakemoor,COVID-19,6,0
+2022,47,2022-11-21,Lakemoor,Influenza,6,1
+2022,47,2022-11-22,Lakemoor,Respiratory syncytial virus,8,1
+2022,47,2022-11-21,Northreach,COVID-19,7,2
+2022,47,2022-11-22,Northreach,Respiratory syncytial virus,3,1
+2022,47,2022-11-24,Southmarch,COVID-19,3,0
+2022,47,2022-11-20,Southmarch,Influenza,2,1
+2022,47,2022-11-22,Southmarch,Respiratory syncytial virus,2,1
+2022,48,2022-11-28,Eastvale,COVID-19,5,0
+2022,48,2022-11-27,Eastvale,Influenza,6,2
+2022,48,2022-11-28,Eastvale,Respiratory syncytial virus,6,1
+2022,48,2022-11-28,Lakemoor,COVID-19,9,3
+2022,48,2022-11-28,Lakemoor,Influenza,9,1
+2022,48,2022-11-28,Lakemoor,Respiratory syncytial virus,6,2
+2022,48,2022-11-28,Northreach,COVID-19,12,0
+2022,48,2022-11-28,Northreach,Influenza,6,1
+2022,48,2022-11-28,Northreach,Respiratory syncytial virus,8,1
+2022,48,2022-11-29,Southmarch,COVID-19,3,0
+2022,48,2022-11-28,Southmarch,Influenza,7,0
+2022,48,2022-11-28,Southmarch,Respiratory syncytial virus,2,0
+2022,49,2022-12-04,Eastvale,COVID-19,12,3
+2022,49,2022-12-04,Eastvale,Influenza,9,1
+2022,49,2022-12-04,Eastvale,Respiratory syncytial virus,3,0
+2022,49,2022-12-05,Lakemoor,COVID-19,7,1
+2022,49,2022-12-05,Lakemoor,Influenza,13,4
+2022,49,2022-12-05,Lakemoor,Respiratory syncytial virus,6,1
+2022,49,2022-12-05,Northreach,COVID-19,8,2
+2022,49,2022-12-05,Northreach,Influenza,7,0
+2022,49,2022-12-05,Northreach,Respiratory syncytial virus,5,0
+2022,49,2022-12-06,Southmarch,COVID-19,6,2
+2022,49,2022-12-05,Southmarch,Influenza,4,1
+2022,49,2022-12-05,Southmarch,Respiratory syncytial virus,4,1
+2022,50,2022-12-12,Eastvale,COVID-19,7,0
+2022,50,2022-12-12,Eastvale,Influenza,8,2
+2022,50,2022-12-13,Eastvale,Respiratory syncytial virus,3,2
+2022,50,2022-12-12,Lakemoor,COVID-19,9,1
+2022,50,2022-12-13,Lakemoor,Influenza,5,1
+2022,50,2022-12-12,Lakemoor,Respiratory syncytial virus,6,1
+2022,50,2022-12-12,Northreach,COVID-19,13,4
+2022,50,2022-12-12,Northreach,Influenza,8,2
+2022,50,2022-12-12,Northreach,Respiratory syncytial virus,4,0
+2022,50,2022-12-12,Southmarch,COVID-19,5,0
+2022,50,2022-12-12,Southmarch,Influenza,4,0
+2022,50,2022-12-12,Southmarch,Respiratory syncytial virus,4,1
+2022,51,2022-12-19,Eastvale,COVID-19,14,1
+2022,51,2022-12-19,Eastvale,Influenza,5,2
+2022,51,2022-12-20,Eastvale,Respiratory syncytial virus,4,1
+2022,51,2022-12-19,Lakemoor,COVID-19,8,3
+2022,51,2022-12-18,Lakemoor,Influenza,11,2
+2022,51,2022-12-19,Lakemoor,Respiratory syncytial virus,6,0
+2022,51,2022-12-20,Northreach,COVID-19,4,0
+2022,51,2022-12-19,Northreach,Influenza,6,3
+2022,51,2022-12-20,Northreach,Respiratory syncytial virus,3,0
+2022,51,2022-12-18,Southmarch,COVID-19,8,1
+2022,51,2022-12-20,Southmarch,Influenza,2,0
+2022,52,2022-12-26,Eastvale,COVID-19,9,0
+2022,52,2022-12-28,Eastvale,Influenza,1,0
+2022,52,2022-12-26,Eastvale,Respiratory syncytial virus,10,3
+2022,52,2022-12-26,Lakemoor,COVID-19,11,2
+2022,52,2022-12-25,Lakemoor,Influenza,13,3
+2022,52,2022-12-26,Lakemoor,Respiratory syncytial virus,6,2
+2022,52,2022-12-26,Northreach,COVID-19,8,4
+2022,52,2022-12-26,Northreach,Influenza,14,3
+2022,52,2022-12-27,Northreach,Respiratory syncytial virus,3,0
+2022,52,2022-12-28,Southmarch,COVID-19,5,0
+2022,52,2022-12-27,Southmarch,Influenza,3,0
+2022,52,2022-12-26,Southmarch,Respiratory syncytial virus,2,1
+2023,1,2023-01-01,Eastvale,COVID-19,10,2
+2023,1,2023-01-03,Eastvale,Influenza,10,0
+2023,1,2023-01-01,Eastvale,Respiratory syncytial virus,3,0
+2023,1,2023-01-02,Lakemoor,COVID-19,16,3
+2023,1,2023-01-02,Lakemoor,Influenza,6,3
+2023,1,2023-01-05,Lakemoor,Respiratory syncytial virus,3,1
+2023,1,2023-01-02,Northreach,COVID-19,19,5
+2023,1,2023-01-02,Northreach,Influenza,8,3
+2023,1,2023-01-03,Northreach,Respiratory syncytial virus,3,1
+2023,1,2023-01-01,Southmarch,COVID-19,5,1
+2023,1,2023-01-03,Southmarch,Influenza,8,4
+2023,1,2023-01-05,Southmarch,Respiratory syncytial virus,2,1
+2023,2,2023-01-09,Eastvale,COVID-19,8,5
+2023,2,2023-01-09,Eastvale,Influenza,13,2
+2023,2,2023-01-09,Eastvale,Respiratory syncytial virus,7,2
+2023,2,2023-01-09,Lakemoor,COVID-19,14,2
+2023,2,2023-01-09,Lakemoor,Influenza,15,1
+2023,2,2023-01-11,Lakemoor,Respiratory syncytial virus,5,2
+2023,2,2023-01-09,Northreach,COVID-19,6,0
+2023,2,2023-01-11,Northreach,Influenza,9,4
+2023,2,2023-01-09,Northreach,Respiratory syncytial virus,5,1
+2023,2,2023-01-09,Southmarch,COVID-19,4,1
+2023,2,2023-01-08,Southmarch,Influenza,8,1
+2023,2,2023-01-10,Southmarch,Respiratory syncytial virus,3,1
+2023,3,2023-01-17,Eastvale,COVID-19,6,1
+2023,3,2023-01-16,Eastvale,Influenza,11,3
+2023,3,2023-01-16,Eastvale,Respiratory syncytial virus,4,1
+2023,3,2023-01-15,Lakemoor,COVID-19,14,5
+2023,3,2023-01-16,Lakemoor,Influenza,12,2
+2023,3,2023-01-18,Lakemoor,Respiratory syncytial virus,3,0
+2023,3,2023-01-16,Northreach,COVID-19,6,0
+2023,3,2023-01-17,Northreach,Influenza,7,1
+2023,3,2023-01-17,Northreach,Respiratory syncytial virus,4,0
+2023,3,2023-01-15,Southmarch,COVID-19,3,2
+2023,3,2023-01-15,Southmarch,Influenza,7,2
+2023,3,2023-01-17,Southmarch,Respiratory syncytial virus,3,2
+2023,4,2023-01-23,Eastvale,COVID-19,11,1
+2023,4,2023-01-22,Eastvale,Influenza,8,2
+2023,4,2023-01-23,Eastvale,Respiratory syncytial virus,6,1
+2023,4,2023-01-23,Lakemoor,COVID-19,12,2
+2023,4,2023-01-23,Lakemoor,Influenza,9,3
+2023,4,2023-01-25,Lakemoor,Respiratory syncytial virus,1,0
+2023,4,2023-01-23,Northreach,COVID-19,15,4
+2023,4,2023-01-23,Northreach,Influenza,5,2
+2023,4,2023-01-23,Northreach,Respiratory syncytial virus,8,0
+2023,4,2023-01-25,Southmarch,COVID-19,5,3
+2023,4,2023-01-24,Southmarch,Influenza,5,0
+2023,4,2023-01-24,Southmarch,Respiratory syncytial virus,3,0
+2023,5,2023-01-30,Eastvale,COVID-19,11,2
+2023,5,2023-01-30,Eastvale,Influenza,10,2
+2023,5,2023-01-31,Eastvale,Respiratory syncytial virus,2,0
+2023,5,2023-01-30,Lakemoor,COVID-19,6,2
+2023,5,2023-01-31,Lakemoor,Influenza,9,1
+2023,5,2023-01-30,Lakemoor,Respiratory syncytial virus,7,2
+2023,5,2023-01-31,Northreach,COVID-19,5,0
+2023,5,2023-01-30,Northreach,Influenza,9,2
+2023,5,2023-01-31,Northreach,Respiratory syncytial virus,3,1
+2023,5,2023-01-31,Southmarch,COVID-19,7,3
+2023,5,2023-01-30,Southmarch,Influenza,5,0
+2023,5,2023-01-30,Southmarch,Respiratory syncytial virus,2,1
+2023,6,2023-02-06,Eastvale,COVID-19,9,3
+2023,6,2023-02-06,Eastvale,Influenza,8,1
+2023,6,2023-02-07,Eastvale,Respiratory syncytial virus,5,1
+2023,6,2023-02-06,Lakemoor,COVID-19,12,4
+2023,6,2023-02-05,Lakemoor,Influenza,11,2
+2023,6,2023-02-06,Lakemoor,Respiratory syncytial virus,4,2
+2023,6,2023-02-05,Northreach,COVID-19,7,1
+2023,6,2023-02-05,Northreach,Influenza,5,0
+2023,6,2023-02-06,Northreach,Respiratory syncytial virus,6,1
+2023,6,2023-02-06,Southmarch,COVID-19,6,1
+2023,6,2023-02-07,Southmarch,Influenza,7,1
+2023,6,2023-02-06,Southmarch,Respiratory syncytial virus,3,1
+2023,7,2023-02-13,Eastvale,COVID-19,6,3
+2023,7,2023-02-13,Eastvale,Influenza,8,5
+2023,7,2023-02-13,Eastvale,Respiratory syncytial virus,1,1
+2023,7,2023-02-12,Lakemoor,COVID-19,15,1
+2023,7,2023-02-12,Lakemoor,Influenza,5,2
+2023,7,2023-02-13,Lakemoor,Respiratory syncytial virus,7,0
+2023,7,2023-02-13,Northreach,COVID-19,14,5
+2023,7,2023-02-13,Northreach,Influenza,9,4
+2023,7,2023-02-13,Northreach,Respiratory syncytial virus,8,2
+2023,7,2023-02-13,Southmarch,COVID-19,4,2
+2023,7,2023-02-15,Southmarch,Influenza,5,3
+2023,7,2023-02-17,Southmarch,Respiratory syncytial virus,1,0
+2023,8,2023-02-20,Eastvale,COVID-19,4,2
+2023,8,2023-02-20,Eastvale,Influenza,11,2
+2023,8,2023-02-21,Eastvale,Respiratory syncytial virus,1,1
+2023,8,2023-02-20,Lakemoor,COVID-19,18,2
+2023,8,2023-02-20,Lakemoor,Influenza,10,3
+2023,8,2023-02-20,Lakemoor,Respiratory syncytial virus,8,3
+2023,8,2023-02-19,Northreach,COVID-19,8,3
+2023,8,2023-02-20,Northreach,Influenza,12,2
+2023,8,2023-02-20,Northreach,Respiratory syncytial virus,8,1
+2023,8,2023-02-20,Southmarch,COVID-19,8,0
+2023,8,2023-02-20,Southmarch,Influenza,7,1
+2023,8,2023-02-21,Southmarch,Respiratory syncytial virus,2,0
+2023,9,2023-02-27,Eastvale,COVID-19,8,1
+2023,9,2023-02-28,Eastvale,Influenza,7,2
+2023,9,2023-02-28,Eastvale,Respiratory syncytial virus,5,0
+2023,9,2023-02-26,Lakemoor,COVID-19,15,4
+2023,9,2023-02-26,Lakemoor,Influenza,9,3
+2023,9,2023-02-27,Lakemoor,Respiratory syncytial virus,4,2
+2023,9,2023-02-27,Northreach,COVID-19,7,3
+2023,9,2023-02-27,Northreach,Influenza,8,2
+2023,9,2023-02-27,Northreach,Respiratory syncytial virus,6,0
+2023,9,2023-02-27,Southmarch,COVID-19,5,2
+2023,9,2023-02-27,Southmarch,Influenza,6,0
+2023,9,2023-02-28,Southmarch,Respiratory syncytial virus,3,0
+2023,10,2023-03-06,Eastvale,COVID-19,7,1
+2023,10,2023-03-06,Eastvale,Influenza,8,2
+2023,10,2023-03-06,Eastvale,Respiratory syncytial virus,4,1
+2023,10,2023-03-06,Lakemoor,COVID-19,10,3
+2023,10,2023-03-08,Lakemoor,Influenza,4,2
+2023,10,2023-03-08,Lakemoor,Respiratory syncytial virus,3,1
+2023,10,2023-03-06,Northreach,COVID-19,8,0
+2023,10,2023-03-06,Northreach,Influenza,6,1
+2023,10,2023-03-06,Northreach,Respiratory syncytial virus,5,0
+2023,10,2023-03-06,Southmarch,COVID-19,8,0
+2023,10,2023-03-07,Southmarch,Influenza,4,0
+2023,10,2023-03-07,Southmarch,Respiratory syncytial virus,3,1
+2023,11,2023-03-13,Eastvale,COVID-19,11,2
+2023,11,2023-03-13,Eastvale,Influenza,16,2
+2023,11,2023-03-13,Eastvale,Respiratory syncytial virus,6,1
+2023,11,2023-03-14,Lakemoor,COVID-19,7,0
+2023,11,2023-03-13,Lakemoor,Influenza,9,1
+2023,11,2023-03-13,Lakemoor,Respiratory syncytial virus,7,1
+2023,11,2023-03-13,Northreach,COVID-19,7,0
+2023,11,2023-03-14,Northreach,Influenza,6,2
+2023,11,2023-03-13,Northreach,Respiratory syncytial virus,5,1
+2023,11,2023-03-14,Southmarch,COVID-19,7,1
+2023,11,2023-03-13,Southmarch,Influenza,5,2
+2023,11,2023-03-14,Southmarch,Respiratory syncytial virus,6,0
+2023,12,2023-03-20,Eastvale,COVID-19,3,1
+2023,12,2023-03-20,Eastvale,Influenza,5,2
+2023,12,2023-03-20,Eastvale,Respiratory syncytial virus,2,2
+2023,12,2023-03-20,Lakemoor,COVID-19,7,2
+2023,12,2023-03-20,Lakemoor,Influenza,8,2
+2023,12,2023-03-20,Lakemoor,Respiratory syncytial virus,7,1
+2023,12,2023-03-20,Northreach,COVID-19,6,0
+2023,12,2023-03-20,Northreach,Influenza,5,2
+2023,12,2023-03-23,Northreach,Respiratory syncytial virus,2,1
+2023,12,2023-03-22,Southmarch,COVID-19,2,0
+2023,12,2023-03-21,Southmarch,Influenza,3,1
+2023,13,2023-03-27,Eastvale,COVID-19,9,3
+2023,13,2023-03-27,Eastvale,Influenza,6,1
+2023,13,2023-03-27,Lakemoor,COVID-19,9,2
+2023,13,2023-03-27,Lakemoor,Influenza,5,1
+2023,13,2023-03-30,Lakemoor,Respiratory syncytial virus,1,1
+2023,13,2023-03-27,Northreach,COVID-19,7,1
+2023,13,2023-03-28,Northreach,Influenza,3,0
+2023,13,2023-03-28,Northreach,Respiratory syncytial virus,4,0
+2023,13,2023-03-28,Southmarch,COVID-19,6,2
+2023,13,2023-03-27,Southmarch,Influenza,2,1
+2023,13,2023-03-28,Southmarch,Respiratory syncytial virus,1,0
+2023,14,2023-04-03,Eastvale,COVID-19,6,0
+2023,14,2023-04-04,Eastvale,Influenza,4,0
+2023,14,2023-04-02,Eastvale,Respiratory syncytial virus,5,0
+2023,14,2023-04-03,Lakemoor,COVID-19,8,1
+2023,14,2023-04-03,Lakemoor,Influenza,1,1
+2023,14,2023-04-05,Lakemoor,Respiratory syncytial virus,3,0
+2023,14,2023-04-03,Northreach,COVID-19,9,1
+2023,14,2023-04-03,Northreach,Influenza,2,0
+2023,14,2023-04-07,Northreach,Respiratory syncytial virus,0,0
+2023,14,2023-04-04,Southmarch,COVID-19,5,0
+2023,14,2023-04-03,Southmarch,Influenza,4,1
+2023,14,2023-04-04,Southmarch,Respiratory syncytial virus,3,0
+2023,15,2023-04-12,Eastvale,COVID-19,4,0
+2023,15,2023-04-09,Eastvale,Influenza,5,2
+2023,15,2023-04-12,Eastvale,Respiratory syncytial virus,2,0
+2023,15,2023-04-10,Lakemoor,COVID-19,7,2
+2023,15,2023-04-11,Lakemoor,Influenza,5,1
+2023,15,2023-04-13,Lakemoor,Respiratory syncytial virus,5,1
+2023,15,2023-04-10,Northreach,COVID-19,8,1
+2023,15,2023-04-10,Northreach,Influenza,6,2
+2023,15,2023-04-10,Northreach,Respiratory syncytial virus,6,1
+2023,15,2023-04-10,Southmarch,COVID-19,8,1
+2023,15,2023-04-10,Southmarch,Influenza,6,1
+2023,15,2023-04-10,Southmarch,Respiratory syncytial virus,3,0
+2023,16,2023-04-18,Eastvale,COVID-19,7,1
+2023,16,2023-04-16,Eastvale,Influenza,6,1
+2023,16,2023-04-18,Eastvale,Respiratory syncytial virus,3,0
+2023,16,2023-04-17,Lakemoor,COVID-19,3,0
+2023,16,2023-04-17,Lakemoor,Influenza,6,4
+2023,16,2023-04-18,Lakemoor,Respiratory syncytial virus,2,1
+2023,16,2023-04-17,Northreach,COVID-19,5,1
+2023,16,2023-04-20,Northreach,Influenza,1,0
+2023,16,2023-04-16,Northreach,Respiratory syncytial virus,3,0
+2023,16,2023-04-17,Southmarch,COVID-19,8,0
+2023,16,2023-04-18,Southmarch,Influenza,6,1
+2023,16,2023-04-18,Southmarch,Respiratory syncytial virus,3,1
+2023,17,2023-04-24,Eastvale,COVID-19,8,1
+2023,17,2023-04-24,Eastvale,Influenza,3,1
+2023,17,2023-04-25,Eastvale,Respiratory syncytial virus,2,0
+2023,17,2023-04-23,Lakemoor,COVID-19,9,0
+2023,17,2023-04-24,Lakemoor,Influenza,6,0
+2023,17,2023-04-28,Lakemoor,Respiratory syncytial virus,2,0
+2023,17,2023-04-24,Northreach,COVID-19,5,0
+2023,17,2023-04-25,Northreach,Influenza,2,0
+2023,17,2023-04-24,Northreach,Respiratory syncytial virus,1,0
+2023,17,2023-04-25,Southmarch,COVID-19,3,1
+2023,17,2023-04-26,Southmarch,Influenza,4,1
+2023,17,2023-04-26,Southmarch,Respiratory syncytial virus,1,0
+2023,18,2023-05-01,Eastvale,COVID-19,5,1
+2023,18,2023-05-02,Eastvale,Influenza,4,0
+2023,18,2023-05-01,Eastvale,Respiratory syncytial virus,4,0
+2023,18,2023-04-30,Lakemoor,COVID-19,8,2
+2023,18,2023-05-01,Lakemoor,Influenza,4,0
+2023,18,2023-05-01,Lakemoor,Respiratory syncytial virus,4,0
+2023,18,2023-05-01,Northreach,COVID-19,10,0
+2023,18,2023-05-01,Northreach,Influenza,5,1
+2023,18,2023-05-03,Northreach,Respiratory syncytial virus,3,0
+2023,18,2023-05-01,Southmarch,COVID-19,1,0
+2023,18,2023-05-01,Southmarch,Respiratory syncytial virus,2,0
+2023,19,2023-05-08,Eastvale,COVID-19,6,0
+2023,19,2023-05-08,Eastvale,Influenza,6,0
+2023,19,2023-05-08,Eastvale,Respiratory syncytial virus,4,0
+2023,19,2023-05-10,Lakemoor,COVID-19,2,0
+2023,19,2023-05-08,Lakemoor,Influenza,10,2
+2023,19,2023-05-10,Lakemoor,Respiratory syncytial virus,3,0
+2023,19,2023-05-08,Northreach,COVID-19,4,2
+2023,19,2023-05-09,Northreach,Influenza,6,0
+2023,19,2023-05-09,Northreach,Respiratory syncytial virus,2,0
+2023,19,2023-05-10,Southmarch,COVID-19,1,0
+2023,19,2023-05-10,Southmarch,Respiratory syncytial virus,1,0
+2023,20,2023-05-18,Eastvale,COVID-19,1,0
+2023,20,2023-05-14,Eastvale,Influenza,4,1
+2023,20,2023-05-16,Eastvale,Respiratory syncytial virus,3,0
+2023,20,2023-05-16,Lakemoor,COVID-19,6,2
+2023,20,2023-05-18,Lakemoor,Influenza,3,1
+2023,20,2023-05-15,Northreach,COVID-19,4,0
+2023,20,2023-05-15,Northreach,Influenza,2,0
+2023,20,2023-05-15,Northreach,Respiratory syncytial virus,2,0
+2023,20,2023-05-14,Southmarch,COVID-19,1,0
+2023,20,2023-05-16,Southmarch,Influenza,3,0
+2023,21,2023-05-22,Eastvale,COVID-19,4,0
+2023,21,2023-05-23,Eastvale,Influenza,1,0
+2023,21,2023-05-23,Eastvale,Respiratory syncytial virus,2,0
+2023,21,2023-05-22,Lakemoor,COVID-19,3,0
+2023,21,2023-05-21,Lakemoor,Influenza,7,1
+2023,21,2023-05-22,Lakemoor,Respiratory syncytial virus,3,0
+2023,21,2023-05-25,Northreach,COVID-19,1,0
+2023,21,2023-05-22,Northreach,Influenza,5,1
+2023,21,2023-05-22,Northreach,Respiratory syncytial virus,4,0
+2023,21,2023-05-22,Southmarch,COVID-19,1,0
+2023,21,2023-05-23,Southmarch,Influenza,3,0
+2023,21,2023-05-22,Southmarch,Respiratory syncytial virus,1,0
+2023,22,2023-05-29,Eastvale,COVID-19,5,1
+2023,22,2023-05-31,Eastvale,Influenza,3,0
+2023,22,2023-05-30,Lakemoor,COVID-19,5,2
+2023,22,2023-06-01,Lakemoor,Influenza,3,0
+2023,22,2023-05-28,Northreach,COVID-19,3,0
+2023,22,2023-05-29,Northreach,Influenza,4,0
+2023,22,2023-06-01,Northreach,Respiratory syncytial virus,3,0
+2023,22,2023-06-02,Southmarch,COVID-19,2,0
+2023,22,2023-05-28,Southmarch,Influenza,2,0
+2023,22,2023-05-28,Southmarch,Respiratory syncytial virus,2,0
+2023,23,2023-06-08,Eastvale,COVID-19,1,0
+2023,23,2023-06-05,Eastvale,Influenza,2,0
+2023,23,2023-06-05,Lakemoor,COVID-19,4,0
+2023,23,2023-06-05,Lakemoor,Influenza,3,1
+2023,23,2023-06-07,Northreach,COVID-19,1,0
+2023,23,2023-06-05,Northreach,Influenza,3,0
+2023,23,2023-06-05,Northreach,Respiratory syncytial virus,3,1
+2023,23,2023-06-05,Southmarch,COVID-19,3,0
+2023,23,2023-06-06,Southmarch,Influenza,3,0
+2023,23,2023-06-08,Southmarch,Respiratory syncytial virus,1,0
+2023,24,2023-06-12,Eastvale,Influenza,2,0
+2023,24,2023-06-12,Lakemoor,COVID-19,1,0
+2023,24,2023-06-12,Lakemoor,Influenza,3,0
+2023,24,2023-06-16,Lakemoor,Respiratory syncytial virus,1,0
+2023,24,2023-06-12,Northreach,COVID-19,3,0
+2023,24,2023-06-15,Northreach,Influenza,1,0
+2023,24,2023-06-13,Southmarch,COVID-19,1,0
+2023,24,2023-06-17,Southmarch,Influenza,1,0
+2023,24,2023-06-17,Southmarch,Respiratory syncytial virus,1,0
+2023,25,2023-06-21,Eastvale,COVID-19,2,0
+2023,25,2023-06-18,Eastvale,Respiratory syncytial virus,2,0
+2023,25,2023-06-19,Lakemoor,COVID-19,4,1
+2023,25,2023-06-23,Lakemoor,Respiratory syncytial virus,1,0
+2023,25,2023-06-23,Northreach,COVID-19,1,0
+2023,25,2023-06-23,Northreach,Influenza,1,0
+2023,25,2023-06-21,Northreach,Respiratory syncytial virus,1,0
+2023,25,2023-06-21,Southmarch,COVID-19,2,0
+2023,25,2023-06-21,Southmarch,Influenza,1,0
+2023,26,2023-06-26,Eastvale,COVID-19,1,0
+2023,26,2023-06-28,Eastvale,Influenza,3,0
+2023,26,2023-06-27,Eastvale,Respiratory syncytial virus,3,0
+2023,26,2023-07-01,Lakemoor,Respiratory syncytial virus,1,0
+2023,26,2023-06-28,Northreach,COVID-19,1,0
+2023,26,2023-06-27,Northreach,Influenza,1,0
+2023,26,2023-06-29,Southmarch,COVID-19,1,0
+2023,26,2023-06-27,Southmarch,Influenza,1,0
+2023,26,2023-06-26,Southmarch,Respiratory syncytial virus,1,0
+2023,27,2023-07-03,Eastvale,Influenza,1,0
+2023,27,2023-07-03,Lakemoor,COVID-19,2,0
+2023,27,2023-07-04,Lakemoor,Influenza,1,0
+2023,27,2023-07-03,Lakemoor,Respiratory syncytial virus,1,0
+2023,27,2023-07-04,Northreach,COVID-19,1,0
+2023,28,2023-07-12,Eastvale,Influenza,1,0
+2023,28,2023-07-11,Eastvale,Respiratory syncytial virus,1,0
+2023,28,2023-07-10,Lakemoor,COVID-19,1,0
+2023,28,2023-07-10,Lakemoor,Influenza,2,0
+2023,28,2023-07-13,Northreach,Influenza,1,0
+2023,28,2023-07-12,Northreach,Respiratory syncytial virus,2,1
+2023,28,2023-07-10,Southmarch,COVID-19,1,0
+2023,28,2023-07-10,Southmarch,Influenza,1,0
+2023,29,2023-07-17,Eastvale,COVID-19,4,0
+2023,29,2023-07-18,Lakemoor,COVID-19,1,0
+2023,29,2023-07-19,Lakemoor,Influenza,2,0
+2023,29,2023-07-20,Lakemoor,Respiratory syncytial virus,1,0
+2023,29,2023-07-18,Northreach,COVID-19,3,0
+2023,29,2023-07-19,Northreach,Influenza,1,0
+2023,29,2023-07-19,Northreach,Respiratory syncytial virus,1,0
+2023,30,2023-07-24,Eastvale,COVID-19,3,0
+2023,30,2023-07-24,Eastvale,Influenza,1,0
+2023,30,2023-07-24,Eastvale,Respiratory syncytial virus,1,0
+2023,30,2023-07-27,Lakemoor,COVID-19,1,0
+2023,30,2023-07-28,Lakemoor,Influenza,1,0
+2023,31,2023-08-05,Eastvale,COVID-19,1,0
+2023,31,2023-08-04,Eastvale,Influenza,1,0
+2023,31,2023-08-02,Eastvale,Respiratory syncytial virus,1,0
+2023,31,2023-08-04,Lakemoor,COVID-19,1,0
+2023,31,2023-07-31,Northreach,COVID-19,1,0
+2023,31,2023-08-02,Northreach,Influenza,1,0
+2023,31,2023-08-04,Southmarch,Respiratory syncytial virus,0,0
+2023,32,2023-08-10,Eastvale,Influenza,1,0
+2023,32,2023-08-09,Eastvale,Respiratory syncytial virus,1,0
+2023,32,2023-08-08,Lakemoor,COVID-19,1,0
+2023,32,2023-08-07,Northreach,COVID-19,1,0
+2023,32,2023-08-08,Northreach,Influenza,2,0
+2023,32,2023-08-08,Northreach,Respiratory syncytial virus,1,0
+2023,32,2023-08-07,Southmarch,COVID-19,2,1
+2023,32,2023-08-08,Southmarch,Influenza,1,1
+2023,33,2023-08-15,Eastvale,COVID-19,2,1
+2023,33,2023-08-15,Eastvale,Influenza,1,0
+2023,33,2023-08-17,Eastvale,Respiratory syncytial virus,2,0
+2023,33,2023-08-17,Lakemoor,COVID-19,2,0
+2023,33,2023-08-16,Lakemoor,Influenza,1,1
+2023,33,2023-08-17,Lakemoor,Respiratory syncytial virus,1,0
+2023,33,2023-08-14,Northreach,COVID-19,3,1
+2023,33,2023-08-14,Southmarch,COVID-19,1,0
+2023,33,2023-08-14,Southmarch,Influenza,2,0
+2023,34,2023-08-25,Eastvale,COVID-19,1,0
+2023,34,2023-08-21,Eastvale,Influenza,1,0
+2023,34,2023-08-25,Eastvale,Respiratory syncytial virus,1,0
+2023,34,2023-08-22,Lakemoor,COVID-19,5,1
+2023,34,2023-08-24,Lakemoor,Influenza,2,1
+2023,34,2023-08-23,Lakemoor,Respiratory syncytial virus,1,1
+2023,34,2023-08-20,Northreach,COVID-19,4,0
+2023,34,2023-08-21,Northreach,Influenza,2,0
+2023,34,2023-08-23,Southmarch,COVID-19,1,0
+2023,34,2023-08-21,Southmarch,Influenza,2,0
+2023,35,2023-08-31,Eastvale,COVID-19,2,1
+2023,35,2023-09-02,Eastvale,Influenza,1,0
+2023,35,2023-08-29,Eastvale,Respiratory syncytial virus,3,0
+2023,35,2023-09-01,Lakemoor,COVID-19,2,0
+2023,35,2023-09-01,Northreach,COVID-19,1,0
+2023,35,2023-08-28,Southmarch,COVID-19,1,0
+2023,35,2023-08-28,Southmarch,Influenza,2,0
+2023,36,2023-09-04,Eastvale,COVID-19,2,1
+2023,36,2023-09-06,Eastvale,Influenza,1,0
+2023,36,2023-09-06,Eastvale,Respiratory syncytial virus,1,0
+2023,36,2023-09-05,Lakemoor,COVID-19,4,0
+2023,36,2023-09-03,Lakemoor,Influenza,2,0
+2023,36,2023-09-04,Lakemoor,Respiratory syncytial virus,1,0
+2023,36,2023-09-04,Northreach,COVID-19,3,0
+2023,36,2023-09-04,Northreach,Influenza,2,0
+2023,36,2023-09-07,Northreach,Respiratory syncytial virus,1,0
+2023,36,2023-09-04,Southmarch,COVID-19,3,0
+2023,36,2023-09-03,Southmarch,Influenza,4,0
+2023,36,2023-09-04,Southmarch,Respiratory syncytial virus,1,0
+2023,37,2023-09-14,Eastvale,COVID-19,1,0
+2023,37,2023-09-14,Eastvale,Influenza,1,0
+2023,37,2023-09-14,Eastvale,Respiratory syncytial virus,1,0
+2023,37,2023-09-10,Lakemoor,COVID-19,7,0
+2023,37,2023-09-11,Lakemoor,Influenza,3,0
+2023,37,2023-09-14,Lakemoor,Respiratory syncytial virus,2,1
+2023,37,2023-09-15,Northreach,COVID-19,1,0
+2023,37,2023-09-11,Northreach,Influenza,2,0
+2023,37,2023-09-11,Northreach,Respiratory syncytial virus,2,0
+2023,37,2023-09-16,Southmarch,Influenza,1,0
+2023,37,2023-09-12,Southmarch,Respiratory syncytial virus,2,0
+2023,38,2023-09-21,Eastvale,COVID-19,2,0
+2023,38,2023-09-21,Eastvale,Influenza,1,0
+2023,38,2023-09-19,Eastvale,Respiratory syncytial virus,2,1
+2023,38,2023-09-20,Lakemoor,COVID-19,3,0
+2023,38,2023-09-18,Lakemoor,Influenza,2,0
+2023,38,2023-09-20,Lakemoor,Respiratory syncytial virus,1,0
+2023,38,2023-09-20,Northreach,COVID-19,2,0
+2023,38,2023-09-18,Northreach,Influenza,1,0
+2023,38,2023-09-22,Northreach,Respiratory syncytial virus,1,0
+2023,38,2023-09-18,Southmarch,COVID-19,2,0
+2023,38,2023-09-18,Southmarch,Influenza,1,0
+2023,38,2023-09-22,Southmarch,Respiratory syncytial virus,1,0
+2023,39,2023-09-28,Eastvale,COVID-19,2,0
+2023,39,2023-09-25,Eastvale,Influenza,4,0
+2023,39,2023-09-26,Eastvale,Respiratory syncytial virus,2,0
+2023,39,2023-09-25,Lakemoor,COVID-19,5,1
+2023,39,2023-09-25,Lakemoor,Influenza,5,1
+2023,39,2023-09-27,Northreach,COVID-19,1,0
+2023,39,2023-09-25,Northreach,Influenza,2,0
+2023,39,2023-09-28,Northreach,Respiratory syncytial virus,1,0
+2023,39,2023-09-25,Southmarch,COVID-19,3,0
+2023,39,2023-09-27,Southmarch,Influenza,2,0
+2023,40,2023-10-04,Eastvale,COVID-19,2,0
+2023,40,2023-10-02,Eastvale,Influenza,2,0
+2023,40,2023-10-02,Lakemoor,COVID-19,6,1
+2023,40,2023-10-03,Lakemoor,Influenza,4,0
+2023,40,2023-10-04,Lakemoor,Respiratory syncytial virus,3,0
+2023,40,2023-10-03,Northreach,COVID-19,7,0
+2023,40,2023-10-03,Northreach,Influenza,1,0
+2023,40,2023-10-03,Northreach,Respiratory syncytial virus,3,0
+2023,40,2023-10-03,Southmarch,COVID-19,2,0
+2023,40,2023-10-06,Southmarch,Influenza,1,0
+2023,41,2023-10-09,Eastvale,COVID-19,5,1
+2023,41,2023-10-09,Eastvale,Influenza,3,0
+2023,41,2023-10-10,Eastvale,Respiratory syncytial virus,5,0
+2023,41,2023-10-10,Lakemoor,COVID-19,3,0
+2023,41,2023-10-11,Lakemoor,Influenza,1,0
+2023,41,2023-10-12,Lakemoor,Respiratory syncytial virus,1,0
+2023,41,2023-10-08,Northreach,COVID-19,8,0
+2023,41,2023-10-08,Northreach,Influenza,3,0
+2023,41,2023-10-11,Northreach,Respiratory syncytial virus,2,0
+2023,41,2023-10-10,Southmarch,COVID-19,1,0
+2023,41,2023-10-09,Southmarch,Influenza,4,1
+2023,41,2023-10-10,Southmarch,Respiratory syncytial virus,4,0
+2023,42,2023-10-16,Eastvale,COVID-19,4,1
+2023,42,2023-10-16,Eastvale,Influenza,6,1
+2023,42,2023-10-16,Eastvale,Respiratory syncytial virus,3,1
+2023,42,2023-10-16,Lakemoor,COVID-19,9,0
+2023,42,2023-10-17,Lakemoor,Influenza,6,1
+2023,42,2023-10-19,Lakemoor,Respiratory syncytial virus,2,0
+2023,42,2023-10-16,Northreach,COVID-19,5,1
+2023,42,2023-10-18,Northreach,Influenza,4,0
+2023,42,2023-10-17,Northreach,Respiratory syncytial virus,2,1
+2023,42,2023-10-20,Southmarch,COVID-19,2,0
+2023,42,2023-10-18,Southmarch,Influenza,2,0
+2023,42,2023-10-18,Southmarch,Respiratory syncytial virus,2,0
+2023,43,2023-10-23,Eastvale,COVID-19,7,0
+2023,43,2023-10-26,Eastvale,Influenza,5,1
+2023,43,2023-10-23,Eastvale,Respiratory syncytial virus,3,0
+2023,43,2023-10-24,Lakemoor,COVID-19,6,1
+2023,43,2023-10-22,Lakemoor,Influenza,6,0
+2023,43,2023-10-23,Lakemoor,Respiratory syncytial virus,5,0
+2023,43,2023-10-23,Northreach,COVID-19,5,1
+2023,43,2023-10-24,Northreach,Influenza,5,0
+2023,43,2023-10-24,Northreach,Respiratory syncytial virus,5,1
+2023,43,2023-10-23,Southmarch,COVID-19,3,1
+2023,43,2023-10-23,Southmarch,Influenza,3,1
+2023,43,2023-10-26,Southmarch,Respiratory syncytial virus,1,0
+2023,44,2023-10-30,Eastvale,COVID-19,5,0
+2023,44,2023-10-30,Eastvale,Influenza,3,0
+2023,44,2023-11-01,Eastvale,Respiratory syncytial virus,1,0
+2023,44,2023-10-30,Lakemoor,COVID-19,11,1
+2023,44,2023-10-30,Lakemoor,Influenza,6,0
+2023,44,2023-10-30,Lakemoor,Respiratory syncytial virus,2,1
+2023,44,2023-10-30,Northreach,COVID-19,5,0
+2023,44,2023-10-30,Northreach,Influenza,8,1
+2023,44,2023-11-01,Northreach,Respiratory syncytial virus,2,0
+2023,44,2023-10-31,Southmarch,COVID-19,5,1
+2023,44,2023-10-30,Southmarch,Influenza,2,0
+2023,44,2023-10-30,Southmarch,Respiratory syncytial virus,2,0
+2023,45,2023-11-06,Eastvale,COVID-19,6,0
+2023,45,2023-11-06,Eastvale,Influenza,6,0
+2023,45,2023-11-08,Eastvale,Respiratory syncytial virus,5,1
+2023,45,2023-11-06,Lakemoor,COVID-19,9,0
+2023,45,2023-11-08,Lakemoor,Influenza,4,0
+2023,45,2023-11-06,Lakemoor,Respiratory syncytial virus,4,0
+2023,45,2023-11-07,Northreach,COVID-19,4,0
+2023,45,2023-11-06,Northreach,Influenza,5,0
+2023,45,2023-11-05,Northreach,Respiratory syncytial virus,2,0
+2023,45,2023-11-07,Southmarch,COVID-19,3,1
+2023,45,2023-11-06,Southmarch,Influenza,3,0
+2023,45,2023-11-07,Southmarch,Respiratory syncytial virus,4,1
+2023,46,2023-11-14,Eastvale,COVID-19,3,0
+2023,46,2023-11-15,Eastvale,Influenza,1,0
+2023,46,2023-11-13,Eastvale,Respiratory syncytial virus,6,0
+2023,46,2023-11-13,Lakemoor,COVID-19,5,1
+2023,46,2023-11-13,Lakemoor,Influenza,13,2
+2023,46,2023-11-13,Lakemoor,Respiratory syncytial virus,7,1
+2023,46,2023-11-12,Northreach,COVID-19,9,1
+2023,46,2023-11-13,Northreach,Influenza,6,0
+2023,46,2023-11-13,Northreach,Respiratory syncytial virus,2,0
+2023,46,2023-11-13,Southmarch,COVID-19,5,0
+2023,46,2023-11-13,Southmarch,Influenza,7,1
+2023,46,2023-11-13,Southmarch,Respiratory syncytial virus,3,0
+2023,47,2023-11-20,Eastvale,COVID-19,10,1
+2023,47,2023-11-20,Eastvale,Influenza,3,0
+2023,47,2023-11-20,Eastvale,Respiratory syncytial virus,3,0
+2023,47,2023-11-20,Lakemoor,COVID-19,12,0
+2023,47,2023-11-20,Lakemoor,Influenza,8,2
+2023,47,2023-11-21,Lakemoor,Respiratory syncytial virus,4,0
+2023,47,2023-11-21,Northreach,COVID-19,5,0
+2023,47,2023-11-21,Northreach,Influenza,6,0
+2023,47,2023-11-20,Northreach,Respiratory syncytial virus,2,0
+2023,47,2023-11-20,Southmarch,COVID-19,8,0
+2023,47,2023-11-20,Southmarch,Influenza,5,0
+2023,47,2023-11-20,Southmarch,Respiratory syncytial virus,3,0
+2023,48,2023-11-27,Eastvale,COVID-19,6,0
+2023,48,2023-11-27,Eastvale,Influenza,12,4
+2023,48,2023-11-27,Eastvale,Respiratory syncytial virus,5,1
+2023,48,2023-11-29,Lakemoor,COVID-19,8,2
+2023,48,2023-11-27,Lakemoor,Influenza,11,3
+2023,48,2023-11-27,Lakemoor,Respiratory syncytial virus,7,0
+2023,48,2023-11-28,Northreach,COVID-19,11,0
+2023,48,2023-11-28,Northreach,Influenza,4,0
+2023,48,2023-11-28,Northreach,Respiratory syncytial virus,5,0
+2023,48,2023-11-27,Southmarch,COVID-19,11,1
+2023,48,2023-11-27,Southmarch,Influenza,7,0
+2023,48,2023-11-28,Southmarch,Respiratory syncytial virus,3,0
+2023,49,2023-12-04,Eastvale,COVID-19,11,0
+2023,49,2023-12-04,Eastvale,Influenza,7,1
+2023,49,2023-12-06,Eastvale,Respiratory syncytial virus,3,0
+2023,49,2023-12-06,Lakemoor,COVID-19,8,0
+2023,49,2023-12-04,Lakemoor,Influenza,12,6
+2023,49,2023-12-05,Lakemoor,Respiratory syncytial virus,4,0
+2023,49,2023-12-04,Northreach,COVID-19,8,0
+2023,49,2023-12-06,Northreach,Influenza,3,0
+2023,49,2023-12-04,Northreach,Respiratory syncytial virus,3,1
+2023,49,2023-12-05,Southmarch,COVID-19,7,0
+2023,49,2023-12-04,Southmarch,Influenza,4,1
+2023,50,2023-12-11,Eastvale,COVID-19,10,3
+2023,50,2023-12-11,Eastvale,Influenza,9,2
+2023,50,2023-12-11,Eastvale,Respiratory syncytial virus,6,2
+2023,50,2023-12-11,Lakemoor,COVID-19,13,4
+2023,50,2023-12-11,Lakemoor,Influenza,8,0
+2023,50,2023-12-11,Lakemoor,Respiratory syncytial virus,10,3
+2023,50,2023-12-11,Northreach,COVID-19,8,2
+2023,50,2023-12-11,Northreach,Influenza,11,2
+2023,50,2023-12-11,Northreach,Respiratory syncytial virus,7,1
+2023,50,2023-12-11,Southmarch,COVID-19,4,1
+2023,50,2023-12-11,Southmarch,Influenza,11,3
+2023,50,2023-12-12,Southmarch,Respiratory syncytial virus,3,0
+2023,51,2023-12-18,Eastvale,COVID-19,12,2
+2023,51,2023-12-18,Eastvale,Influenza,10,2
+2023,51,2023-12-18,Eastvale,Respiratory syncytial virus,4,0
+2023,51,2023-12-18,Lakemoor,COVID-19,14,3
+2023,51,2023-12-19,Lakemoor,Influenza,9,1
+2023,51,2023-12-19,Lakemoor,Respiratory syncytial virus,5,1
+2023,51,2023-12-18,Northreach,COVID-19,14,1
+2023,51,2023-12-18,Northreach,Influenza,5,1
+2023,51,2023-12-18,Northreach,Respiratory syncytial virus,5,0
+2023,51,2023-12-18,Southmarch,COVID-19,8,2
+2023,51,2023-12-18,Southmarch,Influenza,5,1
+2023,51,2023-12-18,Southmarch,Respiratory syncytial virus,4,1
+2023,52,2023-12-24,Eastvale,COVID-19,7,2
+2023,52,2023-12-25,Eastvale,Influenza,6,2
+2023,52,2023-12-25,Eastvale,Respiratory syncytial virus,9,2
+2023,52,2023-12-25,Lakemoor,COVID-19,16,4
+2023,52,2023-12-25,Lakemoor,Influenza,18,4
+2023,52,2023-12-25,Lakemoor,Respiratory syncytial virus,6,1
+2023,52,2023-12-25,Northreach,COVID-19,14,2
+2023,52,2023-12-25,Northreach,Influenza,8,3
+2023,52,2023-12-25,Northreach,Respiratory syncytial virus,5,2
+2023,52,2023-12-24,Southmarch,COVID-19,9,1
+2023,52,2023-12-25,Southmarch,Influenza,5,1
+2023,52,2023-12-26,Southmarch,Respiratory syncytial virus,4,2
+2024,1,2024-01-01,Eastvale,COVID-19,8,0
+2024,1,2024-01-01,Eastvale,Influenza,10,4
+2024,1,2024-01-01,Eastvale,Respiratory syncytial virus,5,2
+2024,1,2024-01-01,Lakemoor,COVID-19,7,2
+2024,1,2024-01-01,Lakemoor,Influenza,11,1
+2024,1,2024-01-01,Lakemoor,Respiratory syncytial virus,6,0
+2024,1,2024-01-01,Northreach,COVID-19,12,1
+2024,1,2024-01-01,Northreach,Influenza,13,5
+2024,1,2024-01-02,Northreach,Respiratory syncytial virus,3,2
+2024,1,2024-01-02,Southmarch,COVID-19,3,0
+2024,1,2024-01-01,Southmarch,Influenza,6,4
+2024,1,2024-01-01,Southmarch,Respiratory syncytial virus,4,1
+2024,2,2024-01-07,Eastvale,COVID-19,12,3
+2024,2,2024-01-08,Eastvale,Influenza,8,3
+2024,2,2024-01-08,Eastvale,Respiratory syncytial virus,11,1
+2024,2,2024-01-09,Lakemoor,COVID-19,16,4
+2024,2,2024-01-08,Lakemoor,Influenza,20,4
+2024,2,2024-01-08,Lakemoor,Respiratory syncytial virus,10,3
+2024,2,2024-01-08,Northreach,COVID-19,13,2
+2024,2,2024-01-08,Northreach,Influenza,15,3
+2024,2,2024-01-08,Northreach,Respiratory syncytial virus,7,1
+2024,2,2024-01-08,Southmarch,COVID-19,9,3
+2024,2,2024-01-07,Southmarch,Influenza,5,1
+2024,2,2024-01-07,Southmarch,Respiratory syncytial virus,5,2
+2024,3,2024-01-16,Eastvale,COVID-19,7,1
+2024,3,2024-01-16,Eastvale,Influenza,9,1
+2024,3,2024-01-16,Eastvale,Respiratory syncytial virus,1,0
+2024,3,2024-01-14,Lakemoor,COVID-19,12,2
+2024,3,2024-01-16,Lakemoor,Influenza,11,5
+2024,3,2024-01-17,Lakemoor,Respiratory syncytial virus,5,2
+2024,3,2024-01-15,Northreach,COVID-19,13,3
+2024,3,2024-01-15,Northreach,Influenza,8,3
+2024,3,2024-01-15,Northreach,Respiratory syncytial virus,5,0
+2024,3,2024-01-15,Southmarch,COVID-19,7,2
+2024,3,2024-01-15,Southmarch,Influenza,7,4
+2024,3,2024-01-15,Southmarch,Respiratory syncytial virus,2,0
+2024,4,2024-01-21,Eastvale,COVID-19,11,2
+2024,4,2024-01-22,Eastvale,Influenza,12,3
+2024,4,2024-01-22,Eastvale,Respiratory syncytial virus,7,1
+2024,4,2024-01-22,Lakemoor,COVID-19,12,5
+2024,4,2024-01-21,Lakemoor,Influenza,14,3
+2024,4,2024-01-22,Lakemoor,Respiratory syncytial virus,8,1
+2024,4,2024-01-22,Northreach,COVID-19,15,5
+2024,4,2024-01-22,Northreach,Influenza,12,5
+2024,4,2024-01-22,Northreach,Respiratory syncytial virus,8,2
+2024,4,2024-01-22,Southmarch,COVID-19,7,2
+2024,4,2024-01-21,Southmarch,Influenza,8,4
+2024,4,2024-01-25,Southmarch,Respiratory syncytial virus,1,1
+2024,5,2024-01-29,Eastvale,COVID-19,9,1
+2024,5,2024-01-29,Eastvale,Influenza,13,2
+2024,5,2024-02-02,Eastvale,Respiratory syncytial virus,1,0
+2024,5,2024-01-29,Lakemoor,COVID-19,16,5
+2024,5,2024-01-29,Lakemoor,Influenza,11,5
+2024,5,2024-01-29,Lakemoor,Respiratory syncytial virus,5,3
+2024,5,2024-01-29,Northreach,COVID-19,5,1
+2024,5,2024-01-29,Northreach,Influenza,8,2
+2024,5,2024-01-29,Northreach,Respiratory syncytial virus,4,0
+2024,5,2024-01-29,Southmarch,COVID-19,10,1
+2024,5,2024-01-29,Southmarch,Influenza,13,3
+2024,5,2024-01-29,Southmarch,Respiratory syncytial virus,6,1
+2024,6,2024-02-05,Eastvale,COVID-19,12,3
+2024,6,2024-02-05,Eastvale,Influenza,9,1
+2024,6,2024-02-05,Eastvale,Respiratory syncytial virus,7,2
+2024,6,2024-02-05,Lakemoor,COVID-19,8,1
+2024,6,2024-02-04,Lakemoor,Influenza,3,0
+2024,6,2024-02-04,Lakemoor,Respiratory syncytial virus,5,3
+2024,6,2024-02-04,Northreach,COVID-19,7,0
+2024,6,2024-02-05,Northreach,Influenza,6,0
+2024,6,2024-02-07,Northreach,Respiratory syncytial virus,1,0
+2024,6,2024-02-06,Southmarch,COVID-19,5,2
+2024,6,2024-02-06,Southmarch,Influenza,5,0
+2024,6,2024-02-06,Southmarch,Respiratory syncytial virus,6,2
+2024,7,2024-02-12,Eastvale,COVID-19,3,0
+2024,7,2024-02-13,Eastvale,Influenza,5,0
+2024,7,2024-02-12,Eastvale,Respiratory syncytial virus,5,1
+2024,7,2024-02-12,Lakemoor,COVID-19,10,5
+2024,7,2024-02-11,Lakemoor,Influenza,13,2
+2024,7,2024-02-12,Lakemoor,Respiratory syncytial virus,8,1
+2024,7,2024-02-12,Northreach,COVID-19,9,2
+2024,7,2024-02-12,Northreach,Influenza,9,4
+2024,7,2024-02-16,Northreach,Respiratory syncytial virus,1,0
+2024,7,2024-02-12,Southmarch,COVID-19,8,4
+2024,7,2024-02-12,Southmarch,Influenza,6,2
+2024,7,2024-02-12,Southmarch,Respiratory syncytial virus,4,1
+2024,8,2024-02-18,Eastvale,COVID-19,14,3
+2024,8,2024-02-19,Eastvale,Influenza,10,2
+2024,8,2024-02-19,Eastvale,Respiratory syncytial virus,7,3
+2024,8,2024-02-20,Lakemoor,COVID-19,14,2
+2024,8,2024-02-18,Lakemoor,Influenza,9,4
+2024,8,2024-02-19,Lakemoor,Respiratory syncytial virus,12,2
+2024,8,2024-02-18,Northreach,COVID-19,12,5
+2024,8,2024-02-19,Northreach,Influenza,10,2
+2024,8,2024-02-18,Northreach,Respiratory syncytial virus,9,2
+2024,8,2024-02-20,Southmarch,COVID-19,6,1
+2024,8,2024-02-19,Southmarch,Influenza,7,1
+2024,9,2024-02-26,Eastvale,COVID-19,14,4
+2024,9,2024-02-26,Eastvale,Influenza,12,3
+2024,9,2024-02-26,Eastvale,Respiratory syncytial virus,9,2
+2024,9,2024-02-27,Lakemoor,COVID-19,12,3
+2024,9,2024-02-26,Lakemoor,Influenza,12,3
+2024,9,2024-02-26,Lakemoor,Respiratory syncytial virus,3,2
+2024,9,2024-02-26,Northreach,COVID-19,8,1
+2024,9,2024-02-26,Northreach,Influenza,8,2
+2024,9,2024-02-26,Northreach,Respiratory syncytial virus,4,0
+2024,9,2024-02-26,Southmarch,COVID-19,6,1
+2024,9,2024-02-26,Southmarch,Influenza,10,2
+2024,9,2024-02-26,Southmarch,Respiratory syncytial virus,4,1
+2024,10,2024-03-04,Eastvale,COVID-19,15,3
+2024,10,2024-03-03,Eastvale,Influenza,10,6
+2024,10,2024-03-03,Eastvale,Respiratory syncytial virus,9,1
+2024,10,2024-03-03,Lakemoor,COVID-19,23,5
+2024,10,2024-03-03,Lakemoor,Influenza,17,4
+2024,10,2024-03-04,Lakemoor,Respiratory syncytial virus,6,3
+2024,10,2024-03-04,Northreach,COVID-19,10,0
+2024,10,2024-03-03,Northreach,Influenza,13,2
+2024,10,2024-03-04,Northreach,Respiratory syncytial virus,11,0
+2024,10,2024-03-03,Southmarch,COVID-19,5,0
+2024,10,2024-03-04,Southmarch,Influenza,4,2
+2024,10,2024-03-05,Southmarch,Respiratory syncytial virus,5,0
+2024,11,2024-03-11,Eastvale,COVID-19,6,0
+2024,11,2024-03-11,Eastvale,Influenza,7,1
+2024,11,2024-03-11,Eastvale,Respiratory syncytial virus,6,1
+2024,11,2024-03-11,Lakemoor,COVID-19,8,0
+2024,11,2024-03-11,Lakemoor,Influenza,5,0
+2024,11,2024-03-11,Lakemoor,Respiratory syncytial virus,4,0
+2024,11,2024-03-11,Northreach,COVID-19,12,2
+2024,11,2024-03-11,Northreach,Influenza,11,3
+2024,11,2024-03-11,Northreach,Respiratory syncytial virus,7,1
+2024,11,2024-03-11,Southmarch,COVID-19,7,3
+2024,11,2024-03-11,Southmarch,Influenza,4,0
+2024,11,2024-03-10,Southmarch,Respiratory syncytial virus,2,2
+2024,12,2024-03-19,Eastvale,COVID-19,8,1
+2024,12,2024-03-18,Eastvale,Influenza,13,4
+2024,12,2024-03-18,Eastvale,Respiratory syncytial virus,7,0
+2024,12,2024-03-18,Lakemoor,COVID-19,13,1
+2024,12,2024-03-17,Lakemoor,Influenza,7,2
+2024,12,2024-03-18,Lakemoor,Respiratory syncytial virus,3,0
+2024,12,2024-03-19,Northreach,COVID-19,9,2
+2024,12,2024-03-18,Northreach,Influenza,6,3
+2024,12,2024-03-19,Northreach,Respiratory syncytial virus,8,0
+2024,12,2024-03-18,Southmarch,COVID-19,8,1
+2024,12,2024-03-18,Southmarch,Influenza,7,1
+2024,13,2024-03-25,Eastvale,COVID-19,5,0
+2024,13,2024-03-24,Eastvale,Influenza,10,2
+2024,13,2024-03-26,Eastvale,Respiratory syncytial virus,7,1
+2024,13,2024-03-26,Lakemoor,COVID-19,9,1
+2024,13,2024-03-26,Lakemoor,Influenza,9,0
+2024,13,2024-03-26,Lakemoor,Respiratory syncytial virus,3,0
+2024,13,2024-03-25,Northreach,COVID-19,6,1
+2024,13,2024-03-25,Northreach,Influenza,8,3
+2024,13,2024-03-25,Northreach,Respiratory syncytial virus,6,0
+2024,13,2024-03-24,Southmarch,COVID-19,4,0
+2024,13,2024-03-27,Southmarch,Influenza,2,2
+2024,13,2024-03-25,Southmarch,Respiratory syncytial virus,3,0
+2024,14,2024-04-01,Eastvale,COVID-19,5,1
+2024,14,2024-04-01,Eastvale,Influenza,5,2
+2024,14,2024-04-01,Eastvale,Respiratory syncytial virus,4,0
+2024,14,2024-03-31,Lakemoor,COVID-19,8,2
+2024,14,2024-03-31,Lakemoor,Influenza,7,2
+2024,14,2024-04-01,Lakemoor,Respiratory syncytial virus,3,0
+2024,14,2024-03-31,Northreach,COVID-19,5,0
+2024,14,2024-04-01,Northreach,Influenza,6,1
+2024,14,2024-04-01,Northreach,Respiratory syncytial virus,5,0
+2024,14,2024-04-01,Southmarch,COVID-19,3,0
+2024,14,2024-04-01,Southmarch,Influenza,6,1
+2024,14,2024-04-02,Southmarch,Respiratory syncytial virus,4,0
+2024,15,2024-04-09,Eastvale,COVID-19,7,2
+2024,15,2024-04-08,Eastvale,Influenza,6,0
+2024,15,2024-04-08,Lakemoor,COVID-19,5,2
+2024,15,2024-04-11,Lakemoor,Influenza,3,1
+2024,15,2024-04-08,Lakemoor,Respiratory syncytial virus,8,0
+2024,15,2024-04-08,Northreach,COVID-19,6,1
+2024,15,2024-04-08,Northreach,Influenza,3,0
+2024,15,2024-04-09,Northreach,Respiratory syncytial virus,3,1
+2024,15,2024-04-08,Southmarch,COVID-19,3,1
+2024,15,2024-04-08,Southmarch,Influenza,7,1
+2024,15,2024-04-08,Southmarch,Respiratory syncytial virus,1,1
+2024,16,2024-04-18,Eastvale,COVID-19,2,1
+2024,16,2024-04-15,Eastvale,Influenza,6,1
+2024,16,2024-04-19,Eastvale,Respiratory syncytial virus,1,0
+2024,16,2024-04-15,Lakemoor,COVID-19,7,1
+2024,16,2024-04-15,Lakemoor,Influenza,4,0
+2024,16,2024-04-17,Lakemoor,Respiratory syncytial virus,3,0
+2024,16,2024-04-15,Northreach,COVID-19,10,0
+2024,16,2024-04-15,Northreach,Influenza,5,1
+2024,16,2024-04-15,Northreach,Respiratory syncytial virus,1,0
+2024,16,2024-04-15,Southmarch,COVID-19,5,0
+2024,16,2024-04-15,Southmarch,Influenza,5,1
+2024,16,2024-04-16,Southmarch,Respiratory syncytial virus,2,0
+2024,17,2024-04-22,Eastvale,COVID-19,8,1
+2024,17,2024-04-23,Eastvale,Influenza,7,2
+2024,17,2024-04-27,Eastvale,Respiratory syncytial virus,1,0
+2024,17,2024-04-23,Lakemoor,COVID-19,6,0
+2024,17,2024-04-23,Lakemoor,Influenza,3,0
+2024,17,2024-04-23,Lakemoor,Respiratory syncytial virus,2,0
+2024,17,2024-04-22,Northreach,COVID-19,4,3
+2024,17,2024-04-22,Northreach,Influenza,2,1
+2024,17,2024-04-23,Northreach,Respiratory syncytial virus,1,0
+2024,17,2024-04-22,Southmarch,COVID-19,3,0
+2024,17,2024-04-22,Southmarch,Influenza,1,0
+2024,17,2024-04-22,Southmarch,Respiratory syncytial virus,3,0
+2024,18,2024-04-29,Eastvale,COVID-19,7,1
+2024,18,2024-05-01,Eastvale,Influenza,1,0
+2024,18,2024-04-28,Eastvale,Respiratory syncytial virus,4,0
+2024,18,2024-04-29,Lakemoor,COVID-19,9,0
+2024,18,2024-04-30,Lakemoor,Influenza,3,0
+2024,18,2024-04-29,Lakemoor,Respiratory syncytial virus,5,0
+2024,18,2024-04-29,Northreach,COVID-19,5,0
+2024,18,2024-04-30,Northreach,Influenza,6,0
+2024,18,2024-05-01,Northreach,Respiratory syncytial virus,1,0
+2024,18,2024-04-30,Southmarch,COVID-19,3,0
+2024,18,2024-05-02,Southmarch,Influenza,1,0
+2024,19,2024-05-07,Eastvale,COVID-19,5,2
+2024,19,2024-05-07,Eastvale,Influenza,3,0
+2024,19,2024-05-08,Eastvale,Respiratory syncytial virus,5,0
+2024,19,2024-05-06,Lakemoor,COVID-19,5,0
+2024,19,2024-05-06,Lakemoor,Influenza,4,1
+2024,19,2024-05-07,Lakemoor,Respiratory syncytial virus,3,0
+2024,19,2024-05-06,Northreach,COVID-19,5,0
+2024,19,2024-05-06,Northreach,Influenza,9,0
+2024,19,2024-05-06,Southmarch,COVID-19,4,1
+2024,19,2024-05-07,Southmarch,Influenza,3,0
+2024,19,2024-05-07,Southmarch,Respiratory syncytial virus,1,0
+2024,20,2024-05-14,Eastvale,COVID-19,3,0
+2024,20,2024-05-14,Eastvale,Influenza,7,0
+2024,20,2024-05-12,Eastvale,Respiratory syncytial virus,3,0
+2024,20,2024-05-15,Lakemoor,COVID-19,7,0
+2024,20,2024-05-15,Lakemoor,Influenza,4,1
+2024,20,2024-05-16,Lakemoor,Respiratory syncytial virus,3,1
+2024,20,2024-05-14,Northreach,COVID-19,6,1
+2024,20,2024-05-14,Northreach,Influenza,8,3
+2024,20,2024-05-13,Northreach,Respiratory syncytial virus,3,0
+2024,20,2024-05-13,Southmarch,COVID-19,6,1
+2024,20,2024-05-13,Southmarch,Influenza,2,0
+2024,20,2024-05-15,Southmarch,Respiratory syncytial virus,1,0
+2024,21,2024-05-20,Eastvale,COVID-19,1,1
+2024,21,2024-05-20,Eastvale,Influenza,5,2
+2024,21,2024-05-21,Eastvale,Respiratory syncytial virus,2,0
+2024,21,2024-05-21,Lakemoor,COVID-19,1,0
+2024,21,2024-05-22,Lakemoor,Influenza,2,0
+2024,21,2024-05-20,Northreach,COVID-19,2,0
+2024,21,2024-05-20,Northreach,Influenza,1,0
+2024,21,2024-05-22,Southmarch,COVID-19,6,1
+2024,21,2024-05-24,Southmarch,Influenza,1,0
+2024,21,2024-05-20,Southmarch,Respiratory syncytial virus,2,0
+2024,22,2024-05-27,Eastvale,COVID-19,6,1
+2024,22,2024-05-31,Eastvale,Influenza,1,0
+2024,22,2024-05-28,Eastvale,Respiratory syncytial virus,1,1
+2024,22,2024-05-27,Lakemoor,COVID-19,4,0
+2024,22,2024-05-31,Lakemoor,Influenza,1,0
+2024,22,2024-05-29,Lakemoor,Respiratory syncytial virus,1,0
+2024,22,2024-06-01,Northreach,COVID-19,1,0
+2024,22,2024-05-28,Northreach,Influenza,2,0
+2024,22,2024-05-30,Northreach,Respiratory syncytial virus,1,0
+2024,22,2024-05-29,Southmarch,COVID-19,2,0
+2024,22,2024-05-27,Southmarch,Influenza,4,0
+2024,23,2024-06-04,Eastvale,COVID-19,3,0
+2024,23,2024-06-04,Eastvale,Influenza,1,0
+2024,23,2024-06-05,Eastvale,Respiratory syncytial virus,2,0
+2024,23,2024-06-03,Lakemoor,COVID-19,7,2
+2024,23,2024-06-04,Lakemoor,Influenza,1,0
+2024,23,2024-06-04,Lakemoor,Respiratory syncytial virus,5,0
+2024,23,2024-06-03,Northreach,COVID-19,2,0
+2024,23,2024-06-03,Northreach,Influenza,3,0
+2024,23,2024-06-07,Southmarch,COVID-19,1,0
+2024,23,2024-06-07,Southmarch,Influenza,3,0
+2024,23,2024-06-07,Southmarch,Respiratory syncytial virus,1,0
+2024,24,2024-06-09,Eastvale,COVID-19,4,0
+2024,24,2024-06-10,Eastvale,Influenza,4,0
+2024,24,2024-06-10,Eastvale,Respiratory syncytial virus,2,1
+2024,24,2024-06-10,Lakemoor,COVID-19,3,0
+2024,24,2024-06-10,Lakemoor,Influenza,3,0
+2024,24,2024-06-13,Lakemoor,Respiratory syncytial virus,1,1
+2024,24,2024-06-11,Northreach,COVID-19,1,0
+2024,24,2024-06-10,Northreach,Influenza,1,0
+2024,24,2024-06-10,Southmarch,COVID-19,2,0
+2024,24,2024-06-14,Southmarch,Influenza,1,0
+2024,24,2024-06-15,Southmarch,Respiratory syncytial virus,1,0
+2024,25,2024-06-18,Eastvale,COVID-19,2,0
+2024,25,2024-06-18,Eastvale,Influenza,1,0
+2024,25,2024-06-17,Lakemoor,COVID-19,1,0
+2024,25,2024-06-17,Lakemoor,Influenza,4,0
+2024,25,2024-06-17,Northreach,COVID-19,2,0
+2024,25,2024-06-18,Northreach,Influenza,2,0
+2024,25,2024-06-18,Northreach,Respiratory syncytial virus,2,0
+2024,25,2024-06-20,Southmarch,Respiratory syncytial virus,0,0
+2024,26,2024-06-27,Eastvale,COVID-19,1,0
+2024,26,2024-06-28,Eastvale,Influenza,1,0
+2024,26,2024-06-24,Eastvale,Respiratory syncytial virus,1,0
+2024,26,2024-06-24,Lakemoor,Influenza,2,0
+2024,26,2024-06-28,Northreach,Influenza,1,0
+2024,26,2024-06-25,Northreach,Respiratory syncytial virus,3,0
+2024,26,2024-06-25,Southmarch,COVID-19,1,0
+2024,26,2024-06-25,Southmarch,Influenza,1,0
+2024,27,2024-07-02,Eastvale,COVID-19,2,0
+2024,27,2024-07-01,Eastvale,Influenza,3,0
+2024,27,2024-07-01,Eastvale,Respiratory syncytial virus,1,0
+2024,27,2024-07-01,Northreach,COVID-19,1,0
+2024,27,2024-07-02,Northreach,Respiratory syncytial virus,1,0
+2024,27,2024-07-03,Southmarch,COVID-19,1,0
+2024,27,2024-07-02,Southmarch,Influenza,1,0
+2024,28,2024-07-11,Eastvale,COVID-19,1,0
+2024,28,2024-07-08,Eastvale,Influenza,1,0
+2024,28,2024-07-10,Eastvale,Respiratory syncytial virus,1,0
+2024,28,2024-07-11,Lakemoor,COVID-19,1,0
+2024,28,2024-07-09,Lakemoor,Influenza,2,0
+2024,28,2024-07-11,Lakemoor,Respiratory syncytial virus,1,0
+2024,28,2024-07-11,Northreach,COVID-19,1,0
+2024,29,2024-07-17,Eastvale,COVID-19,2,0
+2024,29,2024-07-16,Lakemoor,COVID-19,1,0
+2024,29,2024-07-19,Lakemoor,Influenza,1,0
+2024,29,2024-07-15,Northreach,COVID-19,2,0
+2024,29,2024-07-17,Southmarch,COVID-19,2,0
+2024,29,2024-07-18,Southmarch,Influenza,1,0
+2024,30,2024-07-26,Eastvale,COVID-19,1,0
+2024,30,2024-07-26,Eastvale,Respiratory syncytial virus,1,0
+2024,30,2024-07-24,Lakemoor,Influenza,2,0
+2024,30,2024-07-23,Northreach,COVID-19,3,0
+2024,30,2024-07-23,Northreach,Influenza,2,0
+2024,30,2024-07-23,Southmarch,COVID-19,2,0
+2024,31,2024-07-29,Lakemoor,COVID-19,1,0
+2024,31,2024-07-29,Lakemoor,Influenza,1,0
+2024,31,2024-07-31,Lakemoor,Respiratory syncytial virus,1,0
+2024,31,2024-08-02,Northreach,Influenza,1,0
+2024,31,2024-08-02,Northreach,Respiratory syncytial virus,1,0
+2024,31,2024-08-02,Southmarch,Influenza,1,1
+2024,32,2024-08-06,Eastvale,COVID-19,1,0
+2024,32,2024-08-05,Eastvale,Influenza,4,0
+2024,32,2024-08-09,Eastvale,Respiratory syncytial virus,1,0
+2024,32,2024-08-06,Lakemoor,Influenza,3,0
+2024,32,2024-08-09,Northreach,Influenza,1,0
+2024,32,2024-08-09,Southmarch,COVID-19,1,0
+2024,33,2024-08-14,Eastvale,COVID-19,1,0
+2024,33,2024-08-14,Eastvale,Influenza,2,0
+2024,33,2024-08-13,Eastvale,Respiratory syncytial virus,3,0
+2024,33,2024-08-13,Lakemoor,COVID-19,1,0
+2024,33,2024-08-12,Lakemoor,Respiratory syncytial virus,1,0
+2024,33,2024-08-15,Northreach,COVID-19,1,0
+2024,33,2024-08-13,Northreach,Influenza,1,0
+2024,33,2024-08-12,Southmarch,Influenza,2,0
+2024,33,2024-08-12,Southmarch,Respiratory syncytial virus,2,0
+2024,34,2024-08-22,Eastvale,COVID-19,2,0
+2024,34,2024-08-18,Eastvale,Influenza,3,0
+2024,34,2024-08-21,Lakemoor,COVID-19,1,0
+2024,34,2024-08-19,Lakemoor,Influenza,3,0
+2024,34,2024-08-21,Lakemoor,Respiratory syncytial virus,2,0
+2024,34,2024-08-20,Northreach,COVID-19,1,0
+2024,34,2024-08-21,Southmarch,COVID-19,2,0
+2024,34,2024-08-19,Southmarch,Respiratory syncytial virus,1,0
+2024,35,2024-08-29,Eastvale,COVID-19,1,0
+2024,35,2024-08-29,Eastvale,Influenza,1,0
+2024,35,2024-08-30,Lakemoor,COVID-19,1,0
+2024,35,2024-08-29,Lakemoor,Influenza,2,0
+2024,35,2024-08-29,Northreach,COVID-19,1,0
+2024,35,2024-08-26,Northreach,Influenza,2,0
+2024,35,2024-08-26,Northreach,Respiratory syncytial virus,3,0
+2024,35,2024-08-26,Southmarch,COVID-19,1,0
+2024,35,2024-08-26,Southmarch,Influenza,2,0
+2024,36,2024-09-02,Eastvale,COVID-19,4,0
+2024,36,2024-09-03,Eastvale,Influenza,3,0
+2024,36,2024-09-04,Eastvale,Respiratory syncytial virus,2,0
+2024,36,2024-09-04,Lakemoor,COVID-19,2,0
+2024,36,2024-09-06,Lakemoor,Influenza,1,0
+2024,36,2024-09-06,Lakemoor,Respiratory syncytial virus,1,0
+2024,36,2024-09-06,Northreach,COVID-19,1,0
+2024,36,2024-09-03,Northreach,Influenza,1,0
+2024,36,2024-09-04,Northreach,Respiratory syncytial virus,2,0
+2024,36,2024-09-03,Southmarch,COVID-19,1,0
+2024,37,2024-09-11,Eastvale,COVID-19,1,0
+2024,37,2024-09-11,Eastvale,Influenza,2,1
+2024,37,2024-09-10,Eastvale,Respiratory syncytial virus,1,0
+2024,37,2024-09-10,Lakemoor,COVID-19,4,1
+2024,37,2024-09-12,Lakemoor,Influenza,1,0
+2024,37,2024-09-09,Lakemoor,Respiratory syncytial virus,2,0
+2024,37,2024-09-10,Northreach,COVID-19,3,0
+2024,37,2024-09-10,Northreach,Influenza,6,0
+2024,37,2024-09-10,Northreach,Respiratory syncytial virus,2,0
+2024,37,2024-09-09,Southmarch,COVID-19,2,0
+2024,37,2024-09-09,Southmarch,Influenza,4,1
+2024,37,2024-09-13,Southmarch,Respiratory syncytial virus,1,0
+2024,38,2024-09-16,Eastvale,COVID-19,3,1
+2024,38,2024-09-18,Eastvale,Influenza,3,1
+2024,38,2024-09-16,Eastvale,Respiratory syncytial virus,3,0
+2024,38,2024-09-17,Lakemoor,COVID-19,5,2
+2024,38,2024-09-16,Lakemoor,Influenza,5,0
+2024,38,2024-09-16,Lakemoor,Respiratory syncytial virus,6,0
+2024,38,2024-09-17,Northreach,COVID-19,1,0
+2024,38,2024-09-18,Northreach,Influenza,1,0
+2024,38,2024-09-16,Northreach,Respiratory syncytial virus,2,0
+2024,38,2024-09-16,Southmarch,COVID-19,4,0
+2024,38,2024-09-19,Southmarch,Respiratory syncytial virus,1,0
+2024,39,2024-09-23,Eastvale,COVID-19,3,0
+2024,39,2024-09-23,Eastvale,Influenza,2,1
+2024,39,2024-09-27,Eastvale,Respiratory syncytial virus,1,0
+2024,39,2024-09-24,Lakemoor,COVID-19,3,1
+2024,39,2024-09-24,Lakemoor,Influenza,2,0
+2024,39,2024-09-24,Lakemoor,Respiratory syncytial virus,4,0
+2024,39,2024-09-25,Northreach,COVID-19,2,1
+2024,39,2024-09-25,Northreach,Influenza,4,0
+2024,39,2024-09-24,Northreach,Respiratory syncytial virus,1,0
+2024,39,2024-09-23,Southmarch,COVID-19,3,0
+2024,39,2024-09-24,Southmarch,Influenza,7,0
+2024,39,2024-09-24,Southmarch,Respiratory syncytial virus,2,0
+2024,40,2024-10-01,Eastvale,COVID-19,2,0
+2024,40,2024-09-30,Eastvale,Influenza,3,0
+2024,40,2024-09-30,Lakemoor,COVID-19,7,1
+2024,40,2024-09-30,Lakemoor,Influenza,3,1
+2024,40,2024-09-29,Lakemoor,Respiratory syncytial virus,4,1
+2024,40,2024-10-02,Northreach,COVID-19,2,0
+2024,40,2024-09-29,Northreach,Influenza,5,0
+2024,40,2024-10-01,Northreach,Respiratory syncytial virus,3,1
+2024,40,2024-10-01,Southmarch,COVID-19,3,0
+2024,40,2024-10-05,Southmarch,Influenza,1,0
+2024,41,2024-10-08,Eastvale,COVID-19,1,0
+2024,41,2024-10-11,Eastvale,Influenza,1,0
+2024,41,2024-10-08,Eastvale,Respiratory syncytial virus,2,0
+2024,41,2024-10-07,Lakemoor,COVID-19,6,1
+2024,41,2024-10-09,Lakemoor,Influenza,2,0
+2024,41,2024-10-11,Lakemoor,Respiratory syncytial virus,1,0
+2024,41,2024-10-07,Northreach,COVID-19,7,0
+2024,41,2024-10-07,Northreach,Influenza,7,1
+2024,41,2024-10-07,Northreach,Respiratory syncytial virus,3,0
+2024,41,2024-10-09,Southmarch,Influenza,3,0
+2024,42,2024-10-14,Eastvale,COVID-19,6,1
+2024,42,2024-10-14,Eastvale,Influenza,6,1
+2024,42,2024-10-14,Eastvale,Respiratory syncytial virus,4,0
+2024,42,2024-10-14,Lakemoor,COVID-19,6,0
+2024,42,2024-10-15,Lakemoor,Influenza,3,0
+2024,42,2024-10-14,Lakemoor,Respiratory syncytial virus,2,0
+2024,42,2024-10-16,Northreach,COVID-19,3,1
+2024,42,2024-10-14,Northreach,Influenza,4,0
+2024,42,2024-10-18,Northreach,Respiratory syncytial virus,1,0
+2024,42,2024-10-14,Southmarch,COVID-19,2,1
+2024,42,2024-10-16,Southmarch,Influenza,3,1
+2024,43,2024-10-24,Eastvale,COVID-19,0,0
+2024,43,2024-10-22,Eastvale,Influenza,4,0
+2024,43,2024-10-21,Eastvale,Respiratory syncytial virus,7,0
+2024,43,2024-10-21,Lakemoor,COVID-19,5,0
+2024,43,2024-10-21,Lakemoor,Influenza,8,0
+2024,43,2024-10-22,Lakemoor,Respiratory syncytial virus,3,1
+2024,43,2024-10-21,Northreach,COVID-19,5,1
+2024,43,2024-10-21,Northreach,Influenza,2,0
+2024,43,2024-10-22,Southmarch,COVID-19,2,0
+2024,43,2024-10-22,Southmarch,Influenza,4,1
+2024,43,2024-10-21,Southmarch,Respiratory syncytial virus,3,0
+2024,44,2024-10-28,Eastvale,COVID-19,5,0
+2024,44,2024-10-28,Eastvale,Influenza,2,0
+2024,44,2024-10-27,Eastvale,Respiratory syncytial virus,2,1
+2024,44,2024-10-28,Lakemoor,COVID-19,4,1
+2024,44,2024-10-28,Lakemoor,Influenza,7,1
+2024,44,2024-10-29,Lakemoor,Respiratory syncytial virus,5,0
+2024,44,2024-10-27,Northreach,COVID-19,6,0
+2024,44,2024-10-28,Northreach,Influenza,3,1
+2024,44,2024-10-28,Northreach,Respiratory syncytial virus,4,0
+2024,44,2024-10-28,Southmarch,COVID-19,3,0
+2024,44,2024-10-28,Southmarch,Influenza,1,0
+2024,44,2024-10-29,Southmarch,Respiratory syncytial virus,4,0
+2024,45,2024-11-05,Eastvale,COVID-19,6,0
+2024,45,2024-11-04,Eastvale,Influenza,6,0
+2024,45,2024-11-05,Eastvale,Respiratory syncytial virus,1,0
+2024,45,2024-11-04,Lakemoor,COVID-19,11,0
+2024,45,2024-11-05,Lakemoor,Influenza,7,0
+2024,45,2024-11-06,Lakemoor,Respiratory syncytial virus,2,0
+2024,45,2024-11-04,Northreach,COVID-19,3,1
+2024,45,2024-11-06,Northreach,Influenza,4,1
+2024,45,2024-11-06,Northreach,Respiratory syncytial virus,3,1
+2024,45,2024-11-06,Southmarch,COVID-19,7,0
+2024,45,2024-11-06,Southmarch,Influenza,5,0
+2024,45,2024-11-06,Southmarch,Respiratory syncytial virus,1,0
+2024,46,2024-11-12,Eastvale,COVID-19,11,1
+2024,46,2024-11-12,Eastvale,Influenza,5,2
+2024,46,2024-11-11,Eastvale,Respiratory syncytial virus,3,1
+2024,46,2024-11-11,Lakemoor,COVID-19,12,2
+2024,46,2024-11-11,Lakemoor,Influenza,10,1
+2024,46,2024-11-11,Lakemoor,Respiratory syncytial virus,4,1
+2024,46,2024-11-12,Northreach,COVID-19,5,1
+2024,46,2024-11-12,Northreach,Influenza,11,1
+2024,46,2024-11-11,Northreach,Respiratory syncytial virus,4,0
+2024,46,2024-11-15,Southmarch,COVID-19,3,0
+2024,46,2024-11-11,Southmarch,Influenza,3,0
+2024,46,2024-11-11,Southmarch,Respiratory syncytial virus,4,1
+2024,47,2024-11-18,Eastvale,COVID-19,9,0
+2024,47,2024-11-18,Eastvale,Influenza,3,0
+2024,47,2024-11-19,Eastvale,Respiratory syncytial virus,2,0
+2024,47,2024-11-20,Lakemoor,COVID-19,11,1
+2024,47,2024-11-18,Lakemoor,Influenza,11,4
+2024,47,2024-11-18,Lakemoor,Respiratory syncytial virus,6,1
+2024,47,2024-11-18,Northreach,COVID-19,6,0
+2024,47,2024-11-17,Northreach,Influenza,8,0
+2024,47,2024-11-22,Northreach,Respiratory syncytial virus,3,0
+2024,47,2024-11-18,Southmarch,COVID-19,4,0
+2024,47,2024-11-19,Southmarch,Influenza,7,1
+2024,47,2024-11-20,Southmarch,Respiratory syncytial virus,3,0
+2024,48,2024-11-26,Eastvale,COVID-19,7,0
+2024,48,2024-11-25,Eastvale,Influenza,9,2
+2024,48,2024-11-25,Eastvale,Respiratory syncytial virus,5,0
+2024,48,2024-11-25,Lakemoor,COVID-19,7,0
+2024,48,2024-11-25,Lakemoor,Influenza,9,2
+2024,48,2024-11-25,Lakemoor,Respiratory syncytial virus,9,0
+2024,48,2024-11-25,Northreach,COVID-19,10,2
+2024,48,2024-11-25,Northreach,Influenza,7,0
+2024,48,2024-11-25,Northreach,Respiratory syncytial virus,7,2
+2024,48,2024-11-25,Southmarch,COVID-19,10,3
+2024,48,2024-11-25,Southmarch,Influenza,6,1
+2024,48,2024-11-25,Southmarch,Respiratory syncytial virus,3,0
+2024,49,2024-12-02,Eastvale,COVID-19,8,0
+2024,49,2024-12-02,Eastvale,Influenza,8,0
+2024,49,2024-12-02,Eastvale,Respiratory syncytial virus,6,1
+2024,49,2024-12-02,Lakemoor,COVID-19,11,1
+2024,49,2024-12-01,Lakemoor,Influenza,13,3
+2024,49,2024-12-02,Lakemoor,Respiratory syncytial virus,8,0
+2024,49,2024-12-02,Northreach,COVID-19,8,2
+2024,49,2024-12-02,Northreach,Influenza,9,3
+2024,49,2024-12-04,Northreach,Respiratory syncytial virus,5,0
+2024,49,2024-12-02,Southmarch,COVID-19,7,0
+2024,49,2024-12-02,Southmarch,Influenza,3,0
+2024,49,2024-12-02,Southmarch,Respiratory syncytial virus,3,1
+2024,50,2024-12-09,Eastvale,COVID-19,10,3
+2024,50,2024-12-09,Eastvale,Influenza,12,1
+2024,50,2024-12-09,Eastvale,Respiratory syncytial virus,4,0
+2024,50,2024-12-09,Lakemoor,COVID-19,9,1
+2024,50,2024-12-09,Lakemoor,Influenza,9,3
+2024,50,2024-12-09,Lakemoor,Respiratory syncytial virus,4,0
+2024,50,2024-12-09,Northreach,COVID-19,10,2
+2024,50,2024-12-09,Northreach,Influenza,13,3
+2024,50,2024-12-09,Northreach,Respiratory syncytial virus,6,2
+2024,50,2024-12-09,Southmarch,COVID-19,10,0
+2024,50,2024-12-11,Southmarch,Influenza,4,1
+2024,50,2024-12-09,Southmarch,Respiratory syncytial virus,9,2
+2024,51,2024-12-16,Eastvale,COVID-19,11,1
+2024,51,2024-12-16,Eastvale,Influenza,7,1
+2024,51,2024-12-16,Eastvale,Respiratory syncytial virus,3,1
+2024,51,2024-12-16,Lakemoor,COVID-19,16,5
+2024,51,2024-12-16,Lakemoor,Influenza,6,2
+2024,51,2024-12-16,Lakemoor,Respiratory syncytial virus,6,0
+2024,51,2024-12-16,Northreach,COVID-19,9,2
+2024,51,2024-12-15,Northreach,Influenza,5,2
+2024,51,2024-12-16,Northreach,Respiratory syncytial virus,4,0
+2024,51,2024-12-18,Southmarch,COVID-19,4,2
+2024,51,2024-12-16,Southmarch,Influenza,6,0
+2024,51,2024-12-16,Southmarch,Respiratory syncytial virus,7,1
+2024,52,2024-12-23,Eastvale,COVID-19,15,4
+2024,52,2024-12-23,Eastvale,Influenza,7,5
+2024,52,2024-12-23,Eastvale,Respiratory syncytial virus,4,1
+2024,52,2024-12-23,Lakemoor,COVID-19,10,0
+2024,52,2024-12-23,Lakemoor,Influenza,15,5
+2024,52,2024-12-24,Lakemoor,Respiratory syncytial virus,2,0
+2024,52,2024-12-23,Northreach,COVID-19,12,0
+2024,52,2024-12-23,Northreach,Influenza,13,2
+2024,52,2024-12-23,Northreach,Respiratory syncytial virus,3,1
+2024,52,2024-12-25,Southmarch,COVID-19,8,1
+2024,52,2024-12-26,Southmarch,Influenza,4,2
+2024,52,2024-12-23,Southmarch,Respiratory syncytial virus,5,1
+2025,1,2024-12-30,Eastvale,COVID-19,12,2
+2025,1,2024-12-30,Eastvale,Influenza,9,1
+2025,1,2024-12-30,Eastvale,Respiratory syncytial virus,5,1
+2025,1,2024-12-30,Lakemoor,COVID-19,16,4
+2025,1,2024-12-30,Lakemoor,Influenza,10,1
+2025,1,2024-12-30,Lakemoor,Respiratory syncytial virus,6,2
+2025,1,2024-12-30,Northreach,COVID-19,10,3
+2025,1,2024-12-30,Northreach,Influenza,14,4
+2025,1,2024-12-30,Northreach,Respiratory syncytial virus,4,1
+2025,1,2024-12-31,Southmarch,COVID-19,10,2
+2025,1,2024-12-30,Southmarch,Influenza,10,6
+2025,1,2025-01-01,Southmarch,Respiratory syncytial virus,2,0
+2025,2,2025-01-06,Eastvale,COVID-19,10,3
+2025,2,2025-01-06,Eastvale,Influenza,6,2
+2025,2,2025-01-05,Eastvale,Respiratory syncytial virus,4,1
+2025,2,2025-01-06,Lakemoor,COVID-19,7,1
+2025,2,2025-01-06,Lakemoor,Influenza,14,5
+2025,2,2025-01-06,Lakemoor,Respiratory syncytial virus,17,4
+2025,2,2025-01-06,Northreach,COVID-19,8,2
+2025,2,2025-01-06,Northreach,Influenza,9,4
+2025,2,2025-01-06,Northreach,Respiratory syncytial virus,4,2
+2025,2,2025-01-05,Southmarch,COVID-19,4,1
+2025,2,2025-01-07,Southmarch,Influenza,8,5
+2025,2,2025-01-05,Southmarch,Respiratory syncytial virus,5,2
+2025,3,2025-01-13,Eastvale,COVID-19,16,0
+2025,3,2025-01-13,Eastvale,Influenza,9,3
+2025,3,2025-01-13,Eastvale,Respiratory syncytial virus,5,0
+2025,3,2025-01-13,Lakemoor,COVID-19,9,3
+2025,3,2025-01-13,Lakemoor,Influenza,4,1
+2025,3,2025-01-13,Lakemoor,Respiratory syncytial virus,5,0
+2025,3,2025-01-13,Northreach,COVID-19,14,3
+2025,3,2025-01-13,Northreach,Influenza,12,3
+2025,3,2025-01-13,Northreach,Respiratory syncytial virus,7,0
+2025,3,2025-01-13,Southmarch,COVID-19,6,2
+2025,3,2025-01-13,Southmarch,Influenza,8,3
+2025,3,2025-01-13,Southmarch,Respiratory syncytial virus,6,1
+2025,4,2025-01-19,Eastvale,COVID-19,14,2
+2025,4,2025-01-20,Eastvale,Influenza,12,3
+2025,4,2025-01-21,Eastvale,Respiratory syncytial virus,10,2
+2025,4,2025-01-20,Lakemoor,COVID-19,13,2
+2025,4,2025-01-20,Lakemoor,Influenza,11,5
+2025,4,2025-01-21,Lakemoor,Respiratory syncytial virus,7,1
+2025,4,2025-01-20,Northreach,COVID-19,9,1
+2025,4,2025-01-19,Northreach,Influenza,14,4
+2025,4,2025-01-20,Northreach,Respiratory syncytial virus,10,3
+2025,4,2025-01-20,Southmarch,COVID-19,8,3
+2025,4,2025-01-20,Southmarch,Influenza,10,6
+2025,4,2025-01-20,Southmarch,Respiratory syncytial virus,3,0
+2025,5,2025-01-27,Eastvale,COVID-19,14,6
+2025,5,2025-01-27,Eastvale,Influenza,12,3
+2025,5,2025-01-26,Eastvale,Respiratory syncytial virus,7,4
+2025,5,2025-01-27,Lakemoor,COVID-19,12,2
+2025,5,2025-01-27,Lakemoor,Influenza,6,2
+2025,5,2025-01-28,Lakemoor,Respiratory syncytial virus,2,1
+2025,5,2025-01-27,Northreach,COVID-19,14,2
+2025,5,2025-01-27,Northreach,Influenza,8,3
+2025,5,2025-01-28,Northreach,Respiratory syncytial virus,5,2
+2025,5,2025-01-27,Southmarch,COVID-19,9,4
+2025,5,2025-01-27,Southmarch,Influenza,6,1
+2025,5,2025-01-27,Southmarch,Respiratory syncytial virus,3,0
+2025,6,2025-02-03,Eastvale,COVID-19,9,2
+2025,6,2025-02-04,Eastvale,Influenza,9,4
+2025,6,2025-02-04,Eastvale,Respiratory syncytial virus,2,1
+2025,6,2025-02-03,Lakemoor,COVID-19,14,3
+2025,6,2025-02-03,Lakemoor,Influenza,14,5
+2025,6,2025-02-02,Lakemoor,Respiratory syncytial virus,12,1
+2025,6,2025-02-03,Northreach,COVID-19,15,4
+2025,6,2025-02-03,Northreach,Influenza,15,3
+2025,6,2025-02-03,Northreach,Respiratory syncytial virus,5,2
+2025,6,2025-02-03,Southmarch,COVID-19,5,1
+2025,6,2025-02-03,Southmarch,Influenza,6,0
+2025,6,2025-02-03,Southmarch,Respiratory syncytial virus,5,1
+2025,7,2025-02-09,Eastvale,COVID-19,12,3
+2025,7,2025-02-10,Eastvale,Influenza,12,2
+2025,7,2025-02-11,Eastvale,Respiratory syncytial virus,7,2
+2025,7,2025-02-10,Lakemoor,COVID-19,15,1
+2025,7,2025-02-09,Lakemoor,Influenza,10,3
+2025,7,2025-02-10,Lakemoor,Respiratory syncytial virus,10,1
+2025,7,2025-02-09,Northreach,COVID-19,16,4
+2025,7,2025-02-11,Northreach,Influenza,4,1
+2025,7,2025-02-12,Northreach,Respiratory syncytial virus,6,1
+2025,7,2025-02-10,Southmarch,COVID-19,10,4
+2025,7,2025-02-09,Southmarch,Influenza,12,4
+2025,7,2025-02-12,Southmarch,Respiratory syncytial virus,3,0
+2025,8,2025-02-16,Eastvale,COVID-19,10,2
+2025,8,2025-02-16,Eastvale,Influenza,15,2
+2025,8,2025-02-17,Eastvale,Respiratory syncytial virus,5,4
+2025,8,2025-02-17,Lakemoor,COVID-19,17,1
+2025,8,2025-02-16,Lakemoor,Influenza,13,2
+2025,8,2025-02-19,Lakemoor,Respiratory syncytial virus,5,1
+2025,8,2025-02-17,Northreach,COVID-19,9,3
+2025,8,2025-02-17,Northreach,Influenza,7,0
+2025,8,2025-02-17,Northreach,Respiratory syncytial virus,5,2
+2025,8,2025-02-17,Southmarch,COVID-19,3,0
+2025,8,2025-02-17,Southmarch,Influenza,5,3
+2025,8,2025-02-16,Southmarch,Respiratory syncytial virus,4,0
+2025,9,2025-02-24,Eastvale,COVID-19,16,1
+2025,9,2025-02-25,Eastvale,Influenza,9,1
+2025,9,2025-02-25,Eastvale,Respiratory syncytial virus,3,1
+2025,9,2025-02-23,Lakemoor,COVID-19,14,5
+2025,9,2025-02-23,Lakemoor,Influenza,8,4
+2025,9,2025-02-23,Lakemoor,Respiratory syncytial virus,5,2
+2025,9,2025-02-24,Northreach,COVID-19,7,1
+2025,9,2025-02-24,Northreach,Influenza,13,2
+2025,9,2025-02-25,Northreach,Respiratory syncytial virus,6,1
+2025,9,2025-02-23,Southmarch,COVID-19,11,4
+2025,9,2025-02-24,Southmarch,Influenza,3,0
+2025,9,2025-02-24,Southmarch,Respiratory syncytial virus,7,2
+2025,10,2025-03-03,Eastvale,COVID-19,8,2
+2025,10,2025-03-02,Eastvale,Influenza,11,3
+2025,10,2025-03-03,Eastvale,Respiratory syncytial virus,6,2
+2025,10,2025-03-04,Lakemoor,COVID-19,12,3
+2025,10,2025-03-03,Lakemoor,Influenza,15,5
+2025,10,2025-03-03,Lakemoor,Respiratory syncytial virus,6,1
+2025,10,2025-03-03,Northreach,COVID-19,7,3
+2025,10,2025-03-03,Northreach,Influenza,10,0
+2025,10,2025-03-03,Northreach,Respiratory syncytial virus,3,1
+2025,10,2025-03-03,Southmarch,COVID-19,7,1
+2025,10,2025-03-03,Southmarch,Influenza,3,0
+2025,10,2025-03-03,Southmarch,Respiratory syncytial virus,3,0
+2025,11,2025-03-10,Eastvale,COVID-19,17,3
+2025,11,2025-03-10,Eastvale,Influenza,7,2
+2025,11,2025-03-10,Eastvale,Respiratory syncytial virus,10,2
+2025,11,2025-03-10,Lakemoor,COVID-19,12,4
+2025,11,2025-03-10,Lakemoor,Influenza,8,2
+2025,11,2025-03-11,Lakemoor,Respiratory syncytial virus,3,0
+2025,11,2025-03-10,Northreach,COVID-19,9,3
+2025,11,2025-03-10,Northreach,Influenza,9,5
+2025,11,2025-03-10,Northreach,Respiratory syncytial virus,1,0
+2025,11,2025-03-10,Southmarch,COVID-19,8,0
+2025,11,2025-03-10,Southmarch,Influenza,8,2
+2025,11,2025-03-10,Southmarch,Respiratory syncytial virus,3,0
+2025,12,2025-03-16,Eastvale,COVID-19,9,3
+2025,12,2025-03-17,Eastvale,Influenza,8,0
+2025,12,2025-03-17,Eastvale,Respiratory syncytial virus,5,3
+2025,12,2025-03-16,Lakemoor,COVID-19,10,1
+2025,12,2025-03-17,Lakemoor,Influenza,14,2
+2025,12,2025-03-17,Lakemoor,Respiratory syncytial virus,8,2
+2025,12,2025-03-17,Northreach,COVID-19,10,4
+2025,12,2025-03-17,Northreach,Influenza,9,0
+2025,12,2025-03-17,Northreach,Respiratory syncytial virus,6,0
+2025,12,2025-03-17,Southmarch,COVID-19,11,1
+2025,12,2025-03-17,Southmarch,Influenza,7,2
+2025,12,2025-03-20,Southmarch,Respiratory syncytial virus,1,0
+2025,13,2025-03-24,Eastvale,COVID-19,5,1
+2025,13,2025-03-25,Eastvale,Influenza,9,2
+2025,13,2025-03-24,Eastvale,Respiratory syncytial virus,5,0
+2025,13,2025-03-24,Lakemoor,COVID-19,10,2
+2025,13,2025-03-24,Lakemoor,Influenza,11,4
+2025,13,2025-03-24,Lakemoor,Respiratory syncytial virus,5,1
+2025,13,2025-03-24,Northreach,COVID-19,11,1
+2025,13,2025-03-24,Northreach,Influenza,13,2
+2025,13,2025-03-24,Northreach,Respiratory syncytial virus,8,0
+2025,13,2025-03-24,Southmarch,COVID-19,9,1
+2025,13,2025-03-23,Southmarch,Influenza,8,1
+2025,13,2025-03-25,Southmarch,Respiratory syncytial virus,2,0
+2025,14,2025-03-31,Eastvale,COVID-19,10,2
+2025,14,2025-03-31,Eastvale,Influenza,9,1
+2025,14,2025-04-02,Eastvale,Respiratory syncytial virus,2,1
+2025,14,2025-03-31,Lakemoor,COVID-19,6,1
+2025,14,2025-03-31,Lakemoor,Influenza,8,1
+2025,14,2025-03-31,Lakemoor,Respiratory syncytial virus,4,0
+2025,14,2025-03-31,Northreach,COVID-19,4,0
+2025,14,2025-03-31,Northreach,Influenza,7,0
+2025,14,2025-03-31,Northreach,Respiratory syncytial virus,3,0
+2025,14,2025-04-02,Southmarch,COVID-19,5,2
+2025,14,2025-03-31,Southmarch,Influenza,5,2
+2025,14,2025-04-01,Southmarch,Respiratory syncytial virus,4,0
+2025,15,2025-04-06,Eastvale,COVID-19,7,2
+2025,15,2025-04-06,Eastvale,Influenza,11,0
+2025,15,2025-04-06,Eastvale,Respiratory syncytial virus,3,0
+2025,15,2025-04-07,Lakemoor,COVID-19,6,2
+2025,15,2025-04-07,Lakemoor,Influenza,7,0
+2025,15,2025-04-08,Lakemoor,Respiratory syncytial virus,5,1
+2025,15,2025-04-07,Northreach,COVID-19,8,2
+2025,15,2025-04-08,Northreach,Influenza,4,2
+2025,15,2025-04-08,Northreach,Respiratory syncytial virus,5,1
+2025,15,2025-04-07,Southmarch,COVID-19,7,1
+2025,15,2025-04-08,Southmarch,Influenza,4,1
+2025,15,2025-04-08,Southmarch,Respiratory syncytial virus,2,0
+2025,16,2025-04-14,Eastvale,COVID-19,7,1
+2025,16,2025-04-14,Eastvale,Influenza,5,0
+2025,16,2025-04-14,Eastvale,Respiratory syncytial virus,2,0
+2025,16,2025-04-14,Lakemoor,COVID-19,10,2
+2025,16,2025-04-14,Lakemoor,Influenza,5,0
+2025,16,2025-04-14,Lakemoor,Respiratory syncytial virus,1,1
+2025,16,2025-04-14,Northreach,COVID-19,6,0
+2025,16,2025-04-15,Northreach,Influenza,4,1
+2025,16,2025-04-13,Northreach,Respiratory syncytial virus,7,0
+2025,16,2025-04-14,Southmarch,COVID-19,6,1
+2025,16,2025-04-15,Southmarch,Influenza,3,0
+2025,17,2025-04-21,Eastvale,COVID-19,9,3
+2025,17,2025-04-22,Eastvale,Influenza,6,2
+2025,17,2025-04-21,Eastvale,Respiratory syncytial virus,5,0
+2025,17,2025-04-20,Lakemoor,COVID-19,14,4
+2025,17,2025-04-21,Lakemoor,Influenza,12,2
+2025,17,2025-04-20,Lakemoor,Respiratory syncytial virus,4,0
+2025,17,2025-04-23,Northreach,COVID-19,1,0
+2025,17,2025-04-21,Northreach,Influenza,6,1
+2025,17,2025-04-24,Northreach,Respiratory syncytial virus,1,0
+2025,17,2025-04-22,Southmarch,COVID-19,4,1
+2025,17,2025-04-22,Southmarch,Influenza,4,0
+2025,17,2025-04-21,Southmarch,Respiratory syncytial virus,2,0
+2025,18,2025-04-27,Eastvale,COVID-19,6,0
+2025,18,2025-04-30,Eastvale,Influenza,2,0
+2025,18,2025-04-29,Lakemoor,COVID-19,8,1
+2025,18,2025-04-29,Lakemoor,Influenza,6,0
+2025,18,2025-04-27,Lakemoor,Respiratory syncytial virus,5,0
+2025,18,2025-04-27,Northreach,COVID-19,8,2
+2025,18,2025-04-28,Northreach,Influenza,4,0
+2025,18,2025-04-28,Northreach,Respiratory syncytial virus,2,0
+2025,18,2025-04-28,Southmarch,COVID-19,5,0
+2025,18,2025-04-28,Southmarch,Influenza,4,0
+2025,18,2025-04-29,Southmarch,Respiratory syncytial virus,3,0
+2025,19,2025-05-05,Eastvale,COVID-19,8,0
+2025,19,2025-05-06,Eastvale,Influenza,5,1
+2025,19,2025-05-05,Eastvale,Respiratory syncytial virus,4,1
+2025,19,2025-05-05,Lakemoor,COVID-19,7,1
+2025,19,2025-05-05,Lakemoor,Influenza,4,0
+2025,19,2025-05-04,Lakemoor,Respiratory syncytial virus,5,0
+2025,19,2025-05-08,Northreach,COVID-19,6,2
+2025,19,2025-05-05,Northreach,Influenza,29,14
+2025,19,2025-05-05,Northreach,Respiratory syncytial virus,4,1
+2025,19,2025-05-06,Southmarch,COVID-19,3,1
+2025,19,2025-05-06,Southmarch,Respiratory syncytial virus,3,1
+2025,20,2025-05-13,Eastvale,COVID-19,3,0
+2025,20,2025-05-12,Eastvale,Influenza,5,1
+2025,20,2025-05-16,Eastvale,Respiratory syncytial virus,2,0
+2025,20,2025-05-12,Lakemoor,COVID-19,6,1
+2025,20,2025-05-12,Lakemoor,Influenza,7,0
+2025,20,2025-05-12,Lakemoor,Respiratory syncytial virus,3,0
+2025,20,2025-05-12,Northreach,COVID-19,3,0
+2025,20,2025-05-12,Northreach,Influenza,21,9
+2025,20,2025-05-15,Northreach,Respiratory syncytial virus,3,0
+2025,20,2025-05-11,Southmarch,COVID-19,7,0
+2025,20,2025-05-13,Southmarch,Influenza,5,2
+2025,20,2025-05-13,Southmarch,Respiratory syncytial virus,2,0
+2025,21,2025-05-20,Eastvale,COVID-19,2,0
+2025,21,2025-05-19,Eastvale,Influenza,1,0
+2025,21,2025-05-19,Eastvale,Respiratory syncytial virus,4,0
+2025,21,2025-05-19,Lakemoor,Influenza,1,0
+2025,21,2025-05-19,Lakemoor,Respiratory syncytial virus,1,0
+2025,21,2025-05-19,Northreach,COVID-19,7,0
+2025,21,2025-05-19,Northreach,Influenza,15,8
+2025,21,2025-05-19,Northreach,Respiratory syncytial virus,2,0
+2025,21,2025-05-20,Southmarch,COVID-19,2,0
+2025,21,2025-05-23,Southmarch,Respiratory syncytial virus,3,1
+2025,22,2025-05-26,Eastvale,COVID-19,4,0
+2025,22,2025-05-29,Eastvale,Influenza,1,0
+2025,22,2025-05-26,Eastvale,Respiratory syncytial virus,1,0
+2025,22,2025-05-26,Lakemoor,COVID-19,5,1
+2025,22,2025-05-26,Lakemoor,Influenza,6,0
+2025,22,2025-05-26,Northreach,COVID-19,3,0
+2025,22,2025-05-25,Northreach,Influenza,13,7
+2025,22,2025-05-27,Northreach,Respiratory syncytial virus,2,0
+2025,22,2025-05-28,Southmarch,COVID-19,4,2
+2025,22,2025-05-29,Southmarch,Influenza,1,0
+2025,22,2025-05-26,Southmarch,Respiratory syncytial virus,1,0
+2025,23,2025-06-02,Eastvale,COVID-19,2,0
+2025,23,2025-06-05,Eastvale,Influenza,2,0
+2025,23,2025-06-05,Eastvale,Respiratory syncytial virus,1,0
+2025,23,2025-06-02,Lakemoor,COVID-19,4,0
+2025,23,2025-06-02,Lakemoor,Influenza,6,0
+2025,23,2025-06-05,Lakemoor,Respiratory syncytial virus,1,0
+2025,23,2025-06-02,Northreach,COVID-19,3,1
+2025,23,2025-06-02,Northreach,Influenza,3,0
+2025,23,2025-06-02,Northreach,Respiratory syncytial virus,1,0
+2025,23,2025-06-03,Southmarch,COVID-19,2,0
+2025,23,2025-06-01,Southmarch,Influenza,4,1
+2025,23,2025-06-02,Southmarch,Respiratory syncytial virus,1,0
+2025,24,2025-06-11,Eastvale,COVID-19,1,0
+2025,24,2025-06-12,Eastvale,Influenza,1,0
+2025,24,2025-06-12,Eastvale,Respiratory syncytial virus,2,0
+2025,24,2025-06-09,Lakemoor,COVID-19,4,0
+2025,24,2025-06-11,Lakemoor,Influenza,1,0
+2025,24,2025-06-13,Lakemoor,Respiratory syncytial virus,1,0
+2025,24,2025-06-11,Northreach,COVID-19,3,1
+2025,24,2025-06-11,Northreach,Influenza,1,0
+2025,24,2025-06-13,Northreach,Respiratory syncytial virus,1,0
+2025,24,2025-06-11,Southmarch,COVID-19,4,0
+2025,24,2025-06-10,Southmarch,Influenza,1,0
+2025,25,2025-06-18,Eastvale,COVID-19,5,0
+2025,25,2025-06-19,Eastvale,Influenza,1,0
+2025,25,2025-06-19,Eastvale,Respiratory syncytial virus,1,0
+2025,25,2025-06-19,Lakemoor,Influenza,1,0
+2025,25,2025-06-16,Lakemoor,Respiratory syncytial virus,3,0
+2025,25,2025-06-17,Northreach,COVID-19,2,0
+2025,25,2025-06-16,Northreach,Influenza,3,0
+2025,25,2025-06-18,Northreach,Respiratory syncytial virus,3,0
+2025,25,2025-06-20,Southmarch,COVID-19,1,0
+2025,25,2025-06-19,Southmarch,Influenza,1,0
+2025,25,2025-06-17,Southmarch,Respiratory syncytial virus,1,0
+2025,26,2025-06-23,Eastvale,COVID-19,3,0
+2025,26,2025-06-26,Eastvale,Influenza,1,0
+2025,26,2025-06-23,Eastvale,Respiratory syncytial virus,1,0
+2025,26,2025-06-23,Lakemoor,COVID-19,4,0
+2025,26,2025-06-27,Lakemoor,Respiratory syncytial virus,1,0
+2025,26,2025-06-23,Northreach,COVID-19,2,0
+2025,26,2025-06-22,Northreach,Influenza,1,0
+2025,26,2025-06-23,Northreach,Respiratory syncytial virus,1,0
+2025,26,2025-06-25,Southmarch,COVID-19,3,0
+2025,26,2025-06-25,Southmarch,Influenza,2,0
+2025,27,2025-07-03,Eastvale,COVID-19,2,0
+2025,27,2025-06-30,Eastvale,Influenza,2,0
+2025,27,2025-07-01,Lakemoor,COVID-19,2,0
+2025,27,2025-06-30,Lakemoor,Influenza,1,0
+2025,27,2025-07-01,Lakemoor,Respiratory syncytial virus,1,0
+2025,27,2025-07-03,Northreach,COVID-19,2,0
+2025,27,2025-07-03,Southmarch,COVID-19,2,0
+2025,27,2025-07-03,Southmarch,Influenza,1,0
+2025,28,2025-07-09,Eastvale,COVID-19,1,0
+2025,28,2025-07-06,Lakemoor,COVID-19,1,1
+2025,28,2025-07-09,Lakemoor,Influenza,1,0
+2025,28,2025-07-07,Lakemoor,Respiratory syncytial virus,1,0
+2025,28,2025-07-07,Northreach,Influenza,5,0
+2025,29,2025-07-15,Eastvale,COVID-19,4,0
+2025,29,2025-07-17,Eastvale,Influenza,1,0
+2025,29,2025-07-16,Eastvale,Respiratory syncytial virus,1,0
+2025,29,2025-07-14,Lakemoor,COVID-19,2,1
+2025,29,2025-07-16,Lakemoor,Influenza,3,0
+2025,29,2025-07-14,Lakemoor,Respiratory syncytial virus,2,0
+2025,29,2025-07-15,Northreach,COVID-19,2,0
+2025,29,2025-07-16,Southmarch,COVID-19,1,0
+2025,29,2025-07-14,Southmarch,Respiratory syncytial virus,1,0
+2025,30,2025-07-24,Eastvale,Influenza,1,0
+2025,30,2025-07-20,Eastvale,Respiratory syncytial virus,1,0
+2025,30,2025-07-22,Lakemoor,COVID-19,2,0
+2025,30,2025-07-22,Lakemoor,Respiratory syncytial virus,2,0
+2025,30,2025-07-23,Northreach,Respiratory syncytial virus,1,0
+2025,30,2025-07-23,Southmarch,COVID-19,2,0
+2025,30,2025-07-21,Southmarch,Influenza,1,0
+2025,31,2025-07-30,Eastvale,COVID-19,2,0
+2025,31,2025-07-29,Eastvale,Influenza,1,0
+2025,31,2025-07-31,Eastvale,Respiratory syncytial virus,1,0
+2025,31,2025-07-31,Lakemoor,Respiratory syncytial virus,1,0
+2025,31,2025-07-27,Northreach,COVID-19,3,1
+2025,31,2025-08-02,Southmarch,COVID-19,1,0
+2025,31,2025-07-30,Southmarch,Influenza,1,0
+2025,32,2025-08-07,Eastvale,COVID-19,2,0
+2025,32,2025-08-06,Lakemoor,COVID-19,1,0
+2025,32,2025-08-05,Lakemoor,Influenza,4,1
+2025,32,2025-08-04,Northreach,COVID-19,1,0
+2025,32,2025-08-08,Northreach,Influenza,1,0
+2025,32,2025-08-04,Southmarch,COVID-19,1,0
+2025,32,2025-08-07,Southmarch,Respiratory syncytial virus,1,0
+2025,33,2025-08-12,Eastvale,Influenza,2,0
+2025,33,2025-08-12,Lakemoor,COVID-19,2,0
+2025,33,2025-08-11,Lakemoor,Influenza,2,0
+2025,33,2025-08-12,Lakemoor,Respiratory syncytial virus,2,0
+2025,33,2025-08-14,Southmarch,Respiratory syncytial virus,1,0
+2025,34,2025-08-19,Eastvale,COVID-19,2,0
+2025,34,2025-08-19,Eastvale,Respiratory syncytial virus,1,0
+2025,34,2025-08-19,Lakemoor,COVID-19,3,1
+2025,34,2025-08-20,Lakemoor,Influenza,1,0
+2025,34,2025-08-23,Northreach,COVID-19,1,0
+2025,34,2025-08-19,Northreach,Influenza,1,0
+2025,34,2025-08-21,Northreach,Respiratory syncytial virus,1,1
+2025,34,2025-08-18,Southmarch,COVID-19,2,1
+2025,35,2025-08-29,Eastvale,Influenza,1,0
+2025,35,2025-08-25,Lakemoor,Influenza,2,0
+2025,35,2025-08-28,Southmarch,COVID-19,1,0
+2025,35,2025-08-28,Southmarch,Respiratory syncytial virus,1,0
+2025,36,2025-09-01,Eastvale,COVID-19,1,0
+2025,36,2025-09-01,Eastvale,Influenza,3,0
+2025,36,2025-09-01,Eastvale,Respiratory syncytial virus,2,0
+2025,36,2025-09-01,Lakemoor,COVID-19,5,0
+2025,36,2025-09-01,Lakemoor,Influenza,2,0
+2025,36,2025-09-01,Northreach,COVID-19,3,0
+2025,36,2025-09-02,Northreach,Influenza,3,0
+2025,36,2025-09-04,Northreach,Respiratory syncytial virus,2,0
+2025,36,2025-09-05,Southmarch,COVID-19,2,0
+2025,36,2025-09-01,Southmarch,Influenza,4,0
+2025,36,2025-09-02,Southmarch,Respiratory syncytial virus,1,0
+2025,37,2025-09-09,Eastvale,COVID-19,1,0
+2025,37,2025-09-09,Eastvale,Influenza,4,1
+2025,37,2025-09-09,Lakemoor,COVID-19,3,0
+2025,37,2025-09-08,Lakemoor,Influenza,7,0
+2025,37,2025-09-08,Lakemoor,Respiratory syncytial virus,4,0
+2025,37,2025-09-08,Northreach,COVID-19,6,0
+2025,37,2025-09-08,Northreach,Influenza,4,0
+2025,37,2025-09-08,Northreach,Respiratory syncytial virus,2,0
+2025,37,2025-09-10,Southmarch,COVID-19,1,0
+2025,37,2025-09-11,Southmarch,Influenza,2,0
+2025,37,2025-09-08,Southmarch,Respiratory syncytial virus,1,0
+2025,38,2025-09-17,Eastvale,COVID-19,2,0
+2025,38,2025-09-19,Eastvale,Influenza,1,1
+2025,38,2025-09-15,Eastvale,Respiratory syncytial virus,4,1
+2025,38,2025-09-15,Lakemoor,COVID-19,3,0
+2025,38,2025-09-19,Lakemoor,Influenza,1,0
+2025,38,2025-09-17,Lakemoor,Respiratory syncytial virus,1,0
+2025,38,2025-09-16,Northreach,COVID-19,2,1
+2025,38,2025-09-18,Northreach,Influenza,2,0
+2025,38,2025-09-15,Southmarch,COVID-19,4,1
+2025,38,2025-09-15,Southmarch,Influenza,3,0
+2025,38,2025-09-15,Southmarch,Respiratory syncytial virus,2,0
+2025,39,2025-09-22,Eastvale,COVID-19,2,0
+2025,39,2025-09-23,Eastvale,Influenza,1,1
+2025,39,2025-09-25,Eastvale,Respiratory syncytial virus,2,0
+2025,39,2025-09-22,Lakemoor,COVID-19,4,1
+2025,39,2025-09-23,Lakemoor,Influenza,2,0
+2025,39,2025-09-22,Northreach,COVID-19,3,1
+2025,39,2025-09-24,Northreach,Influenza,3,0
+2025,39,2025-09-23,Northreach,Respiratory syncytial virus,2,0
+2025,39,2025-09-25,Southmarch,COVID-19,3,1
+2025,39,2025-09-24,Southmarch,Influenza,3,1
+2025,39,2025-09-22,Southmarch,Respiratory syncytial virus,3,0
+2025,40,2025-09-29,Eastvale,COVID-19,5,0
+2025,40,2025-10-01,Eastvale,Influenza,3,0
+2025,40,2025-09-29,Eastvale,Respiratory syncytial virus,2,0
+2025,40,2025-09-29,Lakemoor,COVID-19,5,0
+2025,40,2025-09-30,Lakemoor,Influenza,3,0
+2025,40,2025-09-30,Lakemoor,Respiratory syncytial virus,1,0
+2025,40,2025-09-29,Northreach,COVID-19,2,0
+2025,40,2025-09-29,Northreach,Influenza,5,1
+2025,40,2025-09-29,Southmarch,COVID-19,1,0
+2025,40,2025-09-29,Southmarch,Influenza,4,0
+2025,40,2025-09-30,Southmarch,Respiratory syncytial virus,2,0
+2025,41,2025-10-06,Eastvale,COVID-19,4,2
+2025,41,2025-10-07,Eastvale,Influenza,5,1
+2025,41,2025-10-06,Eastvale,Respiratory syncytial virus,2,0
+2025,41,2025-10-06,Lakemoor,COVID-19,7,2
+2025,41,2025-10-07,Lakemoor,Influenza,6,0
+2025,41,2025-10-10,Lakemoor,Respiratory syncytial virus,1,1
+2025,41,2025-10-06,Northreach,COVID-19,2,0
+2025,41,2025-10-06,Northreach,Influenza,5,0
+2025,41,2025-10-06,Northreach,Respiratory syncytial virus,2,0
+2025,41,2025-10-07,Southmarch,COVID-19,5,0
+2025,41,2025-10-07,Southmarch,Influenza,3,0
+2025,41,2025-10-07,Southmarch,Respiratory syncytial virus,2,0
+2025,42,2025-10-12,Eastvale,COVID-19,2,0
+2025,42,2025-10-13,Eastvale,Influenza,3,1
+2025,42,2025-10-13,Lakemoor,COVID-19,5,1
+2025,42,2025-10-13,Lakemoor,Influenza,3,0
+2025,42,2025-10-13,Lakemoor,Respiratory syncytial virus,3,0
+2025,42,2025-10-13,Northreach,COVID-19,5,0
+2025,42,2025-10-17,Northreach,Influenza,1,0
+2025,42,2025-10-14,Northreach,Respiratory syncytial virus,2,0
+2025,42,2025-10-13,Southmarch,COVID-19,3,1
+2025,42,2025-10-17,Southmarch,Influenza,1,1
+2025,42,2025-10-13,Southmarch,Respiratory syncytial virus,2,0
+2025,43,2025-10-20,Eastvale,COVID-19,2,0
+2025,43,2025-10-20,Eastvale,Influenza,4,0
+2025,43,2025-10-22,Eastvale,Respiratory syncytial virus,3,1
+2025,43,2025-10-20,Lakemoor,COVID-19,6,0
+2025,43,2025-10-20,Lakemoor,Influenza,6,1
+2025,43,2025-10-21,Lakemoor,Respiratory syncytial virus,2,0
+2025,43,2025-10-20,Northreach,COVID-19,6,0
+2025,43,2025-10-21,Northreach,Influenza,2,0
+2025,43,2025-10-23,Northreach,Respiratory syncytial virus,3,0
+2025,43,2025-10-20,Southmarch,COVID-19,3,1
+2025,43,2025-10-21,Southmarch,Influenza,4,0
+2025,43,2025-10-21,Southmarch,Respiratory syncytial virus,1,0
+2025,44,2025-10-27,Eastvale,COVID-19,6,0
+2025,44,2025-10-29,Eastvale,Influenza,5,2
+2025,44,2025-10-28,Eastvale,Respiratory syncytial virus,5,0
+2025,44,2025-10-28,Lakemoor,COVID-19,6,1
+2025,44,2025-10-27,Lakemoor,Influenza,5,0
+2025,44,2025-10-28,Lakemoor,Respiratory syncytial virus,2,0
+2025,44,2025-10-26,Northreach,COVID-19,6,2
+2025,44,2025-10-27,Northreach,Influenza,5,0
+2025,44,2025-10-29,Northreach,Respiratory syncytial virus,3,0
+2025,44,2025-10-27,Southmarch,COVID-19,3,0
+2025,44,2025-10-31,Southmarch,Influenza,1,0
+2025,44,2025-10-31,Southmarch,Respiratory syncytial virus,1,0
+2025,45,2025-11-03,Eastvale,COVID-19,11,1
+2025,45,2025-11-03,Eastvale,Influenza,8,2
+2025,45,2025-11-03,Eastvale,Respiratory syncytial virus,4,1
+2025,45,2025-11-03,Lakemoor,COVID-19,10,1
+2025,45,2025-11-03,Lakemoor,Influenza,10,0
+2025,45,2025-11-03,Lakemoor,Respiratory syncytial virus,5,0
+2025,45,2025-11-04,Northreach,COVID-19,10,3
+2025,45,2025-11-04,Northreach,Influenza,5,2
+2025,45,2025-11-05,Northreach,Respiratory syncytial virus,2,0
+2025,45,2025-11-03,Southmarch,COVID-19,4,0
+2025,45,2025-11-04,Southmarch,Influenza,2,0
+2025,45,2025-11-03,Southmarch,Respiratory syncytial virus,3,0
+2025,46,2025-11-10,Eastvale,COVID-19,9,0
+2025,46,2025-11-09,Eastvale,Influenza,8,1
+2025,46,2025-11-10,Eastvale,Respiratory syncytial virus,7,1
+2025,46,2025-11-09,Lakemoor,COVID-19,11,1
+2025,46,2025-11-10,Lakemoor,Influenza,8,0
+2025,46,2025-11-11,Lakemoor,Respiratory syncytial virus,6,1
+2025,46,2025-11-10,Northreach,COVID-19,8,3
+2025,46,2025-11-12,Northreach,Influenza,2,0
+2025,46,2025-11-10,Northreach,Respiratory syncytial virus,4,0
+2025,46,2025-11-11,Southmarch,COVID-19,4,0
+2025,46,2025-11-10,Southmarch,Influenza,5,1
+2025,46,2025-11-13,Southmarch,Respiratory syncytial virus,2,0
+2025,47,2025-11-16,Eastvale,COVID-19,8,0
+2025,47,2025-11-17,Eastvale,Influenza,10,4
+2025,47,2025-11-17,Eastvale,Respiratory syncytial virus,6,1
+2025,47,2025-11-17,Lakemoor,COVID-19,4,0
+2025,47,2025-11-18,Lakemoor,Influenza,7,1
+2025,47,2025-11-17,Lakemoor,Respiratory syncytial virus,4,1
+2025,47,2025-11-17,Northreach,COVID-19,10,0
+2025,47,2025-11-17,Northreach,Influenza,8,0
+2025,47,2025-11-17,Northreach,Respiratory syncytial virus,2,0
+2025,47,2025-11-18,Southmarch,COVID-19,10,1
+2025,47,2025-11-17,Southmarch,Influenza,6,0
+2025,47,2025-11-18,Southmarch,Respiratory syncytial virus,4,0
+2025,48,2025-11-24,Eastvale,COVID-19,4,0
+2025,48,2025-11-24,Eastvale,Influenza,7,0
+2025,48,2025-11-27,Eastvale,Respiratory syncytial virus,2,1
+2025,48,2025-11-24,Lakemoor,COVID-19,14,2
+2025,48,2025-11-24,Lakemoor,Influenza,8,1
+2025,48,2025-11-24,Lakemoor,Respiratory syncytial virus,5,1
+2025,48,2025-11-27,Northreach,COVID-19,8,0
+2025,48,2025-11-24,Northreach,Influenza,6,1
+2025,48,2025-11-24,Northreach,Respiratory syncytial virus,5,0
+2025,48,2025-11-26,Southmarch,COVID-19,5,1
+2025,48,2025-11-23,Southmarch,Influenza,7,0
+2025,48,2025-11-24,Southmarch,Respiratory syncytial virus,2,0
+2025,49,2025-12-01,Eastvale,COVID-19,9,0
+2025,49,2025-12-01,Eastvale,Influenza,9,3
+2025,49,2025-12-02,Eastvale,Respiratory syncytial virus,5,1
+2025,49,2025-12-01,Lakemoor,COVID-19,10,1
+2025,49,2025-12-01,Lakemoor,Influenza,12,2
+2025,49,2025-12-02,Lakemoor,Respiratory syncytial virus,1,0
+2025,49,2025-12-01,Northreach,COVID-19,9,1
+2025,49,2025-12-01,Northreach,Influenza,10,2
+2025,49,2025-12-02,Northreach,Respiratory syncytial virus,4,0
+2025,49,2025-12-02,Southmarch,COVID-19,6,2
+2025,49,2025-12-05,Southmarch,Influenza,2,0
+2025,49,2025-12-01,Southmarch,Respiratory syncytial virus,3,0
+2025,50,2025-12-08,Eastvale,COVID-19,4,1
+2025,50,2025-12-08,Eastvale,Influenza,10,0
+2025,50,2025-12-08,Eastvale,Respiratory syncytial virus,8,1
+2025,50,2025-12-08,Lakemoor,COVID-19,15,1
+2025,50,2025-12-08,Lakemoor,Influenza,17,1
+2025,50,2025-12-08,Lakemoor,Respiratory syncytial virus,3,2
+2025,50,2025-12-09,Northreach,COVID-19,7,1
+2025,50,2025-12-08,Northreach,Influenza,5,0
+2025,50,2025-12-09,Northreach,Respiratory syncytial virus,2,1
+2025,50,2025-12-08,Southmarch,COVID-19,7,3
+2025,50,2025-12-09,Southmarch,Influenza,3,0
+2025,50,2025-12-08,Southmarch,Respiratory syncytial virus,7,1
+2025,51,2025-12-16,Eastvale,COVID-19,7,1
+2025,51,2025-12-15,Eastvale,Influenza,8,2
+2025,51,2025-12-15,Eastvale,Respiratory syncytial virus,1,0
+2025,51,2025-12-14,Lakemoor,COVID-19,9,0
+2025,51,2025-12-15,Lakemoor,Influenza,13,4
+2025,51,2025-12-15,Lakemoor,Respiratory syncytial virus,6,0
+2025,51,2025-12-15,Northreach,COVID-19,14,0
+2025,51,2025-12-16,Northreach,Influenza,9,2
+2025,51,2025-12-15,Northreach,Respiratory syncytial virus,6,1
+2025,51,2025-12-15,Southmarch,COVID-19,11,0
+2025,51,2025-12-15,Southmarch,Influenza,12,2
+2025,51,2025-12-15,Southmarch,Respiratory syncytial virus,2,1
+2025,52,2025-12-22,Eastvale,COVID-19,9,0
+2025,52,2025-12-22,Eastvale,Influenza,12,4
+2025,52,2025-12-23,Eastvale,Respiratory syncytial virus,3,0
+2025,52,2025-12-22,Lakemoor,COVID-19,13,1
+2025,52,2025-12-22,Lakemoor,Influenza,14,2
+2025,52,2025-12-22,Lakemoor,Respiratory syncytial virus,3,0
+2025,52,2025-12-22,Northreach,COVID-19,13,2
+2025,52,2025-12-22,Northreach,Influenza,16,5
+2025,52,2025-12-22,Northreach,Respiratory syncytial virus,9,3
+2025,52,2025-12-22,Southmarch,COVID-19,13,3
+2025,52,2025-12-22,Southmarch,Influenza,5,2
+2025,52,2025-12-22,Southmarch,Respiratory syncytial virus,3,0
+2025,53,2025-12-29,Eastvale,COVID-19,12,3
+2025,53,2025-12-29,Eastvale,Influenza,9,1
+2025,53,2025-12-29,Eastvale,Respiratory syncytial virus,6,2
+2025,53,2025-12-28,Lakemoor,COVID-19,11,1
+2025,53,2025-12-29,Lakemoor,Influenza,12,4
+2025,53,2025-12-31,Lakemoor,Respiratory syncytial virus,6,2
+2025,53,2025-12-29,Northreach,COVID-19,23,0
+2025,53,2025-12-29,Northreach,Influenza,12,2
+2025,53,2025-12-28,Northreach,Respiratory syncytial virus,13,3
+2025,53,2025-12-29,Southmarch,COVID-19,6,0
+2025,53,2025-12-29,Southmarch,Influenza,4,2
+2025,53,2026-01-02,Southmarch,Respiratory syncytial virus,1,0
+2026,1,2026-01-06,Eastvale,COVID-19,11,2
+2026,1,2026-01-04,Eastvale,Influenza,10,3
+2026,1,2026-01-04,Eastvale,Respiratory syncytial virus,2,1
+2026,1,2026-01-05,Lakemoor,COVID-19,8,3
+2026,1,2026-01-05,Lakemoor,Influenza,15,4
+2026,1,2026-01-05,Lakemoor,Respiratory syncytial virus,8,1
+2026,1,2026-01-05,Northreach,COVID-19,11,3
+2026,1,2026-01-05,Northreach,Influenza,8,2
+2026,1,2026-01-06,Northreach,Respiratory syncytial virus,3,0
+2026,1,2026-01-05,Southmarch,COVID-19,11,1
+2026,1,2026-01-05,Southmarch,Influenza,6,2
+2026,1,2026-01-05,Southmarch,Respiratory syncytial virus,4,1
+2026,2,2026-01-12,Eastvale,COVID-19,16,5
+2026,2,2026-01-12,Eastvale,Influenza,17,9
+2026,2,2026-01-12,Eastvale,Respiratory syncytial virus,4,1
+2026,2,2026-01-12,Lakemoor,COVID-19,19,1
+2026,2,2026-01-12,Lakemoor,Influenza,10,3
+2026,2,2026-01-12,Lakemoor,Respiratory syncytial virus,8,1
+2026,2,2026-01-12,Northreach,COVID-19,12,3
+2026,2,2026-01-13,Northreach,Influenza,10,2
+2026,2,2026-01-12,Northreach,Respiratory syncytial virus,9,3
+2026,2,2026-01-12,Southmarch,COVID-19,14,3
+2026,2,2026-01-13,Southmarch,Influenza,9,4
+2026,2,2026-01-12,Southmarch,Respiratory syncytial virus,3,3
+2026,3,2026-01-19,Eastvale,COVID-19,9,3
+2026,3,2026-01-19,Eastvale,Influenza,16,4
+2026,3,2026-01-19,Eastvale,Respiratory syncytial virus,7,3
+2026,3,2026-01-19,Lakemoor,COVID-19,20,4
+2026,3,2026-01-19,Lakemoor,Influenza,16,2
+2026,3,2026-01-20,Lakemoor,Respiratory syncytial virus,3,1
+2026,3,2026-01-19,Northreach,COVID-19,12,2
+2026,3,2026-01-19,Northreach,Influenza,14,5
+2026,3,2026-01-20,Northreach,Respiratory syncytial virus,3,0
+2026,3,2026-01-18,Southmarch,COVID-19,7,2
+2026,3,2026-01-19,Southmarch,Influenza,9,3
+2026,3,2026-01-21,Southmarch,Respiratory syncytial virus,4,0
+2026,4,2026-01-26,Eastvale,COVID-19,14,3
+2026,4,2026-01-26,Eastvale,Influenza,16,6
+2026,4,2026-01-26,Eastvale,Respiratory syncytial virus,7,3
+2026,4,2026-01-26,Lakemoor,COVID-19,13,3
+2026,4,2026-01-26,Lakemoor,Influenza,21,5
+2026,4,2026-01-26,Lakemoor,Respiratory syncytial virus,6,1
+2026,4,2026-01-26,Northreach,COVID-19,12,1
+2026,4,2026-01-28,Northreach,Influenza,4,0
+2026,4,2026-01-26,Northreach,Respiratory syncytial virus,6,3
+2026,4,2026-01-27,Southmarch,COVID-19,13,2
+2026,4,2026-01-26,Southmarch,Influenza,8,0
+2026,4,2026-01-27,Southmarch,Respiratory syncytial virus,5,4
+2026,5,2026-02-02,Eastvale,COVID-19,16,3
+2026,5,2026-02-02,Eastvale,Influenza,12,2
+2026,5,2026-02-02,Eastvale,Respiratory syncytial virus,8,4
+2026,5,2026-02-01,Lakemoor,COVID-19,18,6
+2026,5,2026-02-01,Lakemoor,Influenza,13,4
+2026,5,2026-02-02,Lakemoor,Respiratory syncytial virus,10,1
+2026,5,2026-02-02,Northreach,COVID-19,12,4
+2026,5,2026-02-02,Northreach,Influenza,8,1
+2026,5,2026-02-02,Northreach,Respiratory syncytial virus,9,2
+2026,5,2026-02-02,Southmarch,COVID-19,9,1
+2026,5,2026-02-02,Southmarch,Influenza,6,2
+2026,5,2026-02-02,Southmarch,Respiratory syncytial virus,6,2
+2026,6,2026-02-08,Eastvale,COVID-19,16,4
+2026,6,2026-02-09,Eastvale,Influenza,14,4
+2026,6,2026-02-10,Eastvale,Respiratory syncytial virus,6,0
+2026,6,2026-02-08,Lakemoor,COVID-19,13,5
+2026,6,2026-02-09,Lakemoor,Influenza,10,1
+2026,6,2026-02-08,Lakemoor,Respiratory syncytial virus,7,2
+2026,6,2026-02-09,Northreach,COVID-19,14,1
+2026,6,2026-02-09,Northreach,Influenza,12,2
+2026,6,2026-02-09,Northreach,Respiratory syncytial virus,11,1
+2026,6,2026-02-09,Southmarch,COVID-19,10,3
+2026,6,2026-02-09,Southmarch,Influenza,13,2
+2026,6,2026-02-09,Southmarch,Respiratory syncytial virus,5,1
+2026,7,2026-02-16,Eastvale,COVID-19,9,1
+2026,7,2026-02-15,Eastvale,Influenza,10,4
+2026,7,2026-02-16,Eastvale,Respiratory syncytial virus,5,1
+2026,7,2026-02-16,Lakemoor,COVID-19,16,5
+2026,7,2026-02-17,Lakemoor,Influenza,10,5
+2026,7,2026-02-16,Lakemoor,Respiratory syncytial virus,6,0
+2026,7,2026-02-16,Northreach,COVID-19,18,1
+2026,7,2026-02-16,Northreach,Influenza,15,3
+2026,7,2026-02-17,Northreach,Respiratory syncytial virus,3,1
+2026,7,2026-02-16,Southmarch,COVID-19,11,2
+2026,7,2026-02-16,Southmarch,Influenza,4,1
+2026,7,2026-02-16,Southmarch,Respiratory syncytial virus,8,1
+2026,8,2026-02-24,Eastvale,COVID-19,10,1
+2026,8,2026-02-23,Eastvale,Influenza,9,3
+2026,8,2026-02-23,Eastvale,Respiratory syncytial virus,4,0
+2026,8,2026-02-22,Lakemoor,COVID-19,11,4
+2026,8,2026-02-23,Lakemoor,Influenza,14,3
+2026,8,2026-02-23,Lakemoor,Respiratory syncytial virus,9,2
+2026,8,2026-02-23,Northreach,COVID-19,14,1
+2026,8,2026-02-23,Northreach,Influenza,10,1
+2026,8,2026-02-23,Northreach,Respiratory syncytial virus,6,2
+2026,8,2026-02-23,Southmarch,COVID-19,7,0
+2026,8,2026-02-23,Southmarch,Influenza,6,3
+2026,8,2026-02-24,Southmarch,Respiratory syncytial virus,5,0
+2026,9,2026-03-02,Eastvale,COVID-19,6,2
+2026,9,2026-03-02,Eastvale,Influenza,12,3
+2026,9,2026-03-02,Lakemoor,COVID-19,16,2
+2026,9,2026-03-02,Lakemoor,Influenza,11,1
+2026,9,2026-03-02,Lakemoor,Respiratory syncytial virus,11,2
+2026,9,2026-03-02,Northreach,COVID-19,15,4
+2026,9,2026-03-02,Northreach,Influenza,9,5
+2026,9,2026-03-02,Northreach,Respiratory syncytial virus,11,2
+2026,9,2026-03-02,Southmarch,COVID-19,10,1
+2026,9,2026-03-02,Southmarch,Influenza,10,3
+2026,9,2026-03-02,Southmarch,Respiratory syncytial virus,4,0
+2026,10,2026-03-09,Eastvale,COVID-19,7,2
+2026,10,2026-03-09,Eastvale,Influenza,9,1
+2026,10,2026-03-09,Eastvale,Respiratory syncytial virus,5,1
+2026,10,2026-03-09,Lakemoor,COVID-19,10,3
+2026,10,2026-03-09,Lakemoor,Influenza,9,3
+2026,10,2026-03-09,Lakemoor,Respiratory syncytial virus,10,2
+2026,10,2026-03-09,Northreach,COVID-19,16,3
+2026,10,2026-03-09,Northreach,Influenza,8,4
+2026,10,2026-03-10,Northreach,Respiratory syncytial virus,2,0
+2026,10,2026-03-09,Southmarch,COVID-19,11,0
+2026,10,2026-03-10,Southmarch,Influenza,6,4
+2026,10,2026-03-09,Southmarch,Respiratory syncytial virus,7,1
+2026,11,2026-03-16,Eastvale,COVID-19,14,2
+2026,11,2026-03-16,Eastvale,Influenza,10,0
+2026,11,2026-03-16,Eastvale,Respiratory syncytial virus,6,0
+2026,11,2026-03-16,Lakemoor,COVID-19,11,4
+2026,11,2026-03-15,Lakemoor,Influenza,15,3
+2026,11,2026-03-16,Lakemoor,Respiratory syncytial virus,2,0
+2026,11,2026-03-17,Northreach,COVID-19,7,1
+2026,11,2026-03-16,Northreach,Influenza,13,2
+2026,11,2026-03-19,Northreach,Respiratory syncytial virus,5,1
+2026,11,2026-03-16,Southmarch,COVID-19,9,0
+2026,11,2026-03-15,Southmarch,Influenza,8,5
+2026,11,2026-03-15,Southmarch,Respiratory syncytial virus,4,1
+2026,12,2026-03-23,Eastvale,COVID-19,8,2
+2026,12,2026-03-23,Eastvale,Influenza,13,5
+2026,12,2026-03-24,Eastvale,Respiratory syncytial virus,2,1
+2026,12,2026-03-23,Lakemoor,COVID-19,8,3
+2026,12,2026-03-23,Lakemoor,Influenza,6,3
+2026,12,2026-03-23,Lakemoor,Respiratory syncytial virus,8,1
+2026,12,2026-03-23,Northreach,COVID-19,9,0
+2026,12,2026-03-23,Northreach,Influenza,11,1
+2026,12,2026-03-24,Northreach,Respiratory syncytial virus,4,0
+2026,12,2026-03-23,Southmarch,COVID-19,6,1
+2026,12,2026-03-23,Southmarch,Influenza,9,3
+2026,12,2026-03-23,Southmarch,Respiratory syncytial virus,6,2
+2026,13,2026-03-30,Eastvale,COVID-19,10,3
+2026,13,2026-03-30,Eastvale,Influenza,10,3
+2026,13,2026-03-31,Eastvale,Respiratory syncytial virus,6,0
+2026,13,2026-03-29,Lakemoor,COVID-19,16,2
+2026,13,2026-03-30,Lakemoor,Influenza,11,2
+2026,13,2026-03-30,Lakemoor,Respiratory syncytial virus,2,0
+2026,13,2026-04-01,Northreach,COVID-19,3,1
+2026,13,2026-03-31,Northreach,Influenza,4,2
+2026,13,2026-03-31,Northreach,Respiratory syncytial virus,5,0
+2026,13,2026-03-30,Southmarch,COVID-19,7,1
+2026,13,2026-03-30,Southmarch,Influenza,2,0
+2026,13,2026-03-30,Southmarch,Respiratory syncytial virus,3,0
+2026,14,2026-04-06,Eastvale,COVID-19,5,1
+2026,14,2026-04-05,Eastvale,Influenza,9,1
+2026,14,2026-04-07,Eastvale,Respiratory syncytial virus,3,2
+2026,14,2026-04-06,Lakemoor,COVID-19,7,0
+2026,14,2026-04-06,Lakemoor,Influenza,17,1
+2026,14,2026-04-06,Lakemoor,Respiratory syncytial virus,8,1
+2026,14,2026-04-07,Northreach,COVID-19,5,0
+2026,14,2026-04-07,Northreach,Influenza,6,0
+2026,14,2026-04-08,Northreach,Respiratory syncytial virus,4,1
+2026,14,2026-04-06,Southmarch,COVID-19,6,1
+2026,14,2026-04-06,Southmarch,Influenza,6,1
+2026,14,2026-04-07,Southmarch,Respiratory syncytial virus,1,0
+2026,15,2026-04-13,Eastvale,COVID-19,8,0
+2026,15,2026-04-13,Eastvale,Influenza,7,2
+2026,15,2026-04-13,Eastvale,Respiratory syncytial virus,3,1
+2026,15,2026-04-14,Lakemoor,COVID-19,5,2
+2026,15,2026-04-12,Lakemoor,Influenza,7,1
+2026,15,2026-04-12,Lakemoor,Respiratory syncytial virus,7,0
+2026,15,2026-04-14,Northreach,COVID-19,6,1
+2026,15,2026-04-14,Northreach,Influenza,6,1
+2026,15,2026-04-14,Northreach,Respiratory syncytial virus,2,0
+2026,15,2026-04-13,Southmarch,COVID-19,6,0
+2026,15,2026-04-13,Southmarch,Influenza,6,1
+2026,15,2026-04-14,Southmarch,Respiratory syncytial virus,1,0
+2026,16,2026-04-21,Eastvale,COVID-19,6,0
+2026,16,2026-04-21,Eastvale,Influenza,6,0
+2026,16,2026-04-24,Eastvale,Respiratory syncytial virus,1,1
+2026,16,2026-04-21,Lakemoor,COVID-19,6,2
+2026,16,2026-04-20,Lakemoor,Influenza,4,1
+2026,16,2026-04-20,Lakemoor,Respiratory syncytial virus,3,0
+2026,16,2026-04-20,Northreach,COVID-19,8,3
+2026,16,2026-04-21,Northreach,Influenza,6,0
+2026,16,2026-04-20,Northreach,Respiratory syncytial virus,2,0
+2026,16,2026-04-20,Southmarch,COVID-19,5,0
+2026,16,2026-04-20,Southmarch,Influenza,11,0
+2026,16,2026-04-22,Southmarch,Respiratory syncytial virus,2,0
+2026,17,2026-04-27,Eastvale,COVID-19,4,0
+2026,17,2026-04-28,Eastvale,Influenza,2,0
+2026,17,2026-04-27,Eastvale,Respiratory syncytial virus,3,0
+2026,17,2026-04-27,Lakemoor,COVID-19,8,0
+2026,17,2026-04-27,Lakemoor,Influenza,8,3
+2026,17,2026-04-27,Lakemoor,Respiratory syncytial virus,5,1
+2026,17,2026-04-27,Northreach,COVID-19,5,0
+2026,17,2026-04-29,Northreach,Influenza,1,0
+2026,17,2026-04-28,Northreach,Respiratory syncytial virus,3,1
+2026,17,2026-04-27,Southmarch,COVID-19,5,0
+2026,17,2026-04-27,Southmarch,Influenza,5,0
+2026,17,2026-04-27,Southmarch,Respiratory syncytial virus,2,0
+2026,18,2026-05-04,Eastvale,COVID-19,5,1
+2026,18,2026-05-05,Eastvale,Respiratory syncytial virus,2,0
+2026,18,2026-05-04,Lakemoor,COVID-19,8,0
+2026,18,2026-05-06,Lakemoor,Influenza,3,0
+2026,18,2026-05-04,Lakemoor,Respiratory syncytial virus,7,0
+2026,18,2026-05-04,Northreach,COVID-19,3,1
+2026,18,2026-05-05,Northreach,Influenza,2,0
+2026,18,2026-05-04,Southmarch,COVID-19,3,0
+2026,18,2026-05-07,Southmarch,Influenza,1,0
+2026,18,2026-05-04,Southmarch,Respiratory syncytial virus,2,1
+2026,19,2026-05-11,Eastvale,COVID-19,10,2
+2026,19,2026-05-11,Eastvale,Influenza,7,2
+2026,19,2026-05-11,Eastvale,Respiratory syncytial virus,1,0
+2026,19,2026-05-11,Lakemoor,COVID-19,4,0
+2026,19,2026-05-12,Lakemoor,Influenza,6,2
+2026,19,2026-05-11,Lakemoor,Respiratory syncytial virus,2,1
+2026,19,2026-05-13,Northreach,COVID-19,3,0
+2026,19,2026-05-11,Northreach,Influenza,2,1
+2026,19,2026-05-13,Northreach,Respiratory syncytial virus,1,0
+2026,19,2026-05-11,Southmarch,COVID-19,4,0
+2026,19,2026-05-14,Southmarch,Influenza,2,1
+2026,19,2026-05-12,Southmarch,Respiratory syncytial virus,1,0
+2026,20,2026-05-20,Eastvale,COVID-19,1,0
+2026,20,2026-05-17,Eastvale,Influenza,2,1
+2026,20,2026-05-18,Lakemoor,COVID-19,7,1
+2026,20,2026-05-18,Lakemoor,Influenza,2,1
+2026,20,2026-05-17,Lakemoor,Respiratory syncytial virus,5,0
+2026,20,2026-05-21,Northreach,COVID-19,1,1
+2026,20,2026-05-19,Northreach,Influenza,2,0
+2026,20,2026-05-18,Northreach,Respiratory syncytial virus,3,0
+2026,20,2026-05-18,Southmarch,COVID-19,5,1
+2026,20,2026-05-20,Southmarch,Influenza,3,0
+2026,21,2026-05-26,Eastvale,COVID-19,7,0
+2026,21,2026-05-25,Eastvale,Influenza,4,0
+2026,21,2026-05-28,Eastvale,Respiratory syncytial virus,1,1
+2026,21,2026-05-25,Lakemoor,COVID-19,5,0
+2026,21,2026-05-26,Lakemoor,Influenza,5,0
+2026,21,2026-05-25,Lakemoor,Respiratory syncytial virus,4,0
+2026,21,2026-05-27,Northreach,COVID-19,1,0
+2026,21,2026-05-25,Northreach,Influenza,5,2
+2026,21,2026-05-28,Northreach,Respiratory syncytial virus,1,0
+2026,21,2026-05-28,Southmarch,COVID-19,1,1
+2026,21,2026-05-28,Southmarch,Influenza,2,0
+2026,21,2026-05-29,Southmarch,Respiratory syncytial virus,1,0
+2026,22,2026-06-01,Eastvale,COVID-19,2,1
+2026,22,2026-06-01,Eastvale,Influenza,4,0
+2026,22,2026-06-01,Eastvale,Respiratory syncytial virus,3,1
+2026,22,2026-06-01,Lakemoor,COVID-19,4,0
+2026,22,2026-06-02,Lakemoor,Influenza,1,0
+2026,22,2026-06-02,Lakemoor,Respiratory syncytial virus,1,0
+2026,22,2026-06-02,Northreach,COVID-19,4,0
+2026,22,2026-06-01,Northreach,Influenza,2,0
+2026,22,2026-06-01,Northreach,Respiratory syncytial virus,2,0
+2026,22,2026-06-01,Southmarch,COVID-19,2,0
+2026,22,2026-06-03,Southmarch,Influenza,1,0
+2026,22,2026-06-01,Southmarch,Respiratory syncytial virus,2,0
+2026,23,2026-06-11,Eastvale,Influenza,2,0
+2026,23,2026-06-11,Eastvale,Respiratory syncytial virus,1,0
+2026,23,2026-06-08,Lakemoor,COVID-19,4,1
+2026,23,2026-06-08,Lakemoor,Influenza,3,0
+2026,23,2026-06-10,Lakemoor,Respiratory syncytial virus,5,0
+2026,23,2026-06-08,Northreach,COVID-19,2,0
+2026,23,2026-06-09,Northreach,Influenza,3,0
+2026,23,2026-06-08,Northreach,Respiratory syncytial virus,2,0
+2026,23,2026-06-08,Southmarch,COVID-19,2,0
+2026,23,2026-06-08,Southmarch,Influenza,2,0
+2026,23,2026-06-10,Southmarch,Respiratory syncytial virus,2,0
+2026,24,2026-06-15,Eastvale,COVID-19,6,0
+2026,24,2026-06-15,Eastvale,Influenza,2,0
+2026,24,2026-06-15,Eastvale,Respiratory syncytial virus,2,0
+2026,24,2026-06-15,Lakemoor,COVID-19,2,0
+2026,24,2026-06-15,Lakemoor,Influenza,3,0
+2026,24,2026-06-15,Lakemoor,Respiratory syncytial virus,5,0
+2026,24,2026-06-18,Northreach,COVID-19,3,1
+2026,24,2026-06-19,Northreach,Influenza,1,0
+2026,24,2026-06-17,Northreach,Respiratory syncytial virus,1,0
+2026,24,2026-06-15,Southmarch,COVID-19,2,0
+2026,24,2026-06-15,Southmarch,Influenza,3,1
+2026,25,2026-06-24,Eastvale,COVID-19,1,0
+2026,25,2026-06-23,Eastvale,Influenza,3,0
+2026,25,2026-06-23,Eastvale,Respiratory syncytial virus,1,0
+2026,25,2026-06-22,Lakemoor,COVID-19,6,0
+2026,25,2026-06-22,Lakemoor,Influenza,4,0
+2026,25,2026-06-23,Lakemoor,Respiratory syncytial virus,2,0
+2026,25,2026-06-22,Northreach,COVID-19,3,1
+2026,25,2026-06-23,Northreach,Influenza,2,0
+2026,25,2026-06-24,Southmarch,COVID-19,1,0
+2026,26,2026-06-29,Eastvale,COVID-19,1,0
+2026,26,2026-07-03,Eastvale,Respiratory syncytial virus,1,0
+2026,26,2026-07-01,Lakemoor,COVID-19,1,0
+2026,26,2026-07-01,Lakemoor,Influenza,2,0
+2026,26,2026-06-30,Lakemoor,Respiratory syncytial virus,2,0
+2026,26,2026-06-30,Northreach,Influenza,5,0
+2026,26,2026-06-29,Southmarch,COVID-19,1,0
+2026,26,2026-06-29,Southmarch,Influenza,4,2
+2026,27,2026-07-06,Eastvale,COVID-19,2,0
+2026,27,2026-07-06,Eastvale,Influenza,3,0
+2026,27,2026-07-06,Lakemoor,COVID-19,2,0
+2026,27,2026-07-05,Lakemoor,Influenza,2,0
+2026,27,2026-07-11,Lakemoor,Respiratory syncytial virus,1,0
+2026,27,2026-07-07,Northreach,COVID-19,1,0
+2026,27,2026-07-10,Northreach,Influenza,1,0
+2026,27,2026-07-08,Southmarch,COVID-19,2,0
+2026,27,2026-07-06,Southmarch,Influenza,2,0
+2026,28,2026-07-13,Lakemoor,COVID-19,1,0
+2026,28,2026-07-14,Lakemoor,Influenza,1,0
+2026,28,2026-07-14,Lakemoor,Respiratory syncytial virus,1,0
+2026,28,2026-07-17,Northreach,COVID-19,1,0
+2026,28,2026-07-13,Northreach,Influenza,2,0
+2026,28,2026-07-16,Northreach,Respiratory syncytial virus,1,0
+2026,29,2026-07-24,Eastvale,Influenza,1,0
+2026,29,2026-07-20,Eastvale,Respiratory syncytial virus,2,0
+2026,29,2026-07-20,Lakemoor,Influenza,1,0
+2026,29,2026-07-20,Northreach,COVID-19,6,1
+2026,29,2026-07-24,Northreach,Influenza,2,0
+2026,30,2026-07-28,Eastvale,COVID-19,2,0
+2026,30,2026-07-29,Eastvale,Influenza,2,1
+2026,30,2026-07-27,Eastvale,Respiratory syncytial virus,1,0
+2026,30,2026-07-29,Lakemoor,COVID-19,2,0
+2026,30,2026-07-29,Northreach,Influenza,1,0
+2026,30,2026-07-27,Southmarch,Influenza,1,0
+2026,30,2026-07-28,Southmarch,Respiratory syncytial virus,1,0
+2026,31,2026-08-06,Eastvale,COVID-19,1,0
+2026,31,2026-08-04,Lakemoor,COVID-19,3,0
+2026,31,2026-08-03,Lakemoor,Influenza,2,0
+2026,31,2026-08-03,Lakemoor,Respiratory syncytial virus,1,0
+2026,31,2026-08-05,Northreach,COVID-19,4,0
+2026,31,2026-08-03,Northreach,Influenza,1,0
+2026,31,2026-08-03,Northreach,Respiratory syncytial virus,1,0
+2026,31,2026-08-05,Southmarch,COVID-19,1,0
+2026,31,2026-08-06,Southmarch,Influenza,1,0
+2026,32,2026-08-11,Eastvale,Influenza,2,0
+2026,32,2026-08-10,Lakemoor,COVID-19,2,1
+2026,32,2026-08-11,Lakemoor,Influenza,2,0
+2026,32,2026-08-12,Lakemoor,Respiratory syncytial virus,2,1
+2026,32,2026-08-13,Northreach,Influenza,1,0
+2026,32,2026-08-10,Northreach,Respiratory syncytial virus,1,0
+2026,32,2026-08-12,Southmarch,COVID-19,2,0
+2026,32,2026-08-11,Southmarch,Influenza,1,0
+2026,33,2026-08-18,Eastvale,COVID-19,2,0
+2026,33,2026-08-20,Eastvale,Influenza,1,0
+2026,33,2026-08-18,Lakemoor,COVID-19,1,0
+2026,33,2026-08-17,Lakemoor,Influenza,2,0
+2026,33,2026-08-21,Lakemoor,Respiratory syncytial virus,1,0
+2026,33,2026-08-17,Northreach,COVID-19,2,0
+2026,33,2026-08-18,Northreach,Influenza,2,0
+2026,33,2026-08-17,Southmarch,Respiratory syncytial virus,1,0
+2026,34,2026-08-27,Eastvale,COVID-19,1,0
+2026,34,2026-08-24,Lakemoor,COVID-19,4,0
+2026,34,2026-08-26,Lakemoor,Influenza,1,0
+2026,34,2026-08-23,Lakemoor,Respiratory syncytial virus,3,0
+2026,34,2026-08-26,Northreach,COVID-19,2,0
+2026,34,2026-08-25,Northreach,Influenza,2,0
+2026,34,2026-08-25,Southmarch,COVID-19,2,0
+2026,34,2026-08-24,Southmarch,Influenza,4,0
+2026,35,2026-08-31,Eastvale,Influenza,6,0
+2026,35,2026-09-02,Lakemoor,COVID-19,5,0
+2026,35,2026-09-02,Lakemoor,Influenza,3,0
+2026,35,2026-08-31,Northreach,COVID-19,4,1
+2026,35,2026-09-02,Northreach,Influenza,2,0
+2026,35,2026-09-01,Northreach,Respiratory syncytial virus,1,0
+2026,35,2026-08-31,Southmarch,COVID-19,4,0
+2026,35,2026-09-04,Southmarch,Respiratory syncytial virus,1,0
+2026,36,2026-09-08,Eastvale,COVID-19,6,0
+2026,36,2026-09-07,Eastvale,Influenza,3,0
+2026,36,2026-09-07,Eastvale,Respiratory syncytial virus,3,1
+2026,36,2026-09-07,Lakemoor,COVID-19,5,0
+2026,36,2026-09-08,Lakemoor,Influenza,6,0
+2026,36,2026-09-11,Lakemoor,Respiratory syncytial virus,1,0
+2026,36,2026-09-09,Northreach,COVID-19,1,0
+2026,36,2026-09-08,Northreach,Influenza,3,0
+2026,36,2026-09-09,Northreach,Respiratory syncytial virus,1,0
+2026,36,2026-09-10,Southmarch,COVID-19,1,0
+2026,36,2026-09-09,Southmarch,Respiratory syncytial virus,1,0
+2026,37,2026-09-15,Eastvale,COVID-19,2,0
+2026,37,2026-09-18,Eastvale,Influenza,2,0
+2026,37,2026-09-13,Eastvale,Respiratory syncytial virus,3,1
+2026,37,2026-09-14,Lakemoor,COVID-19,5,1
+2026,37,2026-09-15,Lakemoor,Influenza,3,1
+2026,37,2026-09-17,Lakemoor,Respiratory syncytial virus,1,0
+2026,37,2026-09-15,Northreach,COVID-19,1,0
+2026,37,2026-09-14,Northreach,Influenza,3,0
+2026,37,2026-09-15,Northreach,Respiratory syncytial virus,1,0
+2026,37,2026-09-16,Southmarch,COVID-19,1,0
+2026,37,2026-09-16,Southmarch,Influenza,1,0
+2026,38,2026-09-22,Eastvale,COVID-19,1,1
+2026,38,2026-09-24,Eastvale,Influenza,2,0
+2026,38,2026-09-21,Eastvale,Respiratory syncytial virus,3,0
+2026,38,2026-09-21,Lakemoor,COVID-19,7,0
+2026,38,2026-09-21,Lakemoor,Influenza,6,0
+2026,38,2026-09-22,Lakemoor,Respiratory syncytial virus,4,0
+2026,38,2026-09-24,Northreach,COVID-19,1,0
+2026,38,2026-09-21,Northreach,Influenza,7,0
+2026,38,2026-09-21,Northreach,Respiratory syncytial virus,5,0
+2026,38,2026-09-21,Southmarch,COVID-19,1,0
+2026,38,2026-09-23,Southmarch,Influenza,4,0
+2026,38,2026-09-22,Southmarch,Respiratory syncytial virus,1,0
+2026,39,2026-09-29,Eastvale,COVID-19,6,0
+2026,39,2026-09-28,Eastvale,Influenza,6,0
+2026,39,2026-09-28,Lakemoor,COVID-19,8,0
+2026,39,2026-09-28,Lakemoor,Influenza,4,0
+2026,39,2026-09-28,Northreach,COVID-19,5,1
+2026,39,2026-09-30,Northreach,Influenza,5,0
+2026,39,2026-09-29,Northreach,Respiratory syncytial virus,1,0
+2026,39,2026-09-28,Southmarch,COVID-19,3,0
+2026,39,2026-09-28,Southmarch,Influenza,6,0
+2026,39,2026-09-30,Southmarch,Respiratory syncytial virus,2,0
+2026,40,2026-10-06,Eastvale,COVID-19,7,0
+2026,40,2026-10-05,Eastvale,Influenza,2,1
+2026,40,2026-10-05,Eastvale,Respiratory syncytial virus,2,0
+2026,40,2026-10-05,Lakemoor,COVID-19,8,2
+2026,40,2026-10-06,Lakemoor,Influenza,8,1
+2026,40,2026-10-05,Lakemoor,Respiratory syncytial virus,3,0
+2026,40,2026-10-05,Northreach,COVID-19,6,3
+2026,40,2026-10-05,Northreach,Influenza,5,1
+2026,40,2026-10-07,Northreach,Respiratory syncytial virus,3,0
+2026,40,2026-10-07,Southmarch,COVID-19,3,0
+2026,40,2026-10-06,Southmarch,Influenza,5,1
+2026,41,2026-10-11,Eastvale,COVID-19,7,1
+2026,41,2026-10-12,Eastvale,Influenza,6,0
+2026,41,2026-10-12,Eastvale,Respiratory syncytial virus,5,0
+2026,41,2026-10-12,Lakemoor,COVID-19,7,1
+2026,41,2026-10-12,Lakemoor,Influenza,7,1
+2026,41,2026-10-12,Lakemoor,Respiratory syncytial virus,5,1
+2026,41,2026-10-11,Northreach,COVID-19,5,0
+2026,41,2026-10-13,Northreach,Influenza,2,0
+2026,41,2026-10-12,Southmarch,COVID-19,5,1
+2026,41,2026-10-12,Southmarch,Influenza,5,0
+2026,42,2026-10-19,Eastvale,COVID-19,4,0
+2026,42,2026-10-22,Eastvale,Influenza,2,0
+2026,42,2026-10-19,Eastvale,Respiratory syncytial virus,2,0
+2026,42,2026-10-20,Lakemoor,COVID-19,5,0
+2026,42,2026-10-19,Lakemoor,Influenza,11,0
+2026,42,2026-10-20,Lakemoor,Respiratory syncytial virus,4,0
+2026,42,2026-10-21,Northreach,COVID-19,4,0
+2026,42,2026-10-19,Northreach,Influenza,6,2
+2026,42,2026-10-19,Northreach,Respiratory syncytial virus,7,0
+2026,42,2026-10-18,Southmarch,COVID-19,5,0
+2026,42,2026-10-19,Southmarch,Influenza,6,0
+2026,42,2026-10-18,Southmarch,Respiratory syncytial virus,3,1
+2026,43,2026-10-26,Eastvale,COVID-19,7,0
+2026,43,2026-10-29,Eastvale,Influenza,2,0
+2026,43,2026-10-27,Eastvale,Respiratory syncytial virus,4,1
+2026,43,2026-10-26,Lakemoor,COVID-19,8,1
+2026,43,2026-10-26,Lakemoor,Influenza,4,0
+2026,43,2026-10-27,Lakemoor,Respiratory syncytial virus,2,0
+2026,43,2026-10-25,Northreach,COVID-19,11,0
+2026,43,2026-10-26,Northreach,Influenza,8,1
+2026,43,2026-10-28,Northreach,Respiratory syncytial virus,2,0
+2026,43,2026-10-26,Southmarch,COVID-19,6,1
+2026,43,2026-10-26,Southmarch,Influenza,3,0
+2026,43,2026-10-27,Southmarch,Respiratory syncytial virus,4,1
+2026,44,2026-11-02,Eastvale,COVID-19,9,1
+2026,44,2026-11-04,Eastvale,Influenza,3,0
+2026,44,2026-11-03,Eastvale,Respiratory syncytial virus,4,1
+2026,44,2026-11-01,Lakemoor,COVID-19,8,1
+2026,44,2026-11-02,Lakemoor,Influenza,8,0
+2026,44,2026-11-02,Lakemoor,Respiratory syncytial virus,3,0
+2026,44,2026-11-02,Northreach,COVID-19,7,0
+2026,44,2026-11-02,Northreach,Influenza,9,1
+2026,44,2026-11-02,Northreach,Respiratory syncytial virus,3,0
+2026,44,2026-11-03,Southmarch,COVID-19,4,2
+2026,44,2026-11-02,Southmarch,Influenza,2,1
+2026,44,2026-11-04,Southmarch,Respiratory syncytial virus,1,0
+2026,45,2026-11-09,Eastvale,COVID-19,15,2
+2026,45,2026-11-11,Eastvale,Influenza,8,0
+2026,45,2026-11-10,Eastvale,Respiratory syncytial virus,4,0
+2026,45,2026-11-09,Lakemoor,COVID-19,11,1
+2026,45,2026-11-09,Lakemoor,Influenza,12,2
+2026,45,2026-11-09,Lakemoor,Respiratory syncytial virus,4,0
+2026,45,2026-11-09,Northreach,COVID-19,9,1
+2026,45,2026-11-09,Northreach,Influenza,10,0
+2026,45,2026-11-09,Northreach,Respiratory syncytial virus,2,0
+2026,45,2026-11-09,Southmarch,COVID-19,5,0
+2026,45,2026-11-09,Southmarch,Influenza,9,2
+2026,45,2026-11-10,Southmarch,Respiratory syncytial virus,4,0
+2026,46,2026-11-16,Eastvale,COVID-19,9,1
+2026,46,2026-11-17,Eastvale,Influenza,8,1
+2026,46,2026-11-17,Eastvale,Respiratory syncytial virus,1,0
+2026,46,2026-11-16,Lakemoor,COVID-19,16,3
+2026,46,2026-11-16,Lakemoor,Influenza,10,1
+2026,46,2026-11-19,Lakemoor,Respiratory syncytial virus,4,0
+2026,46,2026-11-17,Northreach,COVID-19,3,0
+2026,46,2026-11-16,Northreach,Influenza,11,3
+2026,46,2026-11-15,Northreach,Respiratory syncytial virus,7,3
+2026,46,2026-11-15,Southmarch,COVID-19,10,1
+2026,46,2026-11-15,Southmarch,Influenza,9,3
+2026,46,2026-11-16,Southmarch,Respiratory syncytial virus,5,0
+2026,47,2026-11-22,Eastvale,COVID-19,10,2
+2026,47,2026-11-23,Eastvale,Influenza,6,0
+2026,47,2026-11-23,Eastvale,Respiratory syncytial virus,5,1
+2026,47,2026-11-23,Lakemoor,COVID-19,10,0
+2026,47,2026-11-23,Lakemoor,Influenza,10,1
+2026,47,2026-11-22,Lakemoor,Respiratory syncytial virus,5,0
+2026,47,2026-11-23,Northreach,COVID-19,12,1
+2026,47,2026-11-23,Northreach,Influenza,9,1
+2026,47,2026-11-23,Northreach,Respiratory syncytial virus,6,0
+2026,47,2026-11-22,Southmarch,COVID-19,10,2
+2026,47,2026-11-22,Southmarch,Influenza,5,0
+2026,47,2026-11-24,Southmarch,Respiratory syncytial virus,3,1
+2026,48,2026-11-30,Eastvale,COVID-19,2,1
+2026,48,2026-11-30,Lakemoor,COVID-19,1,0
+2026,48,2026-11-29,Lakemoor,Respiratory syncytial virus,1,0
+2026,48,2026-11-30,Northreach,Influenza,1,0
+2026,48,2026-11-29,Southmarch,COVID-19,1,0
+2026,48,2026-11-30,Southmarch,Influenza,1,0
+2026,48,2026-11-29,Southmarch,Respiratory syncytial virus,1,0

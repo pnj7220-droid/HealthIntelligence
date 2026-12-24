@@ -1,0 +1,16 @@
+Site,PeriodStart,PeriodEnd,InfectionCode,IndexCases,InterviewedPct,PartnersNamed,NotifiedPct,TestedPct,TreatedPct
+All sites,2024-01-01,2026-11-30,HIV,45,,73,78.1,64.9,48.6
+All sites,2024-01-01,2026-11-30,NG,690,77.5,923,74.2,67.3,37.3
+All sites,2024-01-01,2026-11-30,SYPH,298,77.2,382,72.8,66.9,42.5
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,HIV,14,100.0,22,,,
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,NG,348,77.6,457,74.8,67.0,37.1
+Kestrel Bay Public health clinic,2024-01-01,2026-11-30,SYPH,138,75.4,173,76.9,66.2,44.3
+Pinecrest Mobile unit,2024-01-01,2026-11-30,HIV,,,,,,
+Pinecrest Mobile unit,2024-01-01,2026-11-30,NG,67,74.6,98,71.4,71.4,34.0
+Pinecrest Mobile unit,2024-01-01,2026-11-30,SYPH,30,,37,,,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,HIV,24,,37,67.6,,
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,NG,257,78.2,347,74.4,67.4,39.7
+Sable Ridge Public health clinic,2024-01-01,2026-11-30,SYPH,121,76.0,157,69.4,65.1,42.3
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,HIV,,,12,,,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,NG,18,,21,,,
+Yarrow Heights Telehealth hub,2024-01-01,2026-11-30,SYPH,,,15,,,

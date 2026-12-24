@@ -1,0 +1,41 @@
+BatchId,EntityName,RuleCode,RuleName,QualityDimension,Severity,RecordsTested,RecordsFailed,FailureRatePct,ThresholdPct,RuleStatus,StewardRole
+1,Diagnosis,DIA-01,Duplicate diagnosis code in extract,Uniqueness,Reject,13908,150,1.079,1.0,Breach,Clinical data steward
+1,Diagnosis,DIA-02,Encounter not found,Consistency,Reject,13908,53,0.381,0.5,Within,Clinical data steward
+1,Encounter,ENC-01,Encounter code missing,Completeness,Reject,96248,90,0.094,0.25,Within,Clinical data steward
+1,Encounter,ENC-02,Duplicate encounter code in extract,Uniqueness,Reject,96248,420,0.436,0.5,Within,Clinical data steward
+1,Encounter,ENC-03,Encounter date invalid or outside calendar,Validity,Reject,96248,110,0.114,0.25,Within,Clinical data steward
+1,Encounter,ENC-04,Patient not found,Consistency,Reject,96248,75,0.078,0.25,Within,Clinical data steward
+1,Encounter,ENC-05,Facility not found,Consistency,Reject,96248,50,0.052,0.25,Within,Clinical data steward
+1,Encounter,ENC-06,Visit type missing,Completeness,Warn,96248,640,0.665,1.0,Within,Clinical data steward
+1,Laboratory,LAB-01,Duplicate laboratory code in extract,Uniqueness,Reject,51280,260,0.507,0.75,Within,Laboratory data steward
+1,Laboratory,LAB-02,Encounter not found,Consistency,Reject,51280,188,0.367,0.5,Within,Laboratory data steward
+1,Laboratory,LAB-03,Result text not in the result code map,Validity,Warn,51280,130,0.254,0.5,Within,Laboratory data steward
+1,Laboratory,LAB-04,Result date earlier than collection date,Consistency,Warn,51280,95,0.185,0.25,Within,Laboratory data steward
+1,Laboratory,LAB-05,Collection date missing or invalid,Validity,Reject,51280,55,0.107,0.25,Within,Laboratory data steward
+1,Patient,PAT-01,Duplicate patient code in extract,Uniqueness,Reject,22196,60,0.27,0.5,Within,Registration data steward
+1,Patient,PAT-02,"Birth date missing, invalid or in the future",Validity,Warn,22196,45,0.203,0.5,Within,Registration data steward
+1,Patient,PAT-03,Race or ethnicity missing,Completeness,Warn,22196,520,2.343,2.0,Breach,Registration data steward
+1,Patient,PAT-04,Area code not found in geography,Consistency,Warn,22196,40,0.18,0.5,Within,Registration data steward
+1,Referral,REF-01,Encounter not found,Consistency,Reject,2812,13,0.462,0.5,Within,Care coordination steward
+1,Referral,REF-02,Linkage date earlier than referral date,Consistency,Warn,2812,35,1.245,1.0,Breach,Care coordination steward
+1,Treatment,TRT-01,Encounter not found,Consistency,Reject,2229,12,0.538,0.5,Breach,Care coordination steward
+2,Diagnosis,DIA-01,Duplicate diagnosis code in extract,Uniqueness,Reject,547,12,2.194,1.0,Breach,Clinical data steward
+2,Diagnosis,DIA-02,Encounter not found,Consistency,Reject,547,3,0.548,0.5,Breach,Clinical data steward
+2,Encounter,ENC-01,Encounter code missing,Completeness,Reject,4206,7,0.166,0.25,Within,Clinical data steward
+2,Encounter,ENC-02,Duplicate encounter code in extract,Uniqueness,Reject,4206,34,0.808,0.5,Breach,Clinical data steward
+2,Encounter,ENC-03,Encounter date invalid or outside calendar,Validity,Reject,4206,9,0.214,0.25,Within,Clinical data steward
+2,Encounter,ENC-04,Patient not found,Consistency,Reject,4206,6,0.143,0.25,Within,Clinical data steward
+2,Encounter,ENC-05,Facility not found,Consistency,Reject,4206,4,0.095,0.25,Within,Clinical data steward
+2,Encounter,ENC-06,Visit type missing,Completeness,Warn,4206,51,1.213,1.0,Breach,Clinical data steward
+2,Laboratory,LAB-01,Duplicate laboratory code in extract,Uniqueness,Reject,2245,21,0.935,0.75,Breach,Laboratory data steward
+2,Laboratory,LAB-02,Encounter not found,Consistency,Reject,2245,11,0.49,0.5,Within,Laboratory data steward
+2,Laboratory,LAB-03,Result text not in the result code map,Validity,Warn,2245,10,0.445,0.5,Within,Laboratory data steward
+2,Laboratory,LAB-04,Result date earlier than collection date,Consistency,Warn,2245,8,0.356,0.25,Breach,Laboratory data steward
+2,Laboratory,LAB-05,Collection date missing or invalid,Validity,Reject,2245,4,0.178,0.25,Within,Laboratory data steward
+2,Patient,PAT-01,Duplicate patient code in extract,Uniqueness,Reject,1700,5,0.294,0.5,Within,Registration data steward
+2,Patient,PAT-02,"Birth date missing, invalid or in the future",Validity,Warn,1700,4,0.235,0.5,Within,Registration data steward
+2,Patient,PAT-03,Race or ethnicity missing,Completeness,Warn,1700,42,2.471,2.0,Breach,Registration data steward
+2,Patient,PAT-04,Area code not found in geography,Consistency,Warn,1700,3,0.176,0.5,Within,Registration data steward
+2,Referral,REF-01,Encounter not found,Consistency,Reject,167,1,0.599,0.5,Breach,Care coordination steward
+2,Referral,REF-02,Linkage date earlier than referral date,Consistency,Warn,167,3,1.796,1.0,Breach,Care coordination steward
+2,Treatment,TRT-01,Encounter not found,Consistency,Reject,214,2,0.935,0.5,Breach,Care coordination steward

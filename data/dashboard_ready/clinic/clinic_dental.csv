@@ -1,0 +1,16 @@
+Site,PeriodStart,PeriodEnd,MeasureOrder,MeasureName,Eligible,Met,MetPct
+All sites,2025-12-01,2026-11-30,1,Visits for urgent pain or swelling,992,195,19.7
+All sites,2025-12-01,2026-11-30,2,Untreated decay found,992,384,38.7
+All sites,2025-12-01,2026-11-30,3,Treatment plan completed within 90 days,283,163,57.6
+All sites,2025-12-01,2026-11-30,4,"Fluoride applied, under age 18",99,80,80.8
+All sites,2025-12-01,2026-11-30,5,Tobacco counseling given,992,554,55.8
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,1,Visits for urgent pain or swelling,480,102,21.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,2,Untreated decay found,480,178,37.1
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,3,Treatment plan completed within 90 days,138,76,55.1
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,4,"Fluoride applied, under age 18",47,,
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,5,Tobacco counseling given,480,264,55.0
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,1,Visits for urgent pain or swelling,512,93,18.2
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,2,Untreated decay found,512,206,40.2
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,3,Treatment plan completed within 90 days,145,87,60.0
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,4,"Fluoride applied, under age 18",52,,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,5,Tobacco counseling given,512,290,56.6

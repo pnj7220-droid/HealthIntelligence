@@ -1,0 +1,11 @@
+analysis,term,scale,estimate,std_error,ci_low,ci_high,exp_estimate,exp_low,exp_high,built_in_value,interval_contains_truth
+Positivity by deprivation,CKD,log odds,0.15177,0.03119,0.09063,0.21291,1.1639,1.09487,1.23728,0.15,True
+Positivity by deprivation,COV,log odds,0.01688,0.02574,-0.03357,0.06733,1.01702,0.96698,1.06965,0.05,True
+Positivity by deprivation,DM2,log odds,0.15374,0.02218,0.11026,0.19721,1.16618,1.11657,1.218,0.18,True
+Positivity by deprivation,FLU,log odds,0.07311,0.0263,0.02157,0.12465,1.07585,1.0218,1.13275,0.05,True
+Positivity by deprivation,HCV,log odds,0.30451,0.04423,0.21781,0.39121,1.35596,1.24335,1.47877,0.3,True
+Positivity by deprivation,LTB,log odds,0.22589,0.04055,0.14641,0.30537,1.25344,1.15768,1.35713,0.22,True
+Positivity by deprivation,PBB,log odds,0.36896,0.04282,0.28504,0.45288,1.44623,1.32981,1.57284,0.35,True
+Positivity by deprivation,RSV,log odds,0.01777,0.03659,-0.05394,0.08947,1.01793,0.94749,1.0936,0.05,True
+Navigation program,"hazard ratio, site by period",log hazard,0.4878,0.08272,0.32567,0.64993,1.62873,1.38496,1.9154,0.47,True
+Navigation program,pre period trend difference per year,log hazard,0.10502,0.06219,-0.01687,0.22691,1.11073,0.98327,1.25471,0.0,True

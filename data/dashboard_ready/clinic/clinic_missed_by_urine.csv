@@ -1,0 +1,11 @@
+Site,PeriodStart,PeriodEnd,InfectionCode,TestedAtBoth,WithInfection,MissedByUrineOnly,MissedPct
+All sites,2025-12-01,2026-11-30,CT,2074,289,153,52.9
+All sites,2025-12-01,2026-11-30,NG,2043,210,124,59.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,CT,1006,143,76,53.1
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,NG,957,103,57,55.3
+Pinecrest Mobile unit,2025-12-01,2026-11-30,CT,229,40,21,52.5
+Pinecrest Mobile unit,2025-12-01,2026-11-30,NG,231,25,,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,CT,802,100,53,53.0
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,NG,815,76,45,59.2
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,CT,36,,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,NG,43,,,

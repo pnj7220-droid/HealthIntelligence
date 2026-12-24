@@ -1,0 +1,11 @@
+Site,PeriodStart,PeriodEnd,BatchId,RuleCode,RuleName,QualityDimension,Severity,RecordsTested,RecordsFailed,FailureRatePct,ThresholdPct,RuleStatus
+All sites,2025-12-01,2026-11-30,101,CLN-01,Duplicate record code in extract,Uniqueness,Reject,293878,327,0.11,0.5,Within
+All sites,2025-12-01,2026-11-30,101,CLN-02,Patient not found,Consistency,Reject,214429,237,0.11,0.25,Within
+All sites,2025-12-01,2026-11-30,101,CLN-03,Site or service not found,Consistency,Reject,229786,129,0.06,0.25,Within
+All sites,2025-12-01,2026-11-30,101,CLN-04,"Main date missing, invalid or in the future",Validity,Reject,235330,131,0.06,0.25,Within
+All sites,2025-12-01,2026-11-30,101,CLN-05,Visit times out of order,Consistency,Warn,46051,51,0.11,0.25,Within
+All sites,2025-12-01,2026-11-30,101,CLN-06,Survey score outside 1 to 5,Validity,Reject,44533,49,0.11,0.25,Within
+All sites,2025-12-01,2026-11-30,101,CLN-07,Result dated before collection,Consistency,Warn,98412,109,0.11,0.25,Within
+All sites,2025-12-01,2026-11-30,101,CLN-08,Survey invitation not found,Consistency,Reject,44533,36,0.08,0.5,Within
+All sites,2025-12-01,2026-11-30,101,CLN-09,Birth date missing or invalid,Validity,Warn,14015,20,0.14,0.5,Within
+All sites,2025-12-01,2026-11-30,101,CLN-10,Area code not found,Consistency,Warn,14015,15,0.11,0.5,Within

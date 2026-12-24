@@ -1,0 +1,9 @@
+ConditionCode,ConditionName,ConditionGroup,ICD10Code,IsReportable,TargetTurnaroundDays
+FLU,Influenza,Respiratory,J11.1,1,2
+COV,COVID-19,Respiratory,U07.1,1,2
+RSV,Respiratory syncytial virus,Respiratory,B97.4,0,2
+HCV,"Hepatitis C, chronic",Infectious,B18.2,1,5
+LTB,Latent tuberculosis infection,Infectious,Z22.7,0,4
+PBB,Elevated blood lead level,Environmental,R78.71,1,5
+DM2,Type 2 diabetes mellitus,Chronic,E11.9,0,3
+CKD,Chronic kidney disease,Chronic,N18.9,0,3

@@ -1,0 +1,26 @@
+Site,PeriodStart,PeriodEnd,BandOrder,DaysWaited,BookedVisits,NoShowPct
+All sites,2025-12-01,2026-11-30,1,0 to 1 day,885,11.3
+All sites,2025-12-01,2026-11-30,2,2 to 7 days,4254,12.8
+All sites,2025-12-01,2026-11-30,3,8 to 14 days,2464,15.5
+All sites,2025-12-01,2026-11-30,4,15 to 28 days,1511,20.7
+All sites,2025-12-01,2026-11-30,5,More than 28 days,691,38.1
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,1,0 to 1 day,642,11.7
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,2,2 to 7 days,1783,12.1
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,3,8 to 14 days,1135,14.4
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,4,15 to 28 days,728,22.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,5,More than 28 days,317,39.1
+Pinecrest Mobile unit,2025-12-01,2026-11-30,1,0 to 1 day,51,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,2,2 to 7 days,476,12.8
+Pinecrest Mobile unit,2025-12-01,2026-11-30,3,8 to 14 days,218,17.4
+Pinecrest Mobile unit,2025-12-01,2026-11-30,4,15 to 28 days,93,20.4
+Pinecrest Mobile unit,2025-12-01,2026-11-30,5,More than 28 days,16,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,1,0 to 1 day,190,8.9
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,2,2 to 7 days,1817,13.3
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,3,8 to 14 days,978,15.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,4,15 to 28 days,642,18.4
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,5,More than 28 days,345,37.7
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,1,0 to 1 day,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,2,2 to 7 days,178,15.7
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,3,8 to 14 days,133,19.5
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,4,15 to 28 days,48,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,5,More than 28 days,13,

@@ -1,0 +1,39 @@
+Site,PeriodStart,PeriodEnd,StaffRole,BudgetedFTE,FilledFTE,VacancyPct,OvertimeHoursPerMonth,TrainingCurrentPct
+All sites,2025-12-01,2026-11-30,Behavioral health,7.5,6.9,7.8,46.2,93.2
+All sites,2025-12-01,2026-11-30,Clinician,15.0,13.6,9.2,75.3,91.3
+All sites,2025-12-01,2026-11-30,Community health worker,10.0,9.1,8.8,56.4,92.6
+All sites,2025-12-01,2026-11-30,Dental team,7.5,5.8,22.8,76.2,92.0
+All sites,2025-12-01,2026-11-30,Disease intervention specialist,12.5,11.2,10.3,74.1,89.4
+All sites,2025-12-01,2026-11-30,Front desk,12.5,11.5,8.0,62.2,92.2
+All sites,2025-12-01,2026-11-30,Medical assistant,20.5,18.5,10.0,101.9,93.6
+All sites,2025-12-01,2026-11-30,Registered nurse,17.5,13.5,22.6,172.6,94.8
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Behavioral health,3.0,2.8,8.3,14.4,88.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Clinician,6.0,5.3,11.8,32.0,92.4
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Community health worker,4.0,3.5,11.5,21.9,95.7
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Dental team,4.0,3.1,22.9,41.5,92.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Disease intervention specialist,5.0,4.4,11.7,27.4,89.5
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Front desk,5.0,4.6,7.5,21.0,93.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Medical assistant,8.0,7.1,11.5,40.7,95.4
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,Registered nurse,7.0,5.4,22.6,65.5,91.3
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Behavioral health,1.0,1.0,0.0,6.1,100.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Clinician,2.0,1.9,4.2,8.7,95.8
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Community health worker,1.0,1.0,0.0,6.6,100.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Disease intervention specialist,1.5,1.5,2.8,7.5,82.6
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Front desk,1.5,1.5,2.8,6.6,91.3
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Medical assistant,2.5,2.3,6.7,13.8,93.8
+Pinecrest Mobile unit,2025-12-01,2026-11-30,Registered nurse,2.0,1.5,25.0,25.9,95.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Behavioral health,2.5,2.2,13.3,20.4,92.9
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Clinician,5.0,4.5,10.0,26.9,93.1
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Community health worker,3.5,3.1,10.7,20.7,94.9
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Dental team,3.5,2.7,22.6,34.7,91.7
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Disease intervention specialist,4.0,3.5,12.5,25.6,91.5
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Front desk,4.0,3.6,9.4,20.2,91.5
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Medical assistant,7.0,6.3,10.7,33.8,91.1
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,Registered nurse,6.0,4.7,22.2,55.8,98.2
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Behavioral health,1.0,1.0,0.0,5.4,100.0
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Clinician,2.0,1.9,4.2,7.6,79.2
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Community health worker,1.5,1.5,2.8,7.1,78.3
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Disease intervention specialist,2.0,1.8,8.3,13.6,91.7
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Front desk,2.0,1.8,10.4,14.3,91.7
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Medical assistant,3.0,2.8,6.9,13.5,94.4
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,Registered nurse,2.5,2.0,21.7,25.5,95.8

@@ -1,0 +1,11 @@
+FacilityCode,FacilityName,FacilityType,FacilityAreaCode,MonthlyCapacity
+F01,Birch Hollow Community clinic,Community clinic,VR-102,240
+F02,Elkridge Flats Hospital outpatient,Hospital outpatient,VR-105,415
+F03,Ironwood Community clinic,Community clinic,VR-109,215
+F04,Kestrel Bay Public health clinic,Public health clinic,VR-111,290
+F05,Nettle Creek Community clinic,Community clinic,VR-114,200
+F06,Pinecrest Mobile unit,Mobile unit,VR-116,140
+F07,Rosewater Hospital outpatient,Hospital outpatient,VR-118,365
+F08,Sable Ridge Public health clinic,Public health clinic,VR-119,275
+F09,Violet Springs Community clinic,Community clinic,VR-122,205
+F10,Yarrow Heights Telehealth hub,Telehealth hub,VR-124,190

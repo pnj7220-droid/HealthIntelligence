@@ -1,0 +1,56 @@
+Site,PeriodStart,PeriodEnd,InfectionCode,SpecimenSite,Tests,Positives,PositivityPct
+All sites,2025-12-01,2026-11-30,CT,Rectal,1470,163,11.1
+All sites,2025-12-01,2026-11-30,CT,Throat,1978,69,3.5
+All sites,2025-12-01,2026-11-30,CT,Urine or vaginal,4947,344,7.0
+All sites,2025-12-01,2026-11-30,HCV,Blood,1703,33,1.9
+All sites,2025-12-01,2026-11-30,HIV,Blood,5351,30,0.6
+All sites,2025-12-01,2026-11-30,MPOX,Lesion,101,21,20.8
+All sites,2025-12-01,2026-11-30,NG,Rectal,1435,92,6.4
+All sites,2025-12-01,2026-11-30,NG,Throat,2056,103,5.0
+All sites,2025-12-01,2026-11-30,NG,Urine or vaginal,4968,198,4.0
+All sites,2025-12-01,2026-11-30,SYPH,Blood,5027,160,3.2
+All sites,2025-12-01,2026-11-30,TRICH,Urine or vaginal,4868,289,5.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,CT,Rectal,700,76,10.9
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,CT,Throat,952,29,3.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,CT,Urine or vaginal,2338,170,7.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,HCV,Blood,815,14,1.7
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,HIV,Blood,2579,13,0.5
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,MPOX,Lesion,50,14,28.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,NG,Rectal,669,47,7.0
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,NG,Throat,960,44,4.6
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,NG,Urine or vaginal,2350,103,4.4
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,SYPH,Blood,2384,78,3.3
+Kestrel Bay Public health clinic,2025-12-01,2026-11-30,TRICH,Urine or vaginal,2306,144,6.2
+Pinecrest Mobile unit,2025-12-01,2026-11-30,CT,Rectal,161,26,16.1
+Pinecrest Mobile unit,2025-12-01,2026-11-30,CT,Throat,210,11,5.2
+Pinecrest Mobile unit,2025-12-01,2026-11-30,CT,Urine or vaginal,546,36,6.6
+Pinecrest Mobile unit,2025-12-01,2026-11-30,HCV,Blood,193,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,HIV,Blood,565,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,MPOX,Lesion,,,
+Pinecrest Mobile unit,2025-12-01,2026-11-30,NG,Rectal,155,11,7.1
+Pinecrest Mobile unit,2025-12-01,2026-11-30,NG,Throat,218,11,5.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,NG,Urine or vaginal,533,16,3.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,SYPH,Blood,537,11,2.0
+Pinecrest Mobile unit,2025-12-01,2026-11-30,TRICH,Urine or vaginal,522,29,5.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,CT,Rectal,566,52,9.2
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,CT,Throat,771,28,3.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,CT,Urine or vaginal,1921,130,6.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,HCV,Blood,657,17,2.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,HIV,Blood,2100,13,0.6
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,MPOX,Lesion,43,,
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,NG,Rectal,565,29,5.1
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,NG,Throat,819,45,5.5
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,NG,Urine or vaginal,1943,73,3.8
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,SYPH,Blood,1949,68,3.5
+Sable Ridge Public health clinic,2025-12-01,2026-11-30,TRICH,Urine or vaginal,1898,108,5.7
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,CT,Rectal,43,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,CT,Throat,45,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,CT,Urine or vaginal,142,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,HCV,Blood,38,0,0.0
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,HIV,Blood,107,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,MPOX,Lesion,,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,NG,Rectal,46,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,NG,Throat,59,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,NG,Urine or vaginal,142,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,SYPH,Blood,157,,
+Yarrow Heights Telehealth hub,2025-12-01,2026-11-30,TRICH,Urine or vaginal,142,,

@@ -1,0 +1,11 @@
+"analysis","term","estimate","std_error","exp_estimate"
+"Positivity by deprivation","CKD",0.15177,0.03207,1.1639
+"Positivity by deprivation","COV",0.01688,0.02599,1.01702
+"Positivity by deprivation","DM2",0.15374,0.02216,1.16618
+"Positivity by deprivation","FLU",0.07311,0.02633,1.07585
+"Positivity by deprivation","HCV",0.30451,0.04413,1.35596
+"Positivity by deprivation","LTB",0.22589,0.03987,1.25344
+"Positivity by deprivation","PBB",0.36896,0.04103,1.44623
+"Positivity by deprivation","RSV",0.01777,0.03815,1.01793
+"Navigation program","hazard ratio, site by period",0.4878,0.08272,1.62873
+"Daily volume","growth per year",0.07868,0.00227,1.08186

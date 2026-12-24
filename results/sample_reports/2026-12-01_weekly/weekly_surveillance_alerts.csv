@@ -1,0 +1,10 @@
+﻿MMWRYear,MMWRWeek,WeekStart,RegionName,ConditionName,PositiveTests,BaselineMean,AlertThreshold,IsSuppressed
+2025,52,2025-12-21,Northreach,Influenza,,0.63,3.63,1
+2026,2,2026-01-11,Eastvale,COVID-19,,0.38,3.38,1
+2026,2,2026-01-11,Eastvale,Influenza,,2,6.81,1
+2026,5,2026-02-01,Lakemoor,COVID-19,,1.25,4.25,1
+2026,10,2026-03-08,Southmarch,Chronic kidney disease,,0.38,3.38,1
+2026,14,2026-04-05,Lakemoor,Type 2 diabetes mellitus,,1.5,5.09,1
+2026,15,2026-04-12,Lakemoor,Latent tuberculosis infection,,0.25,3.25,1
+2026,19,2026-05-10,Lakemoor,Chronic kidney disease,,1.38,4.38,1
+2026,40,2026-10-04,Northreach,Type 2 diabetes mellitus,,1.38,4.38,1
