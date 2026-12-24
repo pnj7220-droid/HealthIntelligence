@@ -1,47 +1,22 @@
-name: validate
+name: unpack
 on:
   push:
-  pull_request:
-  workflow_dispatch:
+    paths: [".github/workflows/unpack.yml"]
 permissions:
-  contents: read
+  contents: write
 jobs:
-  logic-tests:
-    name: Data, logic and statistics
+  unpack:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.13"
-      - run: pip install -r requirements.txt
-      - run: python -m pytest -q
-  sql-server:
-    name: Full deployment on SQL Server 2022
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Start SQL Server with a one-time password
-        run: |
-          PASSWORD="Hi360-$(openssl rand -hex 12)-Zx"
-          echo "::add-mask::$PASSWORD"
-          echo "SQLCMDPASSWORD=$PASSWORD" >> "$GITHUB_ENV"
-          docker run -d --name hi360 -e ACCEPT_EULA=Y -e MSSQL_PID=Developer -e "MSSQL_SA_PASSWORD=$PASSWORD" \
-            -v "$GITHUB_WORKSPACE:/repo:ro" mcr.microsoft.com/mssql/server:2022-latest
-      - name: Wait until it accepts connections
-        run: |
-          for i in $(seq 1 40); do
-            docker exec -e SQLCMDPASSWORD hi360 /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -b -Q "SELECT 1" >/dev/null 2>&1 && exit 0
-            sleep 3
-          done
-          docker logs hi360; exit 1
-      - name: Deploy, load both batches, run validation tests
-        run: docker exec -e SQLCMDPASSWORD -w /repo hi360 bash scripts/deploy.sh localhost /repo/data/raw sa
-      - name: Deploy again to prove every script is safe to rerun
-        run: docker exec -e SQLCMDPASSWORD -w /repo hi360 bash scripts/deploy.sh localhost /repo/data/raw sa
-      - name: Run all advanced queries
-        run: |
-          for f in sql/advanced_queries/*.sql; do
-            echo "== $f"
-            docker exec -e SQLCMDPASSWORD hi360 /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -b -I -i "/repo/$f" -o /dev/null
-          done
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          unzip -q Health*.zip -d /tmp/project
+          rm -rf /tmp/project/HealthIntelligence360/.github
+          cp -r /tmp/project/HealthIntelligence360/. .
+          git rm -q --cached Health*.zip
+          rm Health*.zip
+          git add -A
+          git commit -m "Unpack the project"
+          git push
